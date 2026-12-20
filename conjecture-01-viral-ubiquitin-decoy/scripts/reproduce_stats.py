@@ -169,7 +169,7 @@ def main():
     _, p_t23_5 = stats.mannwhitneyu([hits5_map[int(r["pos"])] for r in t2], [hits5_map[int(r["pos"])] for r in t3])
     _, p_t23_4 = stats.mannwhitneyu([hits4_map[int(r["pos"])] for r in t2], [hits4_map[int(r["pos"])] for r in t3])
 
-    # Tsuboyama ΔΔG dissociation (n=30 frozen surface covered pos 2-72)
+    # Tsuboyama ΔΔG dissociation (n=30 strictly conserved eukaryotic surface covered pos 2-72)
     surf30 = [r for r in surf34 if r["ddg_mean_consensus"] not in ("", "nan", "NaN")]
     assert len(surf30) == 30
     ddg30 = [float(r["ddg_mean_consensus"]) for r in surf30]
@@ -194,14 +194,14 @@ def main():
     )
 
     print(f"\n[3] DMS, Stress-Pleiotropy Tiers & Folding Stability (ΔΔG) Dissociation")
-    print(f"  Frozen surface n={len(surf34)}: Roscoe Growth |RSA: 6-fam r={r_ros6:+.3f} (p={p_ros6:.2e}), 5-fam r={r_ros5:+.3f} (p={p_ros5:.2e}), 4-fam GG+ r={r_ros4:+.3f} (p={p_ros4:.2e})")
+    print(f"  Conserved eukaryotic surface n={len(surf34)}: Roscoe Growth |RSA: 6-fam r={r_ros6:+.3f} (p={p_ros6:.2e}), 5-fam r={r_ros5:+.3f} (p={p_ros5:.2e}), 4-fam GG+ r={r_ros4:+.3f} (p={p_ros4:.2e})")
     print(f"  Mavor DMSO |RSA (4-fam GG+): r={r_dmso4:+.3f} (p={p_dmso4:.2e})")
     print(f"  Tier 2 sites (n=6): {', '.join(t2_sites)}")
     print(f"  Tier 1/2/3 means (5-fam): {np.mean([hits5_map[int(r['pos'])] for r in t1]):.2f} / {np.mean([hits5_map[int(r['pos'])] for r in t2]):.2f} / {np.mean([hits5_map[int(r['pos'])] for r in t3]):.2f} (MW T2 vs T3 p={p_t23_5:.4f})")
     print(f"  Tier 1/2/3 means (4-fam GG+): {np.mean([hits4_map[int(r['pos'])] for r in t1]):.2f} / {np.mean([hits4_map[int(r['pos'])] for r in t2]):.2f} / {np.mean([hits4_map[int(r['pos'])] for r in t3]):.2f} (MW T2 vs T3 p={p_t23_4:.4f})")
     print(f"  Tsuboyama ΔΔG (n={len(surf30)}): ΔΔG|RSA r={r_ddg_only:+.3f} (p={p_ddg_only:.3f} n.s.)")
     print(f"  Controlling BOTH RSA + ΔΔG (exact df=n-2-k): Roscoe Growth r={r_ros_ctrl:+.3f} (p={p_ros_ctrl:.2e}), Mavor DMSO r={r_dmso_ctrl:+.3f} (p={p_dmso_ctrl:.2e})")
-    print(f"  Asgard frozen surf across 5 Mavor conds: min p = {min(x[2] for x in asg_mavor_ps):.2f} (all null); all-75 E1|RSA r={r_asg_e1_75:+.3f} (p={p_asg_e1_75:.2e})")
+    print(f"  Asgard conserved surf across 5 Mavor conds: min p = {min(x[2] for x in asg_mavor_ps):.2f} (all null); all-75 E1|RSA r={r_asg_e1_75:+.3f} (p={p_asg_e1_75:.2e})")
     assert p_t23_5 < 0.003 and p_t23_4 < 0.0005 and p_ddg_only > 0.25 and p_ros_ctrl < 2e-5 and min(x[2] for x in asg_mavor_ps) > 0.35
 
     # 4. Expanded Marseilleviridae 33/33 genomics & codon SLAC/LRT
@@ -231,7 +231,7 @@ def main():
 
     print(f"\n[4] Expanded Marseilleviridae ΔGG Genomics (33/33) & Codon LRTs")
     print(f"  33/33 genomes: stops = {n_taa} TAA / {n_tag} TAG / {n_tga} TGA; vestigial GG = {n_vest}/33")
-    print(f"  Pinpoint AAATATTT@-33/-34: {n_pin}/33 ({100*n_pin/33:.1f}%); 3'-UTR hairpin >=7bp: {n_hp}/33 ({100*n_hp/33:.1f}%)")
+    print(f"  Positionally conserved AAATATTT@-33/-34: {n_pin}/33 ({100*n_pin/33:.1f}%); 3'-UTR hairpin >=7bp: {n_hp}/33 ({100*n_hp/33:.1f}%)")
     print(f"  Synteny (n={len(synt)} clades): MEL_206 core DUB conserved in {n_dub_syn}/{len(synt)} clades")
     print(f"  Expanded 24-CDS SLAC: UBD14_bio = {n_u14:.0f}N/{s_u14:.0f}S, UBD16 = {n_u16:.0f}N/{s_u16:.0f}S, E1excl8 = {n_e8:.0f}N/{s_e8:.0f}S, Lys7 = {n_l7:.0f}N/{s_l7:.0f}S")
     print(f"  Primary locked LRT (UBD15_bio incl. Q49 vs E1excl8): 1-df 2ΔlnL={float(lrts['Mars33_UBD15bio_vs_E1_8_q']['two_dLnL']):.2f}, p={float(lrts['Mars33_UBD15bio_vs_E1_8_q']['p_chi2']):.2e}")

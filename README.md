@@ -22,7 +22,7 @@ Every entry published here:
 
 | ID | Conjecture | Domain | Date | Credence | Overview & Artifacts |
 |---:|---|---|---|---|---|
-| **#01** | [Viral capture emancipates ubiquitin from stress-only surface pleiotropy and drives convergent evolution of conjugation-dead giant-virus `ΔGG` decoys](conjecture-01-viral-ubiquitin-decoy/README.md) | Pan-Virome Protein Evolution & Giant Viruses | 2026-12-20 | **~74%** | [Brief (`README`)](conjecture-01-viral-ubiquitin-decoy/README.md) · [Methods & QC Log](conjecture-01-viral-ubiquitin-decoy/METHODS.md) · [References (51/51)](conjecture-01-viral-ubiquitin-decoy/REFERENCES.md) · [Figures](conjecture-01-viral-ubiquitin-decoy/figures/) |
+| **#01** | [Selective Relaxation of Stress-Dependent Surface Constraint in Viral Ubiquitins and Convergent Conjugation-Incompetent Giant-Virus `ΔGG` Effectors](conjecture-01-viral-ubiquitin-decoy/README.md) | Pan-Virome Protein Evolution & Giant Viruses | 2026-12-20 | **~74%** | [Brief (`README`)](conjecture-01-viral-ubiquitin-decoy/README.md) · [Methods & QC Log](conjecture-01-viral-ubiquitin-decoy/METHODS.md) · [References (51/51)](conjecture-01-viral-ubiquitin-decoy/REFERENCES.md) · [Figures](conjecture-01-viral-ubiquitin-decoy/figures/) |
 
 ---
 

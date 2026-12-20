@@ -13,7 +13,7 @@ Run via:
 
 Outputs (300 DPI PNG + editable vector SVG) under conjecture-01-viral-ubiquitin-decoy/figures/:
   - fig1_panvirome_landscape_and_r54k.{png,svg}
-  - fig2_stress_pleiotropy_emancipation.{png,svg}
+  - fig2_relaxed_stress_surface_constraint.{png,svg}
   - fig3_dgg_decoy_3d_structure_and_selection.{png,svg}
   - fig4_dgg_expression_synteny_and_genomics.{png,svg}
 """
@@ -140,7 +140,7 @@ def make_fig1():
     # ---- Panel a: Pan-virome GG+ vs ΔGG / G76D bifurcation ----
     axA = fig.add_subplot(gs[0, 0])
     panel_label(axA, "a", x=-0.30, y=1.14)
-    axA.set_title("Pan-virome bifurcation: GG+ conjugators vs. ΔGG decoys",
+    axA.set_title("Pan-virome bifurcation: GG+ conjugators vs. ΔGG effectors",
                   fontsize=10.6, fontweight="bold", loc="left", pad=30)
 
     clade_order = [
@@ -159,7 +159,7 @@ def make_fig1():
     y_pos = np.arange(len(clade_order))
     cats = ["GG_intact_propeptide", "GG_intact_mature", "dG76_or_G76D", "dGG_truncated"]
     cat_colors = [P["teal_dark"], P["teal_light"], P["vermilion_light"], P["vermilion"]]
-    cat_labels = ["GG75–76 + C-propeptide", "GG75–76 mature", "ΔG76 / G76D disrupted", "ΔGG75–76 deleted"]
+    cat_labels = ["GG75–76 + C-propeptide", "GG75–76 mature", "ΔG76 / G76D disrupted", "ΔGG75–76 truncated"]
 
     fracs = {c: [] for c in cats}
     for fam, _, _ in clade_order:
@@ -366,7 +366,7 @@ def make_fig2():
     # ---- Panel a: Mavor 2016 Stress-Pleiotropy Tier Test (Pure GG+ 4-fam + 5-fam note) ----
     axA = fig.add_subplot(gs[0, 0])
     panel_label(axA, "a", x=-0.11, y=1.05)
-    axA.set_title("Viruses emancipate from Mavor stress-only surface pleiotropy (n = 34)",
+    axA.set_title("Relaxed purifying constraint at stress-only surface sites (n = 34)",
                   fontsize=10.5, fontweight="bold", loc="left", pad=10)
 
     rng = np.random.default_rng(42)
@@ -416,10 +416,10 @@ def make_fig2():
     # ---- Panel b: Folding stability (Tsuboyama ΔΔG) vs functional surface pleiotropy ----
     axB = fig.add_subplot(gs[0, 1])
     panel_label(axB, "b", x=-0.12, y=1.05)
-    axB.set_title("Folding stability (1UBQ ΔΔG) does not explain surface emancipation",
+    axB.set_title("Folding stability (1UBQ ΔΔG) does not explain surface relaxation",
                   fontsize=10.5, fontweight="bold", loc="left", pad=10)
 
-    # Horizontal bar comparison of partial Spearman r on frozen surface (n=30) + ΔΔG tier inset
+    # Horizontal bar comparison of partial Spearman r on conserved surface (n=30) + ΔΔG tier inset
     ddg30 = np.array([float(r["ddg_mean_consensus"]) for r in surf30])
     rsa30 = np.array([float(r["rsa_1ubq"]) for r in surf30])
     h6_30 = np.array([float(r["indep_maj_fam_hits"]) for r in surf30])
@@ -444,7 +444,7 @@ def make_fig2():
     axB.set_yticks(yp)
     axB.set_yticklabels([b[0] for b in bars_spec], fontsize=9.3)
     axB.set_xlim(-0.05, 1.08)
-    axB.set_xlabel("Partial Spearman r with viral convergence (n = 30 frozen surface)", fontsize=9.6)
+    axB.set_xlabel("Partial Spearman r with viral convergence (n = 30 conserved surface)", fontsize=9.6)
 
     # Compact verified stability table callout inside lower-right open space
     t1_ddg = np.mean([float(r["ddg_mean_consensus"]) for r in t1 if r["ddg_mean_consensus"] not in ("", "nan")])
@@ -482,11 +482,11 @@ def make_fig2():
     rsa75 = [float(r["rsa_1ubq"]) for r in s75]
 
     row_defs = [
-        ("GG+ Viral 4-Fam\n(Frozen Surf, n=34)", surf34, [hits4_map[int(r["pos"])] for r in surf34], rsa34),
-        ("Collapsed 5-Fam\n(Frozen Surf, n=34)", surf34, [hits5_map[int(r["pos"])] for r in surf34], rsa34),
+        ("GG+ Viral 4-Fam\n(Conserved Surf, n=34)", surf34, [hits4_map[int(r["pos"])] for r in surf34], rsa34),
+        ("Collapsed 5-Fam\n(Conserved Surf, n=34)", surf34, [hits5_map[int(r["pos"])] for r in surf34], rsa34),
         ("GG+ Viral 4-Fam\n(All 75 Sites)", s75, [hits4_map[int(r["pos"])] for r in s75], rsa75),
         ("Marseilleviridae ΔGG\n(All 75 Sites)", s75, [float(r["div_Marseilleviridae"]) for r in s75], rsa75),
-        ("Asgard Archaea\n(Frozen Surf, n=34)", surf34, [float(r["div_asgard"]) for r in surf34], rsa34),
+        ("Asgard Archaea\n(Conserved Surf, n=34)", surf34, [float(r["div_asgard"]) for r in surf34], rsa34),
         ("Asgard Archaea\n(All 75 Sites)", s75, [float(r["div_asgard"]) for r in s75], rsa75),
     ]
 
@@ -585,7 +585,7 @@ def make_fig2():
         bbox=dict(boxstyle="round,pad=0.32", facecolor=P["gray_wash"], edgecolor=P["rule"], lw=0.8),
     )
 
-    out = save_figure(fig, str(FIG_DIR / "fig2_stress_pleiotropy_emancipation"), dpi=300, min_pt=9.0)
+    out = save_figure(fig, str(FIG_DIR / "fig2_relaxed_stress_surface_constraint"), dpi=300, min_pt=9.0)
     print("Saved Fig 2:", out)
 
 
@@ -626,11 +626,11 @@ def make_fig3():
                 arrowprops=dict(arrowstyle="-", color=col, lw=0.95, shrinkA=2, shrinkB=4),
             )
 
-    # Panel a: View A1 — Frozen UBD/Rpn13 face (QC-locked 24-CDS SLAC counts!)
+    # Panel a: View A1 — Strictly conserved UBD/Rpn13 interface (QC-locked 24-CDS SLAC counts!)
     axA = fig.add_subplot(gs[0, 0])
     add_pymol_panel(
         axA, "view_a1_ubd_rpn13_face.png", "view_a1_ubd_rpn13_face_anchors.json",
-        "Marseilleviridae ΔGG (V9SDB1): Frozen UBD/Rpn13 face (0N/89S)", "a",
+        "Marseilleviridae ΔGG (V9SDB1): Conserved UBD/Rpn13 interface (0N/89S)", "a",
         [
             ("H68", "H68 (0N/4S)", (0.12, 0.80), P["teal_dark"], "left"),
             ("L8",  "L8 (0N/7S)", (0.82, 0.72), P["teal_dark"], "left"),
@@ -638,7 +638,7 @@ def make_fig3():
             ("S49", "Q49S\n(4N/0S; 3 gains)", (0.04, 0.29), P["vermilion"], "left"),
             ("R42", "R42 (0N/10S)", (0.14, 0.14), P["teal_dark"], "left"),
             ("R74", "R74* (0N/16S)", (0.56, 0.09), P["teal_dark"], "center"),
-            ("G76", "Amputated\nΔGG75–76", (0.88, 0.18), P["vermilion"], "center"),
+            ("G76", "Truncated\nΔGG75–76", (0.88, 0.18), P["vermilion"], "center"),
         ],
     )
 
@@ -666,7 +666,7 @@ def make_fig3():
         "7 conserved lysines (ML ω = 0.0027) docked to human Rpn13 (5V1Y)", "c",
         [
             ("Rpn13", "Human Rpn13 Pru\n(5V1Y, 1.42 Å)", (0.02, 0.88), P["ink2"], "left"),
-            ("I44",   "Frozen I44 patch\n(0.43 Å RMSD, 0 clashes)", (0.58, 0.94), P["teal_dark"], "center"),
+            ("I44",   "Conserved I44 patch\n(0.43 Å RMSD, 0 clashes)", (0.58, 0.94), P["teal_dark"], "center"),
             ("K6",    "K6 (4.4 Å)", (0.44, 0.09), P["indigo"], "center"),
             ("K48",   "K48 (7.6 Å)", (0.82, 0.89), P["indigo"], "left"),
             ("K63",   "K63 (12.0 Å)", (0.86, 0.67), P["indigo"], "left"),
@@ -689,7 +689,7 @@ def make_fig3():
             ("S49_Q49S",  "Q49S severs\nIle901 packing", (0.03, 0.19), P["vermilion"], "left"),
             ("E1_Ile901", "E1 Ile901\n(3.2 Å to Q49)", (0.40, 0.09), P["charcoal"], "center"),
             ("R74",       "R74* stops\n8.56 Å short", (0.76, 0.75), P["teal_dark"], "center"),
-            ("G76",       "Amputated G75–G76\n(3.12 Å to ATP α-P)", (0.74, 0.13), P["vermilion"], "center"),
+            ("G76",       "Truncated G75–G76\n(3.12 Å to ATP α-P)", (0.74, 0.13), P["vermilion"], "center"),
             ("ATP_PA",    "ATP α-P", (0.97, 0.34), P["charcoal"], "right"),
             ("Mg2",       "Mg²⁺", (0.88, 0.58), P["indigo"], "left"),
         ],
@@ -849,7 +849,7 @@ def make_fig4():
     axA2.plot(xt2, [v / 1e3 for v in mchi_e2], "-s", color=P["indigo"], lw=1.6, ms=4.5,
               label="mchi_420 (viral E2, #223)")
     axA2.axhline(0.6375 / 6.0, color=P["slate"], lw=1.2, ls="--", label="Median (~0.11k/tp)")
-    axA2.set_title("Megavirus chilensis\n(Bessenay 2024; TOP 1%)", fontsize=9.8, fontweight="bold", loc="left", pad=8)
+    axA2.set_title("Megavirus chilensis\n(Bessenay 2024; top 1%)", fontsize=9.8, fontweight="bold", loc="left", pad=8)
     axA2.set_xticks(xt2)
     axA2.set_xticklabels(mchi_lbl, fontsize=9.0, rotation=28, ha="right")
     axA2.set_xlabel("Infection timepoint", fontsize=9.5)
@@ -897,7 +897,7 @@ def make_fig4():
         bbox=dict(boxstyle="round,pad=0.35", facecolor=P["gray_wash"], edgecolor=P["rule"], lw=0.8),
     )
 
-    # ---- Panel c (bottom-left): Conserved ΔGG locus, pinpoint promoter & stop-codon turnover ----
+    # ---- Panel c (bottom-left): Conserved ΔGG locus, positioned promoter & stop-codon turnover ----
     axC = fig.add_subplot(gs[1, 0])
     panel_label(axC, "c", x=-0.06, y=1.05)
     axC.set_title("Conserved ΔGG regulatory logic, synteny & stop-codon turnover",
@@ -923,7 +923,7 @@ def make_fig4():
     draw_arrow(axC, 0.2, 2.55, y1, 0.62, P["teal"], "MEL_206 DUB", "13/14 clades\n(15–21 ORFs)", fs=9.0)
     axC.text(3.02, y1 + 0.04, "···", fontsize=14, ha="center", va="center", color=P["ink2"], zorder=6)
     draw_arrow(axC, 3.48, 5.18, y1, 0.56, P["gray_wash"], "Endonuc.", "14/14 (±3)", tc=P["ink"], ec=P["slate"], fs=9.0)
-    # Pinpoint promoter box inline on track (text strictly zorder=6 above box zorder=4!)
+    # Positionally conserved promoter box inline on track (text strictly zorder=6 above box zorder=4!)
     axC.add_patch(FancyBboxPatch((5.55, y1 - 0.30), 2.95, 0.60, boxstyle="round,pad=0.05",
                                  facecolor=P["indigo_wash"], edgecolor=P["indigo"], lw=0.9, zorder=4))
     axC.text(7.02, y1, "AAATATTT\n@ −33/−34 bp", ha="center", va="center",
@@ -1015,7 +1015,7 @@ def make_fig4():
 
     axD.text(0.0, -0.13,
              "*0 sequence-canonical DUBs by InterPro; 1 AF3-validated virion-core DUB (MEL_206, Mühlberg 2026).\n"
-             "Pandoraviridae G76D fusions lack K48 (0/11) and I44 (3/11) — distinct archetype from ΔGG decoys.",
+             "Pandoraviridae G76D fusions lack K48 (0/11) and I44 (3/11) — distinct from conjugation-incompetent ΔGG effectors.",
              transform=axD.transAxes, fontsize=9.0, color=P["ink2"])
 
     out = save_figure(fig, str(FIG_DIR / "fig4_dgg_expression_synteny_and_genomics"), dpi=300, min_pt=9.0)

@@ -41,7 +41,7 @@ SECTIONS = [
     ("3. Giant Virus Genomics, Regulatory Elements, Prior-Art Boundary & Primary Omics", [
         ("20007369", "Discovery of Marseillevirus and its amoeba-infecting giant virus genome encoding ubiquitin-pathway components."),
         ("22350875", "Comparative genomics of ubiquitin-signaling and F-box expansions across nucleocytoplasmic large DNA viruses."),
-        ("23869018", "Discovery of Pandoraviruses (P. salinus / P. dulcis) with massive F-box and ubiquitin-domain fusion repertoires."),
+        ("23869018", "Discovery of Pandoraviruses (P. salinus / P. dulcis) with extensive F-box and ubiquitin-domain fusion repertoires."),
         ("25275139", "Discovery and genome analysis of Melbournevirus (Marseilleviridae Clade A)."),
         ("16203998", "Discovery of the conserved Mimiviridae early promoter motif AAAATTGA."),
         ("19403753", "Characterization of Mimivirus 3'-UTR inverted-repeat hairpin polyadenylation/termination signals."),
@@ -54,7 +54,7 @@ SECTIONS = [
         ("38659623", "Purified virion proteomics of Megavirus and Moumouvirus (PXD041298; MS/MS proof of Ac-Ser2 on mg507 and ma434)."),
         ("39384766", "Megavirus chilensis time-course RNA-seq (mchi_501 #11/1,134, top 1%) and virion proteome (PXD052049)."),
         ("39464202", "Prior-art boundary: Florenciella virus SA2 (Mesomimiviridae) eL40 and GVMAG ubiquitin census (without recognizing FloV-SA2 ΔGG)."),
-        ("39932282", "Prior-art boundary: Phylogenomic survey of giant-virus ubiquitin-protease enzymes (not Ub monomers or ΔGG decoys)."),
+        ("39932282", "Prior-art boundary: Phylogenomic survey of giant-virus ubiquitin-protease enzymes (not Ub monomers or conjugation-incompetent ΔGG effectors)."),
         ("42443172", "Integrative structural interactomics of Melbournevirus virions (PXD064933; MEL_221c 12.29 copies/virion, AF3-validated core DUB MEL_206, K48 di-Gly)."),
     ]),
     ("4. Asgard Archaea, Pre-LECA Origins & The Eukaryotic Ubiquitin Code", [

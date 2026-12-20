@@ -1,5 +1,5 @@
-# View A: Two-face surface + cartoon view of Marseilleviridae dGG decoy (Tunisvirus V9SDB1, Q49S)
-# showing the frozen UBD/Rpn13 face (teal) vs. relaxed E1-exclusive face + Q49S + amputated dGG75-76 (vermilion).
+# View A: Two-face surface + cartoon view of Marseilleviridae dGG effector (Tunisvirus V9SDB1, Q49S)
+# showing the strictly conserved UBD/Rpn13 interface (teal) vs. relaxed E1-exclusive face + Q49S + truncated dGG75-76 (vermilion).
 # Run headless: nice -n 15 pymol -cq view_a_two_face_decoy.pml
 
 set max_threads, 1
@@ -40,7 +40,7 @@ remove hydro
 remove resn HOH
 super ubq_ref and resi 2-70 and name CA, dgg and resi 2-70 and name CA
 
-# Extract ONLY the amputated G75-G76 tail (+ R74 anchor) from 1UBQ
+# Extract ONLY the C-terminally truncated G75-G76 tail (+ R74 anchor) from 1UBQ
 create tail_gg, ubq_ref and resi 74-76
 delete ubq_ref
 
@@ -101,7 +101,7 @@ show sticks, key_e1_sticks
 color fig_vermilion, key_e1_sticks and elem C
 util.cnc key_e1_sticks
 
-# Amputated GG75-76 tail from 1UBQ (ghost translucent vermilion sticks + ribbon)
+# Truncated GG75-76 tail from 1UBQ (ghost translucent vermilion sticks + ribbon)
 show cartoon, tail_gg
 color fig_verm_lt, tail_gg
 set cartoon_transparency, 0.30, tail_gg
@@ -111,7 +111,7 @@ color fig_vermilion, gg_only and elem C
 set stick_transparency, 0.25, gg_only
 util.cnc gg_only
 
-# View A1: Frozen UBD/Rpn13 docking face
+# View A1: Strictly conserved UBD/Rpn13 binding interface
 reset
 turn y, 10
 turn x, -8

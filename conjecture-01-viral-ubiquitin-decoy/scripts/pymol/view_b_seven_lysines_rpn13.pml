@@ -82,7 +82,7 @@ color fig_slate, rpn13
 show surface, rpn13
 set transparency, 0.66, rpn13
 
-# dGG cartoon on right: clean light gray with frozen I44/Rpn13 contact patch in TEAL
+# dGG cartoon on right: clean light gray with strictly conserved I44/Rpn13 contact patch in TEAL
 show cartoon, dgg
 color fig_gray_lt, dgg
 select rpn_patch, dgg and resi 8+42+44+46+47+68+70

@@ -1,6 +1,6 @@
 # View C: Zoomed atomic close-up of the Uba1 E1 adenylation channel & crossover loop
 # (PDB 4II3, 2.20 A, S. pombe Uba1-Ub-ATP/Mg2+) with superposed Marseilleviridae dGG (V9SDB1, Q49S).
-# Contrasts amputated G75-G76 (3.12 A from ATP alpha-P) vs truncated R74* (8.56 A short)
+# Contrasts C-terminally truncated G75-G76 (3.12 A from ATP alpha-P) vs truncated R74* (8.56 A short)
 # and Q49S loss of packing against E1 AAD helix (Ile901) + Q40 at the crossover loop.
 # Run headless: nice -n 15 pymol -cq view_c_e1_channel_q49s_dgg.pml
 
@@ -111,7 +111,7 @@ show sticks, ub_r72_r74
 color fig_teal, ub_r72_r74 and elem C
 util.cnc ub_r72_r74
 
-# Amputated G75-G76 (absent in dGG) as bold VERMILION sticks + ribbon
+# C-terminally truncated G75-G76 (absent in dGG) as bold VERMILION sticks + ribbon
 show cartoon, ub_wt and resi 74-76
 color fig_vermilion, ub_wt and resi 75-76
 show sticks, ub_wt and resi 75-76
