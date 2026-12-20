@@ -1,0 +1,11 @@
+file,accession,start,end,peptide,psms,mods,in_Acanth_Ub,virus_unique
+PXD041298_Mc_Results.mzid.gz,mg507,2,8,SMQIFVK,1,2:15.994915;0:42.010565,False,True
+PXD041298_Mc_Results.mzid.gz,mg507,2,8,SMQIFVK,1,0:42.010565,False,True
+PXD041298_Mc_Results.mzid.gz,mg507,14,29,TVTLECTHTDTIEAVK,2,6:57.021464,False,True
+PXD041298_Mc_Results.mzid.gz,mg507,57,65,TLADYNITK,4,,False,True
+PXD041298_Mc_Results.mzid.gz,mg507,57,74,TLADYNITKESTLHLVLR,1,,False,True
+PXD041298_Mc_Results.mzid.gz,mg507,66,74,ESTLHLVLR,3,,True,False
+PXD041298_Ma_Results.mzid.gz,ma434,2,8,SFQIFVK,3,0:42.010565,False,True
+PXD041298_Ma_Results.mzid.gz,ma434,14,29,TITLETSHTDTIEAVK,6,,False,True
+PXD041298_Ma_Results.mzid.gz,ma434,32,44,IQDKEGIPPDQQR,3,,True,False
+PXD041298_Ma_Results.mzid.gz,ma434,66,74,ESTLHLVLR,4,,True,False

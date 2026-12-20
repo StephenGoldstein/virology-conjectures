@@ -1,0 +1,15 @@
+clade,acc,dub206_score,dub206_orf_dist,has_endo_within3,has_rnase3_within3,flanks
+CladeA_Marseillevirus_T19,NC_013756.1,1167.0,16.0,True,True,-2:HNH endonuclease[Endo] ; -1:hypothetical protein ; +1:endonuclease[Endo] ; +2:hypothetical protein
+CladeA_Melbournevirus,KM275475.1,1148.0,18.0,True,False,-2:hypothetical protein ; -1:endonuclease[Endo] ; +1:hypothetical protein[Endo] ; +2:membrane protein
+CladeA_Tokyovirus_A1,NC_030230.1,532.0,20.0,True,False,-2:HNH endonuclease[Endo] ; -1:hypothetical protein ; +1:MutH/Vsr/archaeal HJ[Endo] ; +2:hypothetical protein
+CladeA_Cannes8,KF261120.1,1148.0,19.0,True,False,-2:hypothetical protein ; -1:mg465 ; +1:MutH/Vsr/archaeal HJ[Endo] ; +2:hypothetical protein
+CladeB_Lausannevirus,NC_015326.1,287.0,16.0,True,True,-2:putative ribonucleas[RNaseIII] ; -1:hypothetical protein ; +1:putative restriction[Endo] ; +2:endonuclease[Endo]
+CladeB_PortMiou,KT428292.1,291.0,15.0,True,True,-2:putative ribonucleas[RNaseIII] ; -1:hypothetical protein ; +1:putative endonucleas[Endo] ; +2:hypothetical protein
+CladeB_Noumeavirus,NC_033775.1,273.0,16.0,True,True,-2:hypothetical protein ; -1:HNH endonuclease[Endo] ; +1:hypothetical protein ; +2:ribonuclease III[RNaseIII]
+CladeC_Tunisvirus,NC_038511.1,261.0,19.0,True,True,-2:hypothetical protein ; -1:endonuclease VII[Endo] ; +1:endonuclease[Endo] ; +2:hypothetical protein
+CladeD_Brazilian,NC_029692.1,255.0,16.0,True,True,-2:putative ribonucleas[RNaseIII] ; -1:hypothetical protein ; +1:hypothetical protein ; +2:HNH endonuclease[Endo]
+CladeE_Golden,NC_031465.1,88.0,,True,True,-2:putative NUDIX hydro ; -1:putative ribonucleas[RNaseIII] ; +1:restriction endonucl[Endo] ; +2:hypothetical protein
+CladeA_Shanghai,MG827395.1,1139.0,18.0,True,False,-2:restriction endonucl[Endo] ; -1:hypothetical protein ; +1:MutH/Vsr/archaeal HJ[Endo] ; +2:membrane protein
+Arctic_Lofotenvirus,PZ157483.1,1148.0,21.0,True,False,-2:membrane occupation  ; -1:early endosome antig ; +1:MutH/Vsr/archaeal HJ[Endo] ; +2:prokaryotic membrane
+Arctic_Breivikavirus,PZ157484.1,260.0,17.0,True,True,-2:HNH_endonuclease[Endo] ; -1:signalP-TM ; +1:endonuclease VII[Endo] ; +2:hypothetical protein
+Arctic_Finnkrokenvirus,PZ157482.1,260.0,17.0,True,True,-2:hypothetical protein ; -1:endonuclease VII[Endo] ; +1:signalP-TM ; +2:HNH endonuclease[Endo]

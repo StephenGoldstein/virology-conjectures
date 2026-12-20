@@ -22,7 +22,7 @@ Every entry published here:
 
 | ID | Conjecture | Domain | Date | Credence | Overview & Artifacts |
 |---:|---|---|---|---|---|
-| *—* | *First conjectures currently undergoing deep fresh-context audit before graduation.* | — | — | — | — |
+| **#01** | [Viral capture emancipates ubiquitin from stress-only surface pleiotropy and drives convergent evolution of conjugation-dead giant-virus `ΔGG` decoys](conjecture-01-viral-ubiquitin-decoy/README.md) | Pan-Virome Protein Evolution & Giant Viruses | 2026-12-20 | **~74%** | [Brief (`README`)](conjecture-01-viral-ubiquitin-decoy/README.md) · [Methods & QC Log](conjecture-01-viral-ubiquitin-decoy/METHODS.md) · [References (51/51)](conjecture-01-viral-ubiquitin-decoy/REFERENCES.md) · [Figures](conjecture-01-viral-ubiquitin-decoy/figures/) |
 
 ---
 
@@ -32,10 +32,10 @@ Unlike black-box hypothesis catalogs, we track the full triage funnel from raw n
 
 | Stage | Count | Notes |
 |---|---:|---|
-| Autonomous nightly scouts run | *TBD* | Updated upon first public release |
-| Cleanly falsified (`KILLED`) | *TBD* | Negative controls / null results documented transparently |
-| Parked / banked (niche, synthesis, or lower priority) | *TBD* | Retained locally; excluded to keep public signal-to-noise high |
-| Graduated after deep fresh-context QC audit | **0** | *In preparation* |
+| Autonomous nightly scouts completed | **14** | Across `20` successful nightly runs (`2026-11-26` to `2026-12-20`, plus `1` aborted run `2026-12-04` without a brief) |
+| Cleanly falsified (`KILLED`) | **1** | `2026-12-06` viral proteolytic self-immunity — negative result documented transparently |
+| Parked / banked locally pending editorial triage | **12** | Retained locally (`PITCH_TO_STEPHEN` candidates awaiting deep fresh-context audit or banked) |
+| Graduated after deep fresh-context QC audit | **1** | **Conjecture #01** (`conjecture-01-viral-ubiquitin-decoy/`, graduated `2026-12-20`) |
 
 ---
 

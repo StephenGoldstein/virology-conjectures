@@ -1,0 +1,19 @@
+model,source,clade,description,seq_len,ub_ident_76,aa49,aa54,tail_75_76,plddt_global,plddt_core_2_70,plddt_tail_71_74,plddt_49,plddt_54,plddt_74,rmsd_2_70_1UBQ_free,rmsd_2_70_3CMM_E1,rmsd_2_70_4II3_E1_ATP,rmsd_2_70_6DC6_hUBA1,rmsd_2_70_5V1Y_Rpn13_chD,rmsd_2_70_5V1Y_Rpn13_chC,rmsd_2_70_2Z59_Rpn13NMR,rmsd_2_70_1P3Q_CUE,rmsd_2_70_1NBF_USP7,rmsd_2_70_2HD5_USP2,rmsd_2_74_1UBQ
+PDB_6KNA_m0,Experimental_NMR,Baculoviridae_Alpha_GrpI,AcMNPV v-Ub NMR (Negi 2020),76,0.7632,Q,K,GG,,,,,,,2.171,2.246,2.215,2.222,2.151,2.292,2.039,2.087,2.24,2.189,2.353
+PDB_9WG9_Ub,Experimental_Xray,Baculoviridae_Alpha_GrpI,AcMNPV v-Ub in USP2 complex (2.1 A),75,0.75,Q,K,G-,,,,,,,0.682,0.699,0.786,0.808,0.96,1.041,0.729,0.472,0.497,0.332,1.3
+BFVD_AF2_F2WLH8,BFVD_AF2,Marseilleviridae,"Lausannevirus dGG (74 aa, Q49 WT)",74,0.9079,Q,R,--,96.76,97.4,86.12,97.62,98.44,70.88,0.361,0.521,0.583,0.64,0.417,0.686,0.504,0.739,0.733,0.697,0.406
+BFVD_AF2_V9SDB1,BFVD_AF2,Marseilleviridae,"Tunisvirus fontaine2 dGG (74 aa, Q49S)",74,0.8289,S,R,--,96.78,97.38,87.02,97.5,98.38,72.75,0.372,0.51,0.58,0.653,0.426,0.683,0.51,0.764,0.768,0.708,0.432
+BFVD_AF2_D2XAP7,BFVD_AF2,Marseilleviridae,"Marseillevirus T19 dGG (75 aa, D32E/K33R/P37F/N-ext)",75,0.8289,Q,R,--,95.47,96.34,83.34,96.56,97.62,66.44,0.354,0.459,0.533,0.605,0.452,0.676,0.481,0.716,0.743,0.66,0.402
+BFVD_AF2_G5CSI0,BFVD_AF2,Imitervirales_Mimiviridae,Megavirus chiliensis dGG (76 aa),76,0.8421,Q,R,--,95.99,97.0,85.16,97.44,98.25,69.5,0.375,0.51,0.57,0.628,0.447,0.696,0.492,0.697,0.707,0.665,0.424
+BFVD_AF2_L7RD23,BFVD_AF2,Imitervirales_Mimiviridae,Moumouvirus dGG (76 aa),76,0.8421,Q,R,--,96.03,96.97,84.92,97.31,98.06,68.38,0.38,0.495,0.556,0.624,0.435,0.689,0.484,0.728,0.759,0.687,0.423
+BFVD_AF2_E3T5C1,BFVD_AF2,Imitervirales_Mimiviridae,Cafeteria roenbergensis virus dG76 (75 aa),75,0.8289,Q,R,G-,96.08,97.19,86.09,97.5,98.25,72.19,0.363,0.51,0.556,0.605,0.447,0.701,0.473,0.681,0.707,0.657,0.432
+BFVD_AF2_A0A2I2L344,BFVD_AF2,Orpheoviridae,Orpheovirus dG76 + R54K (76 aa),76,0.7237,Q,K,G-,96.0,97.11,86.16,97.75,97.81,72.25,0.497,0.587,0.658,0.708,0.567,0.783,0.548,0.76,0.852,0.737,0.62
+AlphaFoldDB_P16709,AlphaFoldDB,Baculoviridae_Alpha_GrpI,"AcMNPV v-Ub (77 aa, R54K)",77,0.7632,Q,K,GG,94.72,96.85,84.53,97.5,98.38,72.25,0.372,0.546,0.601,0.685,0.541,0.74,0.501,0.749,0.748,0.704,0.549
+BFVD_AF2_P16709,BFVD_AF2,Baculoviridae_Alpha_GrpI,AcMNPV v-Ub (BFVD cross-check),77,0.7632,Q,K,GG,94.51,96.68,84.33,97.31,98.31,72.25,0.385,0.549,0.6,0.694,0.541,0.736,0.5,0.744,0.741,0.701,0.556
+AlphaFoldDB_Q2NP30,AlphaFoldDB,Baculoviridae_Alpha_GrpI,"HcNPV v-Ub (79 aa, R54K)",79,0.7763,Q,K,GG,93.87,97.0,83.97,97.62,98.38,70.94,0.385,0.528,0.601,0.667,0.543,0.742,0.483,0.661,0.664,0.62,0.592
+AlphaFoldDB_Q90195,AlphaFoldDB,Baculoviridae_Alpha_GrpII,"SeMNPV v-Ub (80 aa, R54 WT)",80,0.8421,Q,R,GG,93.54,97.75,82.81,98.12,98.62,67.25,0.441,0.544,0.608,0.696,0.431,0.697,0.562,0.798,0.791,0.754,0.566
+AlphaFoldDB_Q91F01,AlphaFoldDB,Baculoviridae_Beta,"CpGV v-Ub (94 aa, R54 WT)",94,0.8158,Q,R,GG,87.02,95.32,82.14,96.69,97.19,68.44,0.437,0.519,0.557,0.646,0.537,0.755,0.508,0.665,0.677,0.633,0.509
+AlphaFoldDB_A0AAF1D269,AlphaFoldDB,Baculoviridae_Beta,"HcGV v-Ub (92 aa, convergent R54K)",92,0.8289,Q,K,GG,84.66,93.44,80.5,95.0,95.44,69.56,0.421,0.517,0.574,0.617,0.55,0.759,0.477,0.622,0.654,0.603,0.5
+AlphaFoldDB_S4W2T1,AlphaFoldDB,Pandoraviridae,Pandoravirus salinus G76D UBL-fusion,186,0.4474,E,L,GD,67.75,83.59,71.64,88.56,80.31,58.94,0.553,0.638,0.681,0.732,0.706,0.849,0.582,0.713,0.687,0.694,0.754
+AlphaFoldDB_W6JL18,AlphaFoldDB,Poxviridae_Entomopox,Alphaentomopoxvirus acuprea v-Ub,77,0.8421,Q,R,GG,95.29,97.38,85.77,97.69,98.38,73.62,0.45,0.587,0.66,0.679,0.427,0.726,0.546,0.778,0.784,0.769,0.585
+AlphaFoldDB_Q5YFG3,AlphaFoldDB,Iridoviridae,Singapore grouper iridovirus v-Ub,77,0.8158,Q,N,GG,95.55,97.58,85.45,97.81,98.5,73.0,0.393,0.526,0.583,0.654,0.467,0.715,0.5,0.716,0.709,0.662,0.547

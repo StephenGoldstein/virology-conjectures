@@ -1,0 +1,385 @@
+{
+  "bit_exact_checks": {
+    "c_E1": {
+      "against_asu": "E1_3CMM",
+      "n_diffs": 0,
+      "diffs": []
+    },
+    "c_E2E3": {
+      "against_asu": "E2E3_4AP4",
+      "n_diffs": 0,
+      "diffs": []
+    },
+    "c_DUB": {
+      "against_asu": "DUB_1NBF_asu",
+      "n_diffs": 0,
+      "diffs": []
+    },
+    "c_UBD": {
+      "against_asu": "UBD_1P3Q_asu",
+      "n_diffs": 0,
+      "diffs": []
+    },
+    "c_Rpn13": {
+      "against_asu": "Rpn13_2Z59_m0",
+      "n_diffs": 0,
+      "diffs": []
+    }
+  },
+  "bio_vs_pilot_diffs": {
+    "c_E1": {
+      "against_bio": "E1_3CMM",
+      "n_diffs": 0,
+      "diffs": []
+    },
+    "c_E2E3": {
+      "against_bio": "E2E3_4AP4",
+      "n_diffs": 0,
+      "diffs": []
+    },
+    "c_DUB": {
+      "against_bio": "DUB_1NBF_bio",
+      "n_diffs": 1,
+      "diffs": [
+        {
+          "pos": 60,
+          "aa": "N",
+          "pilot": 1,
+          "audit_bio_45": 0,
+          "dist_bio": 5.076,
+          "dist_asu": 2.398
+        }
+      ]
+    },
+    "c_UBD": {
+      "against_bio": "UBD_1P3Q_bio",
+      "n_diffs": 2,
+      "diffs": [
+        {
+          "pos": 60,
+          "aa": "N",
+          "pilot": 1,
+          "audit_bio_45": 0,
+          "dist_bio": 9.957,
+          "dist_asu": 3.798
+        },
+        {
+          "pos": 62,
+          "aa": "Q",
+          "pilot": 1,
+          "audit_bio_45": 0,
+          "dist_bio": 13.061,
+          "dist_asu": 2.333
+        }
+      ]
+    },
+    "c_Rpn13": {
+      "against_bio": "Rpn13_2Z59_m0",
+      "n_diffs": 0,
+      "diffs": []
+    }
+  },
+  "sensitivity_tests": [
+    {
+      "definition": "1. Pilot exact (3CMM; 1P3Q-ASU+2Z59m0; <=4.5A)",
+      "n_ubd": 17,
+      "ubd_sites": [
+        6,
+        8,
+        9,
+        35,
+        42,
+        46,
+        47,
+        48,
+        49,
+        60,
+        62,
+        68,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "n_e1ex": 8,
+      "e1ex_sites": [
+        10,
+        11,
+        31,
+        32,
+        33,
+        39,
+        40,
+        51
+      ],
+      "ubd_all_N": 5.33,
+      "ubd_all_S": 77.67,
+      "ubd_all_omega": 0.0239,
+      "ubd_no49_N": 0.0,
+      "ubd_no49_S": 77.0,
+      "ubd_no49_omega": 0.0,
+      "e1ex_N": 17.67,
+      "e1ex_S": 26.33,
+      "e1ex_omega": 0.1144,
+      "fisher_all_p": 2.8854729628787193e-06,
+      "fisher_no49_p": 8.064241552754935e-10
+    },
+    {
+      "definition": "2. Bio-clean Pilot PDBs (1P3Q-bio+2Z59m0; <=4.5A)",
+      "n_ubd": 15,
+      "ubd_sites": [
+        6,
+        8,
+        9,
+        35,
+        42,
+        46,
+        47,
+        48,
+        49,
+        68,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "n_e1ex": 8,
+      "e1ex_sites": [
+        10,
+        11,
+        31,
+        32,
+        33,
+        39,
+        40,
+        51
+      ],
+      "ubd_all_N": 5.33,
+      "ubd_all_S": 73.67,
+      "ubd_all_omega": 0.0278,
+      "ubd_no49_N": 0.0,
+      "ubd_no49_S": 73.0,
+      "ubd_no49_omega": 0.0,
+      "e1ex_N": 17.67,
+      "e1ex_S": 26.33,
+      "e1ex_omega": 0.1144,
+      "fisher_all_p": 5.058310993943555e-06,
+      "fisher_no49_p": 1.5495312625812644e-09
+    },
+    {
+      "definition": "3. Bio-clean Pilot PDBs STRICT <=4.0A",
+      "n_ubd": 14,
+      "ubd_sites": [
+        6,
+        8,
+        9,
+        35,
+        42,
+        46,
+        47,
+        48,
+        49,
+        68,
+        70,
+        71,
+        72,
+        73
+      ],
+      "n_e1ex": 8,
+      "e1ex_sites": [
+        10,
+        11,
+        31,
+        32,
+        33,
+        40,
+        51,
+        74
+      ],
+      "ubd_all_N": 5.33,
+      "ubd_all_S": 62.67,
+      "ubd_all_omega": 0.0319,
+      "ubd_no49_N": 0.0,
+      "ubd_no49_S": 62.0,
+      "ubd_no49_omega": 0.0,
+      "e1ex_N": 11.17,
+      "e1ex_S": 34.83,
+      "e1ex_omega": 0.0658,
+      "fisher_all_p": 0.025268463133132954,
+      "fisher_no49_p": 3.867060504053307e-05
+    },
+    {
+      "definition": "4. 2Z59 ens>=50% + 1P3Q-bio vs 3CMM (<=4.5A)",
+      "n_ubd": 13,
+      "ubd_sites": [
+        8,
+        9,
+        35,
+        42,
+        46,
+        47,
+        48,
+        49,
+        68,
+        70,
+        71,
+        72,
+        73
+      ],
+      "n_e1ex": 9,
+      "e1ex_sites": [
+        10,
+        11,
+        31,
+        32,
+        33,
+        39,
+        40,
+        51,
+        74
+      ],
+      "ubd_all_N": 5.33,
+      "ubd_all_S": 59.67,
+      "ubd_all_omega": 0.0356,
+      "ubd_no49_N": 0.0,
+      "ubd_no49_S": 59.0,
+      "ubd_no49_omega": 0.0,
+      "e1ex_N": 17.67,
+      "e1ex_S": 37.33,
+      "e1ex_omega": 0.0957,
+      "fisher_all_p": 0.0008343842288527706,
+      "fisher_no49_p": 3.596437744723013e-07
+    },
+    {
+      "definition": "5. Pure X-ray consensus (E1 vs CUE+5V1Y+UIM; <=4.5A)",
+      "n_ubd": 14,
+      "ubd_sites": [
+        6,
+        8,
+        9,
+        35,
+        42,
+        46,
+        47,
+        48,
+        49,
+        68,
+        70,
+        71,
+        72,
+        73
+      ],
+      "n_e1ex": 9,
+      "e1ex_sites": [
+        10,
+        11,
+        31,
+        32,
+        33,
+        39,
+        40,
+        51,
+        74
+      ],
+      "ubd_all_N": 5.33,
+      "ubd_all_S": 62.67,
+      "ubd_all_omega": 0.0319,
+      "ubd_no49_N": 0.0,
+      "ubd_no49_S": 62.0,
+      "ubd_no49_omega": 0.0,
+      "e1ex_N": 17.67,
+      "e1ex_S": 37.33,
+      "e1ex_omega": 0.0957,
+      "fisher_all_p": 0.00040904721455985285,
+      "fisher_no49_p": 2.1685221382464917e-07
+    },
+    {
+      "definition": "6. Pure X-ray consensus STRICT <=4.0A",
+      "n_ubd": 13,
+      "ubd_sites": [
+        8,
+        9,
+        35,
+        42,
+        46,
+        47,
+        48,
+        49,
+        68,
+        70,
+        71,
+        72,
+        73
+      ],
+      "n_e1ex": 10,
+      "e1ex_sites": [
+        6,
+        10,
+        11,
+        31,
+        32,
+        33,
+        39,
+        40,
+        51,
+        74
+      ],
+      "ubd_all_N": 5.33,
+      "ubd_all_S": 59.67,
+      "ubd_all_omega": 0.0356,
+      "ubd_no49_N": 0.0,
+      "ubd_no49_S": 59.0,
+      "ubd_no49_omega": 0.0,
+      "e1ex_N": 17.67,
+      "e1ex_S": 40.33,
+      "e1ex_omega": 0.0849,
+      "fisher_all_p": 0.0010782261098597273,
+      "fisher_no49_p": 6.772461447139045e-07
+    },
+    {
+      "definition": "7. Human E1 6DC6 vs 5V1Y+1P3Q-bio (<=4.5A)",
+      "n_ubd": 13,
+      "ubd_sites": [
+        6,
+        8,
+        9,
+        35,
+        42,
+        46,
+        47,
+        48,
+        49,
+        68,
+        70,
+        71,
+        73
+      ],
+      "n_e1ex": 10,
+      "e1ex_sites": [
+        10,
+        11,
+        31,
+        32,
+        33,
+        39,
+        40,
+        51,
+        72,
+        74
+      ],
+      "ubd_all_N": 5.33,
+      "ubd_all_S": 62.67,
+      "ubd_all_omega": 0.0318,
+      "ubd_no49_N": 0.0,
+      "ubd_no49_S": 62.0,
+      "ubd_no49_omega": 0.0,
+      "e1ex_N": 17.67,
+      "e1ex_S": 37.33,
+      "e1ex_omega": 0.1032,
+      "fisher_all_p": 0.00040904721455985285,
+      "fisher_no49_p": 2.1685221382464917e-07
+    }
+  ]
+}

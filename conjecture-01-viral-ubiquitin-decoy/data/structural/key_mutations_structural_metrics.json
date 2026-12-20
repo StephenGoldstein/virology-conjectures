@@ -1,0 +1,1580 @@
+{
+  "af2_validation_acMNPV": {
+    "AFDB_P16709_vs_9WG9_Xray_2_70_A": 0.678,
+    "BFVD_P16709_vs_9WG9_Xray_2_70_A": 0.678,
+    "AFDB_vs_BFVD_P16709_2_70_A": 0.096,
+    "9WG9_Xray_vs_6KNA_NMR_2_70_A": 2.19
+  },
+  "e1_tail_channel_distances": {
+    "3CMM_ScUba1": {
+      "e1_cat_cys": "A:CYS600",
+      "nuc_ligand": null,
+      "distances_A": {
+        "R72": {
+          "C_to_catCys_SG": 31.55
+        },
+        "L73": {
+          "C_to_catCys_SG": 31.91
+        },
+        "R74": {
+          "C_to_catCys_SG": 31.62
+        },
+        "G75": {
+          "C_to_catCys_SG": 34.4
+        },
+        "G76": {
+          "C_to_catCys_SG": 37.47
+        }
+      },
+      "R74C_to_G76C_span_A": 7.07
+    },
+    "4II2_SpUba1": {
+      "e1_cat_cys": "A:CYS593",
+      "nuc_ligand": "ATP",
+      "distances_A": {
+        "R72": {
+          "C_to_catCys_SG": 31.21,
+          "C_to_nuc_P": 14.74,
+          "C_to_Mg2": 19.85
+        },
+        "L73": {
+          "C_to_catCys_SG": 31.5,
+          "C_to_nuc_P": 11.38,
+          "C_to_Mg2": 16.48
+        },
+        "R74": {
+          "C_to_catCys_SG": 31.27,
+          "C_to_nuc_P": 8.32,
+          "C_to_Mg2": 13.05
+        },
+        "G75": {
+          "C_to_catCys_SG": 33.79,
+          "C_to_nuc_P": 5.97,
+          "C_to_Mg2": 11.55
+        },
+        "G76": {
+          "C_to_catCys_SG": 36.66,
+          "C_to_nuc_P": 4.13,
+          "C_to_Mg2": 10.15
+        }
+      },
+      "R74C_to_G76C_span_A": 6.21
+    },
+    "4II3_SpUba1": {
+      "e1_cat_cys": "A:CYS593",
+      "nuc_ligand": "ATP",
+      "distances_A": {
+        "R72": {
+          "C_to_catCys_SG": 29.26,
+          "C_to_nuc_P": 14.79,
+          "C_to_Mg2": 20.23
+        },
+        "L73": {
+          "C_to_catCys_SG": 29.24,
+          "C_to_nuc_P": 11.44,
+          "C_to_Mg2": 16.87
+        },
+        "R74": {
+          "C_to_catCys_SG": 28.82,
+          "C_to_nuc_P": 8.56,
+          "C_to_Mg2": 13.65
+        },
+        "G75": {
+          "C_to_catCys_SG": 31.31,
+          "C_to_nuc_P": 6.42,
+          "C_to_Mg2": 12.36
+        },
+        "G76": {
+          "C_to_catCys_SG": 33.97,
+          "C_to_nuc_P": 3.67,
+          "C_to_Mg2": 10.32
+        }
+      },
+      "R74C_to_G76C_span_A": 6.51
+    },
+    "4NNJ_ScUba1A": {
+      "e1_cat_cys": "A:CYS600",
+      "nuc_ligand": "AMP",
+      "distances_A": {
+        "R72": {
+          "C_to_catCys_SG": 30.25
+        },
+        "L73": {
+          "C_to_catCys_SG": 30.47
+        },
+        "R74": {
+          "C_to_catCys_SG": 30.19
+        },
+        "G75": {
+          "C_to_catCys_SG": 32.79
+        },
+        "G76": {
+          "C_to_catCys_SG": 35.57
+        }
+      },
+      "R74C_to_G76C_span_A": 6.66
+    },
+    "4NNJ_ScUba1T": {
+      "e1_cat_cys": "C:CYS600",
+      "nuc_ligand": "AMP",
+      "distances_A": {
+        "R72": {
+          "C_to_catCys_SG": 12.46
+        },
+        "L73": {
+          "C_to_catCys_SG": 10.18
+        },
+        "R74": {
+          "C_to_catCys_SG": 6.98
+        },
+        "G75": {
+          "C_to_catCys_SG": 4.05
+        },
+        "G76": {
+          "C_to_catCys_SG": 1.73
+        }
+      },
+      "R74C_to_G76C_span_A": 6.91
+    },
+    "6DC6_hUBA1": {
+      "e1_cat_cys": "A:CYS632",
+      "nuc_ligand": "POP",
+      "distances_A": {
+        "R72": {
+          "C_to_nuc_P": 17.13,
+          "C_to_Mg2": 20.23
+        },
+        "L73": {
+          "C_to_nuc_P": 13.8,
+          "C_to_Mg2": 16.75
+        },
+        "R74": {
+          "C_to_nuc_P": 10.58,
+          "C_to_Mg2": 13.35
+        },
+        "G75": {
+          "C_to_nuc_P": 8.89,
+          "C_to_Mg2": 11.78
+        },
+        "G76": {
+          "C_to_nuc_P": 7.54,
+          "C_to_Mg2": 9.64
+        }
+      },
+      "R74C_to_G76C_span_A": 6.54
+    }
+  },
+  "dub_tail_channel_distances": {
+    "1NBF_USP7": {
+      "dub_cat_cys": "B:CYS223",
+      "R74_C_to_catCys_SG": 6.88,
+      "G75_C_to_catCys_SG": 3.7
+    },
+    "2HD5_USP2": {
+      "dub_cat_cys": "A:CYS223",
+      "R74_C_to_catCys_SG": 10.38,
+      "G75_C_to_catCys_SG": 6.91,
+      "G76_C_to_catCys_SG": 4.19
+    },
+    "9WG9_USP2v": {
+      "dub_cat_cys": "A:CYS276",
+      "R74_C_to_catCys_SG": 7.2,
+      "G75_C_to_catCys_SG": 3.77
+    }
+  },
+  "key_site_contacts": {
+    "D32": {
+      "E1_3CMM": {
+        "min_dist_A": 3.017,
+        "closest": "C:ARG202.NH1",
+        "hbonds": "B:ASP32.O--A:ARG202.NH1(3.14A); D:ASP32.O--C:ARG202.NH1(3.02A); D:ASP32.O--C:ARG202.NH2(3.28A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 6,
+        "n_atom_contacts_4.5A": 8
+      },
+      "E1_4II3": {
+        "min_dist_A": 2.815,
+        "closest": "C:ARG201.NH1",
+        "hbonds": "B:ASP32.O--A:ARG201.NH1(3.36A); D:ASP32.O--C:ARG201.NH1(2.81A); D:ASP32.O--C:ARG201.NH2(3.37A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 7,
+        "n_atom_contacts_4.5A": 9
+      },
+      "E1_6DC6_hUBA1": {
+        "min_dist_A": 3.657,
+        "closest": "A:ARG239.NH1",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 1,
+        "n_atom_contacts_4.5A": 4
+      },
+      "E2E3_4AP4": {
+        "min_dist_A": 3.411,
+        "closest": "A:TYR258.CE1",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 2,
+        "n_atom_contacts_4.5A": 5
+      }
+    },
+    "D39": {
+      "E1_3CMM": {
+        "min_dist_A": 4.276,
+        "closest": "C:ARG590.CB",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 0,
+        "n_atom_contacts_4.5A": 1
+      },
+      "E1_4II3": {
+        "min_dist_A": 3.367,
+        "closest": "C:GLN583.OE1",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 3,
+        "n_atom_contacts_4.5A": 9
+      },
+      "E1_6DC6_hUBA1": {
+        "min_dist_A": 3.437,
+        "closest": "A:GLN622.O",
+        "hbonds": "B:ASP39.O--A:GLN622.O(3.44A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 3,
+        "n_atom_contacts_4.5A": 9
+      },
+      "DUB_2HD5_USP2": {
+        "min_dist_A": 5.549,
+        "closest": "A:ARG287.NH2",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 0,
+        "n_atom_contacts_4.5A": 0
+      },
+      "DUB_4FJV_OTUB2": {
+        "min_dist_A": 4.043,
+        "closest": "C:MET199.CG",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 0,
+        "n_atom_contacts_4.5A": 2
+      }
+    },
+    "Q40": {
+      "E1_3CMM": {
+        "min_dist_A": 3.297,
+        "closest": "A:PRO592.CB",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 7,
+        "n_atom_contacts_4.5A": 18
+      },
+      "E1_4II3": {
+        "min_dist_A": 3.182,
+        "closest": "C:PRO585.CA",
+        "hbonds": "B:GLN40.NE2--A:GLN583.OE1(3.50A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 18,
+        "n_atom_contacts_4.5A": 43
+      },
+      "E1_6DC6_hUBA1": {
+        "min_dist_A": 3.217,
+        "closest": "C:PRO624.CB",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 10,
+        "n_atom_contacts_4.5A": 31
+      },
+      "DUB_1NBF_bio": {
+        "min_dist_A": 2.431,
+        "closest": "A:ASP416.O",
+        "hbonds": "C:GLN40.NE2--B:ASN418.OD1(2.71A); C:GLN40.NE2--B:ASN418.ND2(2.71A); D:GLN40.OE1--A:ASP416.O(2.43A); D:GLN40.NE2--A:ASP416.O(3.47A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 9,
+        "n_atom_contacts_4.5A": 15
+      },
+      "DUB_2HD5_USP2": {
+        "min_dist_A": 3.873,
+        "closest": "A:THR418.OG1",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 2,
+        "n_atom_contacts_4.5A": 3
+      },
+      "DUB_9WG9_USP2v": {
+        "min_dist_A": 3.768,
+        "closest": "A:MET554.CE",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 2,
+        "n_atom_contacts_4.5A": 3
+      },
+      "DUB_4FJV_OTUB2": {
+        "min_dist_A": 2.796,
+        "closest": "A:HIS206.NE2",
+        "hbonds": "B:GLN40.OE1--A:ASN204.ND2(3.14A); B:GLN40.OE1--A:HIS206.NE2(2.80A); B:GLN40.NE2--A:ASN204.OD1(3.07A); D:GLN40.OE1--C:ASN204.ND2(2.82A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 28,
+        "n_atom_contacts_4.5A": 39
+      },
+      "E2E3_4AP4": {
+        "min_dist_A": 2.863,
+        "closest": "A:ARG246.NH1",
+        "hbonds": "C:GLN40.OE1--A:ARG246.NH1(2.86A); F:GLN40.OE1--A:ARG181.NH1(2.92A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 9,
+        "n_atom_contacts_4.5A": 18
+      }
+    },
+    "Q49": {
+      "E1_3CMM": {
+        "min_dist_A": 2.84,
+        "closest": "A:ILE912.CD1",
+        "hbonds": "B:GLN49.NE2--A:SER909.OG(3.41A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 7,
+        "n_atom_contacts_4.5A": 17
+      },
+      "E1_4II3": {
+        "min_dist_A": 3.225,
+        "closest": "A:ILE901.CD1",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 4,
+        "n_atom_contacts_4.5A": 12
+      },
+      "E1_6DC6_hUBA1": {
+        "min_dist_A": 3.416,
+        "closest": "C:LEU940.CD1",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 9,
+        "n_atom_contacts_4.5A": 17
+      },
+      "Rpn13_5V1Y_Xray": {
+        "min_dist_A": 4.423,
+        "closest": "B:ILE74.CD1",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 0,
+        "n_atom_contacts_4.5A": 1
+      },
+      "Rpn13_2Z59_m0": {
+        "min_dist_A": 3.218,
+        "closest": "A:PHE76.CZ",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 7,
+        "n_atom_contacts_4.5A": 13
+      },
+      "UBD_1P3Q_bio": {
+        "min_dist_A": 3.672,
+        "closest": "R:LEU447.CD1",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 2,
+        "n_atom_contacts_4.5A": 4
+      },
+      "UBD_2D3G_UIM": {
+        "min_dist_A": 3.568,
+        "closest": "P:LEU265.CD1",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 3,
+        "n_atom_contacts_4.5A": 7
+      },
+      "DUB_1NBF_bio": {
+        "min_dist_A": 2.987,
+        "closest": "A:GLU298.OE1",
+        "hbonds": "C:GLN49.NE2--B:GLU298.OE1(3.33A); D:GLN49.NE2--A:GLU298.OE1(2.99A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 9,
+        "n_atom_contacts_4.5A": 14
+      },
+      "DUB_2HD5_USP2": {
+        "min_dist_A": 2.832,
+        "closest": "A:GLU298.OE1",
+        "hbonds": "B:GLN49.NE2--A:GLU298.OE1(2.83A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 13,
+        "n_atom_contacts_4.5A": 21
+      },
+      "DUB_9WG9_USP2v": {
+        "min_dist_A": 2.783,
+        "closest": "A:GLU360.OE2",
+        "hbonds": "B:GLN49.NE2--A:GLU360.OE2(2.78A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 13,
+        "n_atom_contacts_4.5A": 23
+      },
+      "DUB_4FJV_OTUB2": {
+        "min_dist_A": 3.135,
+        "closest": "A:ASP155.OD2",
+        "hbonds": "B:GLN49.OE1--A:ASP155.OD2(3.13A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 3,
+        "n_atom_contacts_4.5A": 10
+      },
+      "E2E3_4AP4": {
+        "min_dist_A": 3.355,
+        "closest": "B:SER108.OG",
+        "hbonds": "C:GLN49.N--B:SER108.OG(3.35A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 7,
+        "n_atom_contacts_4.5A": 16
+      }
+    },
+    "R54": {},
+    "R72": {
+      "E1_3CMM": {
+        "min_dist_A": 2.767,
+        "closest": "A:GLN576.OE1",
+        "hbonds": "B:ARG72.NE--A:ASP591.OD2(3.27A); B:ARG72.NH1--A:GLN576.OE1(2.77A); B:ARG72.NH1--A:TYR586.O(2.81A); B:ARG72.NH2--A:TYR586.O(2.95A)",
+        "salt_bridges": "B:ARG72.NE--A:ASP591.OD1(3.69A); B:ARG72.NE--A:ASP591.OD2(3.27A); D:ARG72.NE--C:ASP591.OD2(3.06A); D:ARG72.NH2--C:ASP591.OD2(3.02A)",
+        "n_atom_contacts_4.0A": 42,
+        "n_atom_contacts_4.5A": 82
+      },
+      "E1_4II3": {
+        "min_dist_A": 2.511,
+        "closest": "C:ASP584.OD2",
+        "hbonds": "B:ARG72.NE--A:ASP584.OD2(3.05A); B:ARG72.NH1--A:GLN569.OE1(2.80A); B:ARG72.NH1--A:TYR579.O(2.78A); B:ARG72.NH1--A:SER582.OG(3.39A)",
+        "salt_bridges": "B:ARG72.NE--A:ASP584.OD1(3.81A); B:ARG72.NE--A:ASP584.OD2(3.05A); B:ARG72.NH2--A:ASP584.OD2(2.96A); D:ARG72.NE--C:ASP584.OD2(2.51A)",
+        "n_atom_contacts_4.0A": 40,
+        "n_atom_contacts_4.5A": 80
+      },
+      "E1_6DC6_hUBA1": {
+        "min_dist_A": 2.531,
+        "closest": "A:ASP623.OD2",
+        "hbonds": "B:ARG72.NE--A:ASP623.OD1(3.50A); B:ARG72.NE--A:ASP623.OD2(3.17A); B:ARG72.NH1--A:GLN608.OE1(2.57A); B:ARG72.NH1--A:TYR618.O(3.17A)",
+        "salt_bridges": "B:ARG72.NE--A:ASP623.OD1(3.50A); B:ARG72.NE--A:ASP623.OD2(3.17A); B:ARG72.NH2--A:ASP623.OD2(2.53A); D:ARG72.NE--C:ASP623.OD1(3.57A)",
+        "n_atom_contacts_4.0A": 47,
+        "n_atom_contacts_4.5A": 84
+      },
+      "Rpn13_2Z59_m0": {
+        "min_dist_A": 2.762,
+        "closest": "A:SER55.OG",
+        "hbonds": "B:ARG72.NE--A:SER55.OG(2.76A); B:ARG72.NH2--A:ASP53.O(2.95A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 12,
+        "n_atom_contacts_4.5A": 23
+      },
+      "UBD_2D3G_UIM": {
+        "min_dist_A": 2.775,
+        "closest": "P:GLU259.OE1",
+        "hbonds": "A:ARG72.O--P:GLU259.OE1(2.78A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 7,
+        "n_atom_contacts_4.5A": 15
+      },
+      "DUB_1NBF_bio": {
+        "min_dist_A": 2.846,
+        "closest": "A:GLU298.OE2",
+        "hbonds": "C:ARG72.O--B:ASN460.ND2(3.34A); C:ARG72.NH1--B:GLU298.OE1(3.26A); C:ARG72.NH1--B:GLU298.OE2(3.32A); D:ARG72.O--A:ASN418.OD1(3.09A)",
+        "salt_bridges": "C:ARG72.NH1--B:GLU298.OE1(3.26A); C:ARG72.NH1--B:GLU298.OE2(3.32A); D:ARG72.NE--A:GLU298.OE2(3.88A); D:ARG72.NH1--A:GLU298.OE1(2.88A)",
+        "n_atom_contacts_4.0A": 18,
+        "n_atom_contacts_4.5A": 37
+      },
+      "DUB_2HD5_USP2": {
+        "min_dist_A": 2.774,
+        "closest": "A:GLU298.OE2",
+        "hbonds": "B:ARG72.O--A:THR460.O(3.43A); B:ARG72.NE--A:GLU298.OE2(2.77A); B:ARG72.NH2--A:ARG287.NH2(3.44A); B:ARG72.NH2--A:GLU298.OE1(3.14A)",
+        "salt_bridges": "B:ARG72.NE--A:GLU298.OE1(3.73A); B:ARG72.NE--A:GLU298.OE2(2.77A); B:ARG72.NH2--A:GLU298.OE1(3.14A); B:ARG72.NH2--A:GLU298.OE2(3.67A)",
+        "n_atom_contacts_4.0A": 29,
+        "n_atom_contacts_4.5A": 50
+      },
+      "DUB_9WG9_USP2v": {
+        "min_dist_A": 2.854,
+        "closest": "A:GLU360.OE1",
+        "hbonds": "B:ARG72.NE--A:GLU360.OE1(2.85A); B:ARG72.NH2--A:GLU360.OE2(3.04A)",
+        "salt_bridges": "B:ARG72.NE--A:GLU360.OE1(2.85A); B:ARG72.NE--A:GLU360.OE2(3.68A); B:ARG72.NH2--A:GLU360.OE1(3.72A); B:ARG72.NH2--A:GLU360.OE2(3.04A)",
+        "n_atom_contacts_4.0A": 19,
+        "n_atom_contacts_4.5A": 32
+      },
+      "DUB_4FJV_OTUB2": {
+        "min_dist_A": 3.635,
+        "closest": "C:TYR195.CE2",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 2,
+        "n_atom_contacts_4.5A": 7
+      },
+      "E2E3_4AP4": {
+        "min_dist_A": 2.868,
+        "closest": "A:ARG181.NH1",
+        "hbonds": "C:ARG72.O--A:ARG246.NH1(2.91A); C:ARG72.O--A:ARG246.NH2(3.23A); F:ARG72.O--A:ARG181.NH1(2.87A); F:ARG72.O--A:ARG181.NH2(3.18A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 8,
+        "n_atom_contacts_4.5A": 11
+      }
+    },
+    "R74": {
+      "E1_3CMM": {
+        "min_dist_A": 2.583,
+        "closest": "C:THR568.O",
+        "hbonds": "B:ARG74.O--A:THR568.O(2.81A); D:ARG74.O--C:THR568.O(2.58A); D:ARG74.NH1--C:GLU594.OE1(2.89A)",
+        "salt_bridges": "D:ARG74.NH1--C:GLU594.OE1(2.89A); D:ARG74.NH2--C:GLU594.OE1(3.75A)",
+        "n_atom_contacts_4.0A": 12,
+        "n_atom_contacts_4.5A": 27
+      },
+      "E1_4II3": {
+        "min_dist_A": 2.843,
+        "closest": "A:ARG542.NH1",
+        "hbonds": "B:ARG74.O--A:ASP537.O(3.22A); B:ARG74.O--A:ARG542.NH1(2.84A); B:ARG74.O--A:ARG542.NH2(2.86A); B:ARG74.NH1--A:ASP537.O(3.15A)",
+        "salt_bridges": "B:ARG74.NH2--A:GLU587.OE2(3.90A); D:ARG74.NE--C:GLU587.OE2(3.71A); D:ARG74.NH2--C:GLU587.OE2(3.60A)",
+        "n_atom_contacts_4.0A": 22,
+        "n_atom_contacts_4.5A": 45
+      },
+      "E1_6DC6_hUBA1": {
+        "min_dist_A": 2.434,
+        "closest": "A:ARG581.NH1",
+        "hbonds": "B:ARG74.O--A:LEU575.O(3.35A); B:ARG74.O--A:ARG581.NH1(2.43A); B:ARG74.O--A:ARG581.NH2(3.06A); B:ARG74.NE--A:GLU626.OE2(3.48A)",
+        "salt_bridges": "B:ARG74.NE--A:GLU626.OE2(3.48A); B:ARG74.NH2--A:GLU626.OE2(3.41A)",
+        "n_atom_contacts_4.0A": 23,
+        "n_atom_contacts_4.5A": 46
+      },
+      "Rpn13_2Z59_m0": {
+        "min_dist_A": 4.246,
+        "closest": "A:ASP53.OD2",
+        "hbonds": "",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 0,
+        "n_atom_contacts_4.5A": 2
+      },
+      "DUB_1NBF_bio": {
+        "min_dist_A": 2.993,
+        "closest": "B:HIS456.NE2",
+        "hbonds": "C:ARG74.N--B:ASN460.O(3.38A); C:ARG74.O--B:HIS456.NE2(2.99A); C:ARG74.NH1--B:GLN293.O(3.34A); D:ARG74.O--A:GLN293.OE1(3.43A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 24,
+        "n_atom_contacts_4.5A": 68
+      },
+      "DUB_2HD5_USP2": {
+        "min_dist_A": 2.858,
+        "closest": "A:HIS456.NE2",
+        "hbonds": "B:ARG74.N--A:THR460.O(2.93A); B:ARG74.O--A:HIS456.NE2(2.86A); B:ARG74.O--A:GLY463.N(3.50A); B:ARG74.NH1--A:THR460.O(2.96A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 26,
+        "n_atom_contacts_4.5A": 70
+      },
+      "DUB_9WG9_USP2v": {
+        "min_dist_A": 2.867,
+        "closest": "A:HIS549.NE2",
+        "hbonds": "B:ARG74.N--A:THR553.O(3.03A); B:ARG74.O--A:HIS549.NE2(2.87A); B:ARG74.O--A:GLY555.O(3.16A); B:ARG74.O--A:GLY556.N(3.44A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 23,
+        "n_atom_contacts_4.5A": 58
+      },
+      "DUB_4FJV_OTUB2": {
+        "min_dist_A": 2.663,
+        "closest": "C:TYR220.OH",
+        "hbonds": "B:ARG74.N--A:TYR220.OH(3.37A); B:ARG74.O--A:TYR220.OH(2.77A); D:ARG74.N--C:ASP176.OD1(3.49A); D:ARG74.N--C:TYR220.OH(3.32A)",
+        "salt_bridges": "B:ARG74.NE--A:GLU174.OE1(3.53A); B:ARG74.NE--A:GLU174.OE2(3.89A); B:ARG74.NH1--A:GLU174.OE2(3.67A); D:ARG74.NH1--C:GLU174.OE2(3.84A)",
+        "n_atom_contacts_4.0A": 23,
+        "n_atom_contacts_4.5A": 57
+      },
+      "E2E3_4AP4": {
+        "min_dist_A": 2.915,
+        "closest": "B:ASP87.OD1",
+        "hbonds": "C:ARG74.N--B:ASP87.OD1(2.91A); C:ARG74.N--B:ASP87.OD2(3.36A); C:ARG74.O--B:ASP87.N(3.12A); C:ARG74.O--B:ASP87.OD1(3.30A)",
+        "salt_bridges": "F:ARG74.NH2--E:ASP116.OD2(3.70A)",
+        "n_atom_contacts_4.0A": 18,
+        "n_atom_contacts_4.5A": 32
+      }
+    },
+    "G75": {
+      "E1_3CMM": {
+        "min_dist_A": 2.746,
+        "closest": "C:THR568.N",
+        "hbonds": "B:GLY75.N--A:ARG549.NH1(3.26A); B:GLY75.O--A:THR568.N(2.78A); B:GLY75.O--A:THR568.O(3.11A); B:GLY75.O--A:THR568.OG1(3.41A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 24,
+        "n_atom_contacts_4.5A": 40
+      },
+      "E1_4II3": {
+        "min_dist_A": 2.618,
+        "closest": "C:THR561.N",
+        "hbonds": "B:GLY75.N--A:THR561.O(3.27A); B:GLY75.O--A:ARG542.NH2(3.39A); B:GLY75.O--A:THR561.N(2.64A); B:GLY75.O--A:THR561.O(3.43A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 14,
+        "n_atom_contacts_4.5A": 32
+      },
+      "E1_6DC6_hUBA1": {
+        "min_dist_A": 2.735,
+        "closest": "C:THR600.N",
+        "hbonds": "B:GLY75.N--A:THR600.O(3.06A); B:GLY75.O--A:ARG581.NH2(3.43A); B:GLY75.O--A:THR600.N(2.76A); B:GLY75.O--A:THR600.O(3.29A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 16,
+        "n_atom_contacts_4.5A": 32
+      },
+      "DUB_1NBF_bio": {
+        "min_dist_A": 2.879,
+        "closest": "B:HIS294.N",
+        "hbonds": "C:GLY75.N--B:HIS294.O(2.98A); C:GLY75.O--B:HIS294.N(2.88A); C:GLY75.O--B:HIS294.O(3.45A); D:GLY75.N--A:HIS294.O(2.98A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 30,
+        "n_atom_contacts_4.5A": 58
+      },
+      "DUB_2HD5_USP2": {
+        "min_dist_A": 2.951,
+        "closest": "A:GLN294.O",
+        "hbonds": "B:GLY75.N--A:GLN294.N(3.44A); B:GLY75.N--A:GLN294.O(2.95A); B:GLY75.O--A:GLN294.N(2.98A); B:GLY75.O--A:GLN294.O(3.09A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 31,
+        "n_atom_contacts_4.5A": 57
+      },
+      "DUB_9WG9_USP2v": {
+        "min_dist_A": 3.241,
+        "closest": "A:GLN356.N",
+        "hbonds": "B:GLY75.N--A:GLN356.O(3.29A); B:GLY75.O--A:GLN356.N(3.24A); B:GLY75.O--A:GLN356.O(3.30A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 28,
+        "n_atom_contacts_4.5A": 55
+      },
+      "DUB_4FJV_OTUB2": {
+        "min_dist_A": 3.035,
+        "closest": "C:CYS175.N",
+        "hbonds": "B:GLY75.N--A:CYS175.O(3.32A); B:GLY75.O--A:CYS175.N(3.12A); D:GLY75.N--C:CYS175.O(3.36A); D:GLY75.O--C:CYS175.N(3.03A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 19,
+        "n_atom_contacts_4.5A": 44
+      },
+      "E2E3_4AP4": {
+        "min_dist_A": 2.669,
+        "closest": "E:ASN114.ND2",
+        "hbonds": "C:GLY75.O--B:ASN114.ND2(2.73A); F:GLY75.O--E:ASN114.ND2(2.67A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 10,
+        "n_atom_contacts_4.5A": 23
+      }
+    },
+    "G76": {
+      "E1_3CMM": {
+        "min_dist_A": 2.733,
+        "closest": "A:ILE445.N",
+        "hbonds": "B:GLY76.N--A:LEU543.O(3.41A); B:GLY76.O--A:ALA444.N(3.23A); B:GLY76.O--A:ILE445.N(2.73A); D:GLY76.OXT--C:ILE445.N(2.98A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 21,
+        "n_atom_contacts_4.5A": 37
+      },
+      "E1_4II3": {
+        "min_dist_A": 2.681,
+        "closest": "C:ATP1103.O1A",
+        "hbonds": "B:GLY76.N--A:LEU536.O(3.41A); B:GLY76.O--A:ATP1103.O1A(2.82A); B:GLY76.O--A:ATP1103.O2A(2.76A); B:GLY76.OXT--A:ILE438.N(3.37A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 29,
+        "n_atom_contacts_4.5A": 52
+      },
+      "E1_6DC6_hUBA1": {
+        "min_dist_A": 2.911,
+        "closest": "C:ILE479.N",
+        "hbonds": "B:GLY76.OXT--A:ALA478.N(3.45A); B:GLY76.OXT--A:ILE479.N(3.10A); D:GLY76.O--C:ARG515.NH2(3.46A); D:GLY76.OXT--C:ALA478.N(3.07A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 19,
+        "n_atom_contacts_4.5A": 32
+      },
+      "DUB_2HD5_USP2": {
+        "min_dist_A": 2.95,
+        "closest": "A:CYS223.CB",
+        "hbonds": "B:GLY76.N--A:GLY463.O(3.18A); B:GLY76.O--A:CYS223.N(3.21A); B:GLY76.OXT--A:ASN221.ND2(3.15A); B:GLY76.OXT--A:GLN293.NE2(2.98A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 30,
+        "n_atom_contacts_4.5A": 64
+      },
+      "E2E3_4AP4": {
+        "min_dist_A": 1.318,
+        "closest": "B:LYS85.NZ",
+        "hbonds": "C:GLY76.N--B:LYS85.O(2.77A); C:GLY76.O--B:ASN77.ND2(2.93A); C:GLY76.O--B:LYS85.NZ(2.16A); C:GLY76.O--B:ASP117.O(3.01A)",
+        "salt_bridges": "",
+        "n_atom_contacts_4.0A": 34,
+        "n_atom_contacts_4.5A": 57
+      }
+    }
+  },
+  "superposed_marseille_analysis": {
+    "Tunisvirus_V9SDB1_Q49S": {
+      "E1_3CMM": {
+        "sup_rmsd_2_70": 0.51,
+        "probes": {
+          "D32": {
+            "sc_min_dist_A": 6.65,
+            "closest_partner": "A:ARG202.NH1",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 6.39,
+            "closest_partner": "A:PRO593.CD",
+            "sc_hbonds_3.5A": []
+          },
+          "Q40": {
+            "sc_min_dist_A": 2.59,
+            "closest_partner": "A:PRO593.CD",
+            "sc_hbonds_3.5A": []
+          },
+          "S49": {
+            "sc_min_dist_A": 2.78,
+            "closest_partner": "A:SER909.OG",
+            "sc_hbonds_3.5A": [
+              "S49.OG--A:SER909.OG(2.78A)"
+            ]
+          },
+          "R74": {
+            "sc_min_dist_A": 2.53,
+            "closest_partner": "A:PRO593.CD",
+            "sc_hbonds_3.5A": []
+          }
+        },
+        "n_severe_clashes_lt2.2A": 4,
+        "severe_clashes": [
+          "G47.O--A:SER909.CA(2.03A)",
+          "R72.O--A:PRO592.CD(0.97A)",
+          "L73.C--A:ASP591.O(0.70A)",
+          "R74.N--A:ASP591.O(0.70A)"
+        ]
+      },
+      "E1_4II3": {
+        "sup_rmsd_2_70": 0.58,
+        "probes": {
+          "D32": {
+            "sc_min_dist_A": 6.54,
+            "closest_partner": "A:ARG201.NH2",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 2.02,
+            "closest_partner": "A:GLN583.OE1",
+            "sc_hbonds_3.5A": [
+              "D39.OD2--A:GLN583.OE1(2.02A)"
+            ]
+          },
+          "Q40": {
+            "sc_min_dist_A": 2.4,
+            "closest_partner": "A:PRO585.CB",
+            "sc_hbonds_3.5A": [
+              "Q40.NE2--A:PRO585.N(3.28A)"
+            ]
+          },
+          "S49": {
+            "sc_min_dist_A": 3.27,
+            "closest_partner": "A:ILE901.CD1",
+            "sc_hbonds_3.5A": [
+              "S49.OG--A:SER898.OG(3.30A)",
+              "S49.OG--A:ASP899.O(3.36A)"
+            ]
+          },
+          "R74": {
+            "sc_min_dist_A": 1.49,
+            "closest_partner": "A:ASP584.O",
+            "sc_hbonds_3.5A": []
+          }
+        },
+        "n_severe_clashes_lt2.2A": 4,
+        "severe_clashes": [
+          "D39.OD2--A:GLN583.OE1(2.02A)",
+          "R72.O--A:PRO585.CD(1.72A)",
+          "L73.CA--A:ASP584.CB(0.85A)",
+          "R74.N--A:ASP584.C(0.78A)"
+        ]
+      },
+      "E1_6DC6": {
+        "sup_rmsd_2_70": 0.653,
+        "probes": {
+          "D32": {
+            "sc_min_dist_A": 6.69,
+            "closest_partner": "A:ARG239.NH2",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 3.21,
+            "closest_partner": "A:GLN622.OE1",
+            "sc_hbonds_3.5A": [
+              "D39.OD2--A:GLN622.OE1(3.21A)"
+            ]
+          },
+          "Q40": {
+            "sc_min_dist_A": 2.74,
+            "closest_partner": "A:PRO624.CA",
+            "sc_hbonds_3.5A": []
+          },
+          "S49": {
+            "sc_min_dist_A": 3.35,
+            "closest_partner": "A:SER937.OG",
+            "sc_hbonds_3.5A": [
+              "S49.OG--A:SER937.OG(3.35A)"
+            ]
+          },
+          "R74": {
+            "sc_min_dist_A": 2.11,
+            "closest_partner": "A:GLN622.NE2",
+            "sc_hbonds_3.5A": []
+          }
+        },
+        "n_severe_clashes_lt2.2A": 4,
+        "severe_clashes": [
+          "G47.O--A:SER937.CA(2.08A)",
+          "R72.O--A:PRO624.CD(1.13A)",
+          "L73.O--A:ASP623.N(0.72A)",
+          "R74.N--A:ASP623.O(0.49A)"
+        ]
+      },
+      "Rpn13_5V1Y": {
+        "sup_rmsd_2_70": 0.426,
+        "probes": {
+          "D32": {
+            "sc_min_dist_A": 21.69,
+            "closest_partner": "B:PHE76.CZ",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 15.15,
+            "closest_partner": "B:ASP54.OD2",
+            "sc_hbonds_3.5A": []
+          },
+          "Q40": {
+            "sc_min_dist_A": 12.45,
+            "closest_partner": "B:ASP54.CB",
+            "sc_hbonds_3.5A": []
+          },
+          "S49": {
+            "sc_min_dist_A": 3.9,
+            "closest_partner": "B:ILE74.CD1",
+            "sc_hbonds_3.5A": []
+          },
+          "R74": {
+            "sc_min_dist_A": 13.5,
+            "closest_partner": "B:ASP54.CB",
+            "sc_hbonds_3.5A": []
+          }
+        },
+        "n_severe_clashes_lt2.2A": 0,
+        "severe_clashes": []
+      },
+      "Rpn13_2Z59": {
+        "sup_rmsd_2_70": 0.51,
+        "probes": {
+          "D32": {
+            "sc_min_dist_A": 21.9,
+            "closest_partner": "A:PHE76.CE1",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 13.3,
+            "closest_partner": "A:SER55.OG",
+            "sc_hbonds_3.5A": []
+          },
+          "Q40": {
+            "sc_min_dist_A": 11.5,
+            "closest_partner": "A:SER55.OG",
+            "sc_hbonds_3.5A": []
+          },
+          "S49": {
+            "sc_min_dist_A": 3.77,
+            "closest_partner": "A:ILE74.CG2",
+            "sc_hbonds_3.5A": []
+          },
+          "R74": {
+            "sc_min_dist_A": 11.67,
+            "closest_partner": "A:SER55.OG",
+            "sc_hbonds_3.5A": []
+          }
+        },
+        "n_severe_clashes_lt2.2A": 2,
+        "severe_clashes": [
+          "R42.NH2--A:LEU56.CD2(1.53A)",
+          "I44.CD1--A:PHE76.CG(2.13A)"
+        ]
+      },
+      "UBD_1P3Q": {
+        "sup_rmsd_2_70": 0.764,
+        "probes": {
+          "D32": {
+            "sc_min_dist_A": 13.29,
+            "closest_partner": "R:LEU427.CD1",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 10.08,
+            "closest_partner": "Q:ASP444.O",
+            "sc_hbonds_3.5A": []
+          },
+          "Q40": {
+            "sc_min_dist_A": 5.79,
+            "closest_partner": "Q:ASP444.O",
+            "sc_hbonds_3.5A": []
+          },
+          "S49": {
+            "sc_min_dist_A": 2.81,
+            "closest_partner": "R:LEU447.CD1",
+            "sc_hbonds_3.5A": []
+          },
+          "R74": {
+            "sc_min_dist_A": 4.78,
+            "closest_partner": "Q:ASP444.O",
+            "sc_hbonds_3.5A": []
+          }
+        },
+        "n_severe_clashes_lt2.2A": 2,
+        "severe_clashes": [
+          "L8.CD2--R:ILE439.CD1(1.78A)",
+          "R42.NH2--R:LEU447.CD1(1.52A)"
+        ]
+      },
+      "DUB_1NBF": {
+        "sup_rmsd_2_70": 0.768,
+        "probes": {
+          "D32": {
+            "sc_min_dist_A": 11.71,
+            "closest_partner": "B:PRO413.CB",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 6.57,
+            "closest_partner": "B:ASP416.OD1",
+            "sc_hbonds_3.5A": []
+          },
+          "Q40": {
+            "sc_min_dist_A": 2.18,
+            "closest_partner": "B:TYR411.CE1",
+            "sc_hbonds_3.5A": [
+              "Q40.NE2--B:ASN418.ND2(3.18A)",
+              "Q40.OE1--B:TYR411.OH(3.01A)"
+            ]
+          },
+          "S49": {
+            "sc_min_dist_A": 3.25,
+            "closest_partner": "B:ARG301.CG",
+            "sc_hbonds_3.5A": []
+          },
+          "R74": {
+            "sc_min_dist_A": 3.06,
+            "closest_partner": "B:HIS461.NE2",
+            "sc_hbonds_3.5A": [
+              "R74.NH2--B:ASP416.OD2(3.28A)"
+            ]
+          }
+        },
+        "n_severe_clashes_lt2.2A": 5,
+        "severe_clashes": [
+          "L8.CG--B:MET407.CE(0.64A)",
+          "Q40.OE1--B:TYR411.CE1(2.18A)",
+          "R42.NH1--B:GLU298.CB(2.08A)",
+          "E64.OE1--B:TYR379.OH(1.92A)",
+          "L73.CD2--B:ASN460.CG(0.67A)"
+        ]
+      }
+    },
+    "Lausanne_F2WLH8_Q49WT": {
+      "E1_3CMM": {
+        "sup_rmsd_2_70": 0.521,
+        "probes": {
+          "D32": {
+            "sc_min_dist_A": 6.6,
+            "closest_partner": "A:ARG202.NH1",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 6.37,
+            "closest_partner": "A:PRO593.CD",
+            "sc_hbonds_3.5A": []
+          },
+          "Q40": {
+            "sc_min_dist_A": 2.53,
+            "closest_partner": "A:PRO593.CD",
+            "sc_hbonds_3.5A": []
+          },
+          "Q49": {
+            "sc_min_dist_A": 2.32,
+            "closest_partner": "A:ILE912.CD1",
+            "sc_hbonds_3.5A": []
+          },
+          "R74": {
+            "sc_min_dist_A": 1.23,
+            "closest_partner": "A:PRO593.CG",
+            "sc_hbonds_3.5A": []
+          }
+        },
+        "n_severe_clashes_lt2.2A": 4,
+        "severe_clashes": [
+          "G47.O--A:SER909.CA(1.79A)",
+          "R72.O--A:PRO592.CD(0.71A)",
+          "L73.C--A:ASP591.O(0.91A)",
+          "R74.N--A:ASP591.O(0.67A)"
+        ]
+      },
+      "E1_4II3": {
+        "sup_rmsd_2_70": 0.583,
+        "probes": {
+          "D32": {
+            "sc_min_dist_A": 6.51,
+            "closest_partner": "A:ARG201.NH2",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 1.95,
+            "closest_partner": "A:GLN583.OE1",
+            "sc_hbonds_3.5A": [
+              "D39.OD2--A:GLN583.OE1(1.95A)"
+            ]
+          },
+          "Q40": {
+            "sc_min_dist_A": 2.56,
+            "closest_partner": "A:PRO585.CB",
+            "sc_hbonds_3.5A": [
+              "Q40.NE2--A:PRO585.N(3.38A)"
+            ]
+          },
+          "Q49": {
+            "sc_min_dist_A": 2.61,
+            "closest_partner": "A:ILE901.CD1",
+            "sc_hbonds_3.5A": []
+          },
+          "R74": {
+            "sc_min_dist_A": 1.22,
+            "closest_partner": "A:PRO586.CD",
+            "sc_hbonds_3.5A": [
+              "R74.NE--A:PRO586.N(3.32A)"
+            ]
+          }
+        },
+        "n_severe_clashes_lt2.2A": 5,
+        "severe_clashes": [
+          "D39.OD2--A:GLN583.OE1(1.95A)",
+          "G47.O--A:SER898.CA(2.07A)",
+          "R72.O--A:PRO585.CD(1.54A)",
+          "L73.C--A:ASP584.CB(0.72A)",
+          "R74.CA--A:ASP584.O(0.84A)"
+        ]
+      },
+      "E1_6DC6": {
+        "sup_rmsd_2_70": 0.64,
+        "probes": {
+          "D32": {
+            "sc_min_dist_A": 6.66,
+            "closest_partner": "A:ARG239.NH2",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 3.14,
+            "closest_partner": "A:GLN622.OE1",
+            "sc_hbonds_3.5A": [
+              "D39.OD2--A:GLN622.OE1(3.14A)"
+            ]
+          },
+          "Q40": {
+            "sc_min_dist_A": 2.88,
+            "closest_partner": "A:PRO624.CA",
+            "sc_hbonds_3.5A": []
+          },
+          "Q49": {
+            "sc_min_dist_A": 2.3,
+            "closest_partner": "A:LEU940.CD1",
+            "sc_hbonds_3.5A": []
+          },
+          "R74": {
+            "sc_min_dist_A": 2.1,
+            "closest_partner": "A:PRO625.CD",
+            "sc_hbonds_3.5A": []
+          }
+        },
+        "n_severe_clashes_lt2.2A": 4,
+        "severe_clashes": [
+          "G47.O--A:SER937.CA(1.82A)",
+          "R72.O--A:PRO624.CD(0.89A)",
+          "L73.N--A:ASP623.CB(0.97A)",
+          "R74.N--A:ASP623.O(0.63A)"
+        ]
+      },
+      "Rpn13_5V1Y": {
+        "sup_rmsd_2_70": 0.417,
+        "probes": {
+          "D32": {
+            "sc_min_dist_A": 21.63,
+            "closest_partner": "B:PHE76.CZ",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 15.12,
+            "closest_partner": "B:ASP54.OD2",
+            "sc_hbonds_3.5A": []
+          },
+          "Q40": {
+            "sc_min_dist_A": 12.45,
+            "closest_partner": "B:ASP54.CB",
+            "sc_hbonds_3.5A": []
+          },
+          "Q49": {
+            "sc_min_dist_A": 5.32,
+            "closest_partner": "B:ILE74.CD1",
+            "sc_hbonds_3.5A": []
+          },
+          "R74": {
+            "sc_min_dist_A": 13.31,
+            "closest_partner": "B:ASP54.CB",
+            "sc_hbonds_3.5A": []
+          }
+        },
+        "n_severe_clashes_lt2.2A": 0,
+        "severe_clashes": []
+      },
+      "Rpn13_2Z59": {
+        "sup_rmsd_2_70": 0.504,
+        "probes": {
+          "D32": {
+            "sc_min_dist_A": 21.85,
+            "closest_partner": "A:PHE76.CE1",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 13.27,
+            "closest_partner": "A:SER55.OG",
+            "sc_hbonds_3.5A": []
+          },
+          "Q40": {
+            "sc_min_dist_A": 11.49,
+            "closest_partner": "A:SER55.OG",
+            "sc_hbonds_3.5A": []
+          },
+          "Q49": {
+            "sc_min_dist_A": 3.59,
+            "closest_partner": "A:LEU56.CD2",
+            "sc_hbonds_3.5A": []
+          },
+          "R74": {
+            "sc_min_dist_A": 11.55,
+            "closest_partner": "A:SER55.OG",
+            "sc_hbonds_3.5A": []
+          }
+        },
+        "n_severe_clashes_lt2.2A": 2,
+        "severe_clashes": [
+          "R42.NH2--A:LEU56.CD2(1.43A)",
+          "I44.CD1--A:PHE76.CG(2.05A)"
+        ]
+      },
+      "UBD_1P3Q": {
+        "sup_rmsd_2_70": 0.739,
+        "probes": {
+          "D32": {
+            "sc_min_dist_A": 13.24,
+            "closest_partner": "R:LEU427.CD1",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 10.06,
+            "closest_partner": "Q:ASP444.O",
+            "sc_hbonds_3.5A": []
+          },
+          "Q40": {
+            "sc_min_dist_A": 5.83,
+            "closest_partner": "Q:ASP444.O",
+            "sc_hbonds_3.5A": []
+          },
+          "Q49": {
+            "sc_min_dist_A": 3.9,
+            "closest_partner": "R:LEU447.CD1",
+            "sc_hbonds_3.5A": []
+          },
+          "R74": {
+            "sc_min_dist_A": 4.25,
+            "closest_partner": "Q:ASP444.O",
+            "sc_hbonds_3.5A": []
+          }
+        },
+        "n_severe_clashes_lt2.2A": 2,
+        "severe_clashes": [
+          "L8.CD2--R:ILE439.CD1(1.88A)",
+          "R42.NH2--R:LEU447.CD1(1.61A)"
+        ]
+      },
+      "DUB_1NBF": {
+        "sup_rmsd_2_70": 0.733,
+        "probes": {
+          "D32": {
+            "sc_min_dist_A": 11.66,
+            "closest_partner": "B:PRO413.CB",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 6.59,
+            "closest_partner": "B:ASP416.OD1",
+            "sc_hbonds_3.5A": []
+          },
+          "Q40": {
+            "sc_min_dist_A": 2.08,
+            "closest_partner": "B:TYR411.CE1",
+            "sc_hbonds_3.5A": [
+              "Q40.NE2--B:ASP416.OD1(3.45A)",
+              "Q40.NE2--B:ASN418.ND2(3.26A)",
+              "Q40.OE1--B:TYR411.OH(3.05A)"
+            ]
+          },
+          "Q49": {
+            "sc_min_dist_A": 3.05,
+            "closest_partner": "B:GLU298.CG",
+            "sc_hbonds_3.5A": [
+              "Q49.NE2--B:GLU298.OE1(3.37A)",
+              "Q49.OE1--B:GLU298.OE1(3.34A)"
+            ]
+          },
+          "R74": {
+            "sc_min_dist_A": 1.16,
+            "closest_partner": "B:ASP416.OD1",
+            "sc_hbonds_3.5A": [
+              "R74.NE--B:ASP416.OD1(3.08A)",
+              "R74.NE--B:ASP416.OD2(3.47A)",
+              "R74.NH1--B:ASP416.O(3.08A)",
+              "R74.NH1--B:ASP416.OD1(3.32A)",
+              "R74.NH1--B:ASP416.OD2(2.16A)",
+              "R74.NH2--B:TYR411.OH(3.41A)",
+              "R74.NH2--B:ASP416.O(3.17A)",
+              "R74.NH2--B:ASP416.OD1(1.16A)",
+              "R74.NH2--B:ASP416.OD2(1.60A)"
+            ]
+          }
+        },
+        "n_severe_clashes_lt2.2A": 6,
+        "severe_clashes": [
+          "L8.CG--B:MET407.CE(0.54A)",
+          "Q40.OE1--B:TYR411.CE1(2.08A)",
+          "R42.NH2--B:GLU298.CA(2.16A)",
+          "E64.OE1--B:TYR379.OH(1.93A)",
+          "L73.CD2--B:ASN460.CG(0.39A)",
+          "R74.NH2--B:ASP416.OD1(1.16A)"
+        ]
+      }
+    },
+    "Marseille_D2XAP7_D32E_K33R_P37F": {
+      "E1_3CMM": {
+        "sup_rmsd_2_70": 0.459,
+        "probes": {
+          "E32": {
+            "sc_min_dist_A": 6.47,
+            "closest_partner": "A:ARG202.NH1",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 6.43,
+            "closest_partner": "A:PRO593.CD",
+            "sc_hbonds_3.5A": []
+          },
+          "Q40": {
+            "sc_min_dist_A": 2.87,
+            "closest_partner": "A:PRO593.CD",
+            "sc_hbonds_3.5A": []
+          },
+          "Q49": {
+            "sc_min_dist_A": 2.26,
+            "closest_partner": "A:ILE912.CD1",
+            "sc_hbonds_3.5A": []
+          },
+          "R74": {
+            "sc_min_dist_A": 1.58,
+            "closest_partner": "A:PRO593.CG",
+            "sc_hbonds_3.5A": []
+          }
+        },
+        "n_severe_clashes_lt2.2A": 4,
+        "severe_clashes": [
+          "G47.O--A:SER909.CA(2.05A)",
+          "R72.O--A:PRO592.CD(0.72A)",
+          "L73.O--A:ASP591.N(0.85A)",
+          "R74.N--A:ASP591.O(0.43A)"
+        ]
+      },
+      "E1_4II3": {
+        "sup_rmsd_2_70": 0.533,
+        "probes": {
+          "E32": {
+            "sc_min_dist_A": 6.39,
+            "closest_partner": "A:ARG201.NH2",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 2.03,
+            "closest_partner": "A:GLN583.OE1",
+            "sc_hbonds_3.5A": [
+              "D39.OD2--A:GLN583.OE1(2.03A)"
+            ]
+          },
+          "Q40": {
+            "sc_min_dist_A": 2.21,
+            "closest_partner": "A:PRO585.CB",
+            "sc_hbonds_3.5A": [
+              "Q40.NE2--A:PRO585.N(3.38A)"
+            ]
+          },
+          "Q49": {
+            "sc_min_dist_A": 2.58,
+            "closest_partner": "A:ILE901.CD1",
+            "sc_hbonds_3.5A": []
+          },
+          "R74": {
+            "sc_min_dist_A": 1.18,
+            "closest_partner": "A:ASP584.O",
+            "sc_hbonds_3.5A": [
+              "R74.NE--A:PRO586.N(3.46A)"
+            ]
+          }
+        },
+        "n_severe_clashes_lt2.2A": 4,
+        "severe_clashes": [
+          "D39.OD2--A:GLN583.OE1(2.03A)",
+          "R72.C--A:ASP584.OD1(1.53A)",
+          "L73.C--A:ASP584.CB(0.45A)",
+          "R74.CA--A:ASP584.O(1.10A)"
+        ]
+      },
+      "E1_6DC6": {
+        "sup_rmsd_2_70": 0.605,
+        "probes": {
+          "E32": {
+            "sc_min_dist_A": 6.54,
+            "closest_partner": "A:ARG239.NH2",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 3.22,
+            "closest_partner": "A:GLN622.OE1",
+            "sc_hbonds_3.5A": [
+              "D39.OD2--A:GLN622.OE1(3.22A)"
+            ]
+          },
+          "Q40": {
+            "sc_min_dist_A": 2.63,
+            "closest_partner": "A:PRO624.CB",
+            "sc_hbonds_3.5A": []
+          },
+          "Q49": {
+            "sc_min_dist_A": 2.43,
+            "closest_partner": "A:LEU940.CD1",
+            "sc_hbonds_3.5A": []
+          },
+          "R74": {
+            "sc_min_dist_A": 2.18,
+            "closest_partner": "A:ASP623.O",
+            "sc_hbonds_3.5A": []
+          }
+        },
+        "n_severe_clashes_lt2.2A": 4,
+        "severe_clashes": [
+          "G47.O--A:SER937.CA(2.10A)",
+          "R72.O--A:PRO624.CD(1.10A)",
+          "L73.CA--A:ASP623.CB(0.82A)",
+          "R74.N--A:ASP623.O(0.88A)"
+        ]
+      },
+      "Rpn13_5V1Y": {
+        "sup_rmsd_2_70": 0.452,
+        "probes": {
+          "E32": {
+            "sc_min_dist_A": 21.6,
+            "closest_partner": "B:PHE76.CZ",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 15.03,
+            "closest_partner": "B:ASP54.OD2",
+            "sc_hbonds_3.5A": []
+          },
+          "Q40": {
+            "sc_min_dist_A": 12.41,
+            "closest_partner": "B:ASP54.CB",
+            "sc_hbonds_3.5A": []
+          },
+          "Q49": {
+            "sc_min_dist_A": 5.34,
+            "closest_partner": "B:ILE74.CD1",
+            "sc_hbonds_3.5A": []
+          },
+          "R74": {
+            "sc_min_dist_A": 13.0,
+            "closest_partner": "B:ASP54.CB",
+            "sc_hbonds_3.5A": []
+          }
+        },
+        "n_severe_clashes_lt2.2A": 0,
+        "severe_clashes": []
+      },
+      "Rpn13_2Z59": {
+        "sup_rmsd_2_70": 0.481,
+        "probes": {
+          "E32": {
+            "sc_min_dist_A": 21.82,
+            "closest_partner": "A:PHE76.CE1",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 13.17,
+            "closest_partner": "A:SER55.OG",
+            "sc_hbonds_3.5A": []
+          },
+          "Q40": {
+            "sc_min_dist_A": 11.49,
+            "closest_partner": "A:SER55.OG",
+            "sc_hbonds_3.5A": []
+          },
+          "Q49": {
+            "sc_min_dist_A": 3.64,
+            "closest_partner": "A:LEU56.CD2",
+            "sc_hbonds_3.5A": []
+          },
+          "R74": {
+            "sc_min_dist_A": 11.21,
+            "closest_partner": "A:SER55.OG",
+            "sc_hbonds_3.5A": []
+          }
+        },
+        "n_severe_clashes_lt2.2A": 1,
+        "severe_clashes": [
+          "I44.CD1--A:PHE76.CG(2.08A)"
+        ]
+      },
+      "UBD_1P3Q": {
+        "sup_rmsd_2_70": 0.716,
+        "probes": {
+          "E32": {
+            "sc_min_dist_A": 13.12,
+            "closest_partner": "R:LEU427.CD1",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 10.12,
+            "closest_partner": "Q:ASP444.O",
+            "sc_hbonds_3.5A": []
+          },
+          "Q40": {
+            "sc_min_dist_A": 5.83,
+            "closest_partner": "Q:ASP444.O",
+            "sc_hbonds_3.5A": []
+          },
+          "Q49": {
+            "sc_min_dist_A": 3.85,
+            "closest_partner": "R:LEU447.CD1",
+            "sc_hbonds_3.5A": []
+          },
+          "R74": {
+            "sc_min_dist_A": 4.29,
+            "closest_partner": "Q:ASP444.O",
+            "sc_hbonds_3.5A": []
+          }
+        },
+        "n_severe_clashes_lt2.2A": 1,
+        "severe_clashes": [
+          "L8.CD2--R:ILE439.CD1(1.85A)"
+        ]
+      },
+      "DUB_1NBF": {
+        "sup_rmsd_2_70": 0.743,
+        "probes": {
+          "E32": {
+            "sc_min_dist_A": 11.54,
+            "closest_partner": "B:PRO413.CB",
+            "sc_hbonds_3.5A": []
+          },
+          "D39": {
+            "sc_min_dist_A": 6.45,
+            "closest_partner": "B:ASP416.OD1",
+            "sc_hbonds_3.5A": []
+          },
+          "Q40": {
+            "sc_min_dist_A": 2.4,
+            "closest_partner": "B:TYR411.CE1",
+            "sc_hbonds_3.5A": [
+              "Q40.NE2--B:ASN418.OD1(3.35A)",
+              "Q40.NE2--B:ASN418.ND2(3.25A)",
+              "Q40.OE1--B:TYR411.OH(2.82A)"
+            ]
+          },
+          "Q49": {
+            "sc_min_dist_A": 3.16,
+            "closest_partner": "B:GLU298.CG",
+            "sc_hbonds_3.5A": [
+              "Q49.NE2--B:GLU298.OE1(3.42A)",
+              "Q49.OE1--B:GLU298.OE1(3.47A)"
+            ]
+          },
+          "R74": {
+            "sc_min_dist_A": 1.8,
+            "closest_partner": "B:ASP416.OD1",
+            "sc_hbonds_3.5A": [
+              "R74.NE--B:ASP416.OD1(3.42A)",
+              "R74.NH1--B:ASP416.OD2(2.59A)",
+              "R74.NH2--B:ASP416.OD1(1.80A)",
+              "R74.NH2--B:ASP416.OD2(2.25A)"
+            ]
+          }
+        },
+        "n_severe_clashes_lt2.2A": 5,
+        "severe_clashes": [
+          "L8.CG--B:MET407.CE(0.58A)",
+          "R42.NH2--B:GLU298.OE2(1.46A)",
+          "E64.OE1--B:TYR379.OH(1.87A)",
+          "L73.CD2--B:ASN460.CG(0.15A)",
+          "R74.NH2--B:ASP416.OD1(1.80A)"
+        ]
+      }
+    }
+  },
+  "r54k_usp2_9wg9_vs_2hd5": {
+    "1UBQ_human_free": {
+      "aa54": "R",
+      "res_sasa_A2": 122.28,
+      "rsa": 0.446,
+      "terminal_N_sasa_A2": 78.74,
+      "intra_hbonds_3.6A": []
+    },
+    "2HD5_USP2_hUb": {
+      "aa54": "R",
+      "res_sasa_A2": 111.87,
+      "rsa": 0.408,
+      "terminal_N_sasa_A2": 80.93,
+      "intra_hbonds_3.6A": [
+        "R54.NE--D58.OD1(3.34A)",
+        "R54.NH1--D58.OD1(3.23A)"
+      ]
+    },
+    "9WG9_USP2_vUb": {
+      "aa54": "K",
+      "res_sasa_A2": 85.33,
+      "rsa": 0.362,
+      "terminal_N_sasa_A2": 50.31,
+      "intra_hbonds_3.6A": []
+    },
+    "6KNA_AcMNPV_NMR": {
+      "aa54": "K",
+      "res_sasa_A2": 56.5,
+      "rsa": 0.239,
+      "terminal_N_sasa_A2": 37.18,
+      "intra_hbonds_3.6A": [
+        "K54.NZ--Y59.OH(2.91A)"
+      ]
+    },
+    "AFDB_P16709_vUb": {
+      "aa54": "K",
+      "res_sasa_A2": 70.47,
+      "rsa": 0.299,
+      "terminal_N_sasa_A2": 30.62,
+      "intra_hbonds_3.6A": [
+        "K54.NZ--E51.OE1(2.77A)",
+        "K54.NZ--E51.OE2(3.26A)"
+      ]
+    },
+    "BFVD_F2WLH8_dGG": {
+      "aa54": "R",
+      "res_sasa_A2": 111.07,
+      "rsa": 0.405,
+      "terminal_N_sasa_A2": 84.21,
+      "intra_hbonds_3.6A": []
+    },
+    "usp2_contact_diff_4.0A": {
+      "shared_n": 30,
+      "only_2HD5_hUb": [
+        13,
+        33,
+        44,
+        51,
+        62,
+        76
+      ],
+      "only_9WG9_vUb": []
+    }
+  }
+}

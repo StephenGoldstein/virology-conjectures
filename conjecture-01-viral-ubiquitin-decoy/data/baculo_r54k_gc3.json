@@ -1,0 +1,182 @@
+{
+ "R54K": [
+  {
+   "acc": "YP_002854658.1",
+   "org": "Euproctis pseudoconspersa nucleopolyhedrovirus",
+   "gc": 0.4298245614035088,
+   "gc3": 0.4342105263157895,
+   "c54": "AAA"
+  },
+  {
+   "acc": "YP_009118599.1",
+   "org": "Condylorrhiza vestigialis mutiple nucleopolyhedrovirus",
+   "gc": 0.39473684210526316,
+   "gc3": 0.32894736842105265,
+   "c54": "AAA"
+  },
+  {
+   "acc": "YP_803420.1",
+   "org": "Anticarsia gemmatalis multiple nucleopolyhedrovirus",
+   "gc": 0.42105263157894735,
+   "gc3": 0.39473684210526316,
+   "c54": "AAA"
+  },
+  {
+   "acc": "YP_007250445.1",
+   "org": "Thysanoplusia orichalcea nucleopolyhedrovirus",
+   "gc": 0.4166666666666667,
+   "gc3": 0.39473684210526316,
+   "c54": "AAA"
+  },
+  {
+   "acc": "YP_611089.1",
+   "org": "Antheraea pernyi nuclear polyhedrosis virus (ApNPV)",
+   "gc": 0.5350877192982456,
+   "gc3": 0.6710526315789473,
+   "c54": "AAA"
+  },
+  {
+   "acc": "YP_008992217.1",
+   "org": "Choristoneura murinana nucleopolyhedrovirus",
+   "gc": 0.47368421052631576,
+   "gc3": 0.5394736842105263,
+   "c54": "AAA",
+   "qc_note": "Aligned past 16-aa N-terminal leader; codon 54 verified AAA (GC3 = 41/76 = 53.95%)"
+  },
+  {
+   "acc": "YP_473314.1",
+   "org": "Hyphantria cunea nuclear polyhedrosis virus (HcNPV)",
+   "gc": 0.40789473684210525,
+   "gc3": 0.39473684210526316,
+   "c54": "AAA"
+  },
+  {
+   "acc": "NP_054064.1",
+   "org": "Autographa californica nuclear polyhedrosis virus (AcMNPV)",
+   "gc": 0.43859649122807015,
+   "gc3": 0.4342105263157895,
+   "c54": "AAA"
+  },
+  {
+   "acc": "YP_009666471.1",
+   "org": "Lonomia obliqua multiple nucleopolyhedrovirus",
+   "gc": 0.4166666666666667,
+   "gc3": 0.3815789473684211,
+   "c54": "AAA"
+  },
+  {
+   "acc": "YP_010805497.1",
+   "org": "Erannis ankeraria nucleopolyhedrovirus",
+   "gc": 0.3991228070175439,
+   "gc3": 0.3684210526315789,
+   "c54": "AAA"
+  }
+ ],
+ "R54R": [
+  {
+   "acc": "YP_010086303.1",
+   "org": "Hyposidra talaca nucleopolyhedrovirus",
+   "gc": 0.42105263157894735,
+   "gc3": 0.4342105263157895,
+   "c54": "CGC"
+  },
+  {
+   "acc": "YP_010086899.1",
+   "org": "Cryptophlebia peltastica nucleopolyhedrovirus",
+   "gc": 0.39035087719298245,
+   "gc3": 0.39473684210526316,
+   "c54": "AGG"
+  },
+  {
+   "acc": "YP_010800081.1",
+   "org": "Artaxa digramma nucleopolyhedrovirus",
+   "gc": 0.4517543859649123,
+   "gc3": 0.5,
+   "c54": "CGC"
+  },
+  {
+   "acc": "YP_009001809.1",
+   "org": "Buzura suppressaria nuclear polyhedrosis virus (BsNPV)",
+   "gc": 0.39035087719298245,
+   "gc3": 0.32894736842105265,
+   "c54": "CGC"
+  },
+  {
+   "acc": "NP_818663.1",
+   "org": "Adoxophyes honmai nucleopolyhedrovirus",
+   "gc": 0.34649122807017546,
+   "gc3": 0.3026315789473684,
+   "c54": "AGA"
+  },
+  {
+   "acc": "YP_874214.1",
+   "org": "Ectropis obliqua nucleopolyhedrovirus",
+   "gc": 0.4166666666666667,
+   "gc3": 0.40789473684210525,
+   "c54": "CGC"
+  },
+  {
+   "acc": "YP_717560.1",
+   "org": "Clanis bilineata nucleopolyhedrovirus",
+   "gc": 0.4166666666666667,
+   "gc3": 0.40789473684210525,
+   "c54": "CGC"
+  },
+  {
+   "acc": "YP_010799609.1",
+   "org": "Rachiplusia nu nucleopolyhedrovirus",
+   "gc": 0.42543859649122806,
+   "gc3": 0.4605263157894737,
+   "c54": "AGA"
+  },
+  {
+   "acc": "YP_009165627.1",
+   "org": "Perigonia lusca single nucleopolyhedrovirus",
+   "gc": 0.4649122807017544,
+   "gc3": 0.5263157894736842,
+   "c54": "CGC"
+  },
+  {
+   "acc": "YP_010802467.1",
+   "org": "Chrysodeixis includens nucleopolyhedrovirus",
+   "gc": 0.39035087719298245,
+   "gc3": 0.3684210526315789,
+   "c54": "AGA"
+  },
+  {
+   "acc": "YP_009116940.1",
+   "org": "Pseudoplusia includens SNPV IE",
+   "gc": 0.38596491228070173,
+   "gc3": 0.3815789473684211,
+   "c54": "AGA"
+  },
+  {
+   "acc": "YP_001650968.1",
+   "org": "Orgyia leucostigma nucleopolyhedrovirus",
+   "gc": 0.4692982456140351,
+   "gc3": 0.47368421052631576,
+   "c54": "CGC"
+  },
+  {
+   "acc": "YP_001036416.1",
+   "org": "Spodoptera frugiperda nuclear polyhedrosis virus (SfNPV)",
+   "gc": 0.43859649122807015,
+   "gc3": 0.4342105263157895,
+   "c54": "CGT"
+  },
+  {
+   "acc": "YP_249630.1",
+   "org": "Chrysodeixis chalcites nucleopolyhedrovirus",
+   "gc": 0.3991228070175439,
+   "gc3": 0.40789473684210525,
+   "c54": "AGA"
+  },
+  {
+   "acc": "YP_009112693.1",
+   "org": "Agrotis segetum nucleopolyhedrovirus B",
+   "gc": 0.43859649122807015,
+   "gc3": 0.4868421052631579,
+   "c54": "CGT"
+  }
+ ]
+}

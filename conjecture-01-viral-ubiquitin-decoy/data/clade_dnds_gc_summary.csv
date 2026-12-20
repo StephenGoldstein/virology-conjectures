@@ -1,0 +1,8 @@
+family,n_cds,n_unsat_pairs,mean_gc,mean_gc3,med_dn,med_ds,med_omega
+Baculoviridae_Alpha,15,21,0.4126,0.414,0.1331,1.4992,0.0888
+Baculoviridae_Beta,15,13,0.471,0.5702,0.097,1.2332,0.0819
+Imitervirales_Mimiviridae,10,18,0.3917,0.3003,0.1613,1.5694,0.097
+Marseilleviridae,15,80,0.4463,0.4692,0.0922,1.2244,0.0736
+Pandoraviridae,8,26,0.5697,0.7203,0.6471,1.0992,0.5541
+Phycodnaviridae,15,79,0.4611,0.4904,0.0715,0.8145,0.0945
+Poxviridae_Entomopox,5,8,0.3044,0.1605,0.0961,1.3522,0.0618

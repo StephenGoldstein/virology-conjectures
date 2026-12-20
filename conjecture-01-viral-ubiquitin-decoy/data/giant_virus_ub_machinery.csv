@@ -1,0 +1,23 @@
+genome,acc,group,total_cds,n_Ub,n_E1,n_E2,n_E3_RING,n_Fbox,n_DUB,flanks
+Marseillevirus_T19,NC_013756.1,Marseilleviridae_dGG,428,2,0,0,1,9,0,ref|YP_003406986.1|(76aa): [hypothetical protein] <-- UB --> [endonuclease] | ref|YP_003407131.1|(108aa): [hypothetical protein] <-- UB --> [ATP-dependent exoDNAse al]
+Lausannevirus,NC_015326.1,Marseilleviridae_dGG,444,3,0,0,1,0,0,ref|YP_004347213.1|(75aa): [hypothetical protein] <-- UB --> [putative restriction endo] | ref|YP_004347226.1|(79aa): [hypothetical protein] <-- UB --> [conserved putative membra]
+Noumeavirus,NC_033775.1,Marseilleviridae_dGG,452,5,0,0,1,10,0,ref|YP_009345216.1|(109aa): [hypothetical protein] <-- UB --> [DNA helicase] | ref|YP_009345346.1|(79aa): [transmembrane domain-cont] <-- UB --> [hypothetical protein]
+Melbournevirus,NC_025412.1,Marseilleviridae_dGG,403,1,0,0,1,8,0,ref|YP_009094863.1|(108aa): [hypothetical protein] <-- UB --> [conserved ATP-dependent e]
+Tokyovirus_A1,NC_030230.1,Marseilleviridae_dGG,470,2,0,0,1,9,0,ref|YP_009254853.1|(108aa): [hypothetical protein] <-- UB --> [hypothetical protein] | ref|YP_009255031.1|(75aa): [hypothetical protein] <-- UB --> [MutH/Vsr/archaeal HJR-lik]
+Brazilian_marseillevirus,NC_029692.1,Marseilleviridae_dGG,491,3,0,0,1,6,0,ref|YP_009238796.1|(75aa): [hypothetical protein] <-- UB --> [hypothetical protein] | ref|YP_009238807.1|(81aa): [hypothetical protein] <-- UB --> [hypothetical protein]
+Golden_Marseillevirus,NC_031465.1,Marseilleviridae_dGG,296,3,0,0,1,0,0,ref|YP_009310257.1|(70aa): [hypothetical protein] <-- UB --> [hypothetical protein] | ref|YP_009310277.1|(75aa): [putative ribonuclease III] <-- UB --> [restriction endonuclease]
+Tunisvirus,KF483846.1,Marseilleviridae_dGG,484,3,0,0,0,5,0,gb|AHC54878.1||gnl|VBC|TNS_ORF160(75aa): [putative prophage protein] <-- UB --> [hypothetical protein] | gb|AHC54889.1||gnl|VBC|TNS_ORF171(76aa): [hypothetical protein] <-- UB --> [hypothetical protein]
+Megavirus_chiliensis,NC_016072.1,Mimiviridae_dGG,1120,1,0,3,3,56,2,ref|YP_004894558.1|(77aa): [putative endonuclease/exo] <-- UB --> [hypothetical protein]
+Moumouvirus,NC_020104.1,Mimiviridae_dGG,894,1,0,4,1,2,3,ref|YP_007354404.1||gnl|REF_VBC|Moumou_00432(77aa): [ankyrin repeat protein] <-- UB --> [hypothetical protein]
+CroV,NC_014637.1,Mimiviridae_dG76,544,1,1,6,2,0,2,ref|YP_003969983.1|(76aa): [putative prolyl 4-hydroxy] <-- UB --> [hypothetical protein]
+Orpheovirus,LT906555.1,Orpheoviridae_dG76,1199,1,0,1,0,81,0,emb|SNW61965.1|(77aa): [Hypothetical protein] <-- UB --> [Hypothetical protein]
+Acanthamoeba_polyphaga_mimivirus,NC_014649.1,Mimiviridae_GGplus,979,0,0,4,3,13,2,
+Tupanvirus_soda_lake,KY523104.1,Mimiviridae_GGplus,1276,1,0,5,4,1,1,gb|AUL78040.1|(81aa): [putative ORFan] <-- UB --> [HNH endonuclease]
+Aureococcus_anophagefferens_virus,NC_024697.1,Mimiviridae_GGplus,376,0,0,0,7,0,0,
+Pandoravirus_salinus,NC_022098.1,Pandoraviridae_G76D,1430,4,0,0,0,114,1,ref|YP_008436716.2|(235aa): [hypothetical protein] <-- UB --> [hypothetical protein] | ref|YP_008437894.1|(257aa): [morn repeat incomplete do] <-- UB --> [hypothetical protein]
+Pandoravirus_inopinatum,NC_026440.1,Pandoraviridae_G76D,1839,6,0,2,7,73,1,ref|YP_009119288.1|(203aa): [ankyrin repeat protein] <-- UB --> [hypothetical protein] | ref|YP_009119367.1|(219aa): [F-box domain protein] <-- UB --> [hypothetical protein]
+Pandoravirus_quercus,NC_037667.1,Pandoraviridae_G76D,1185,4,0,0,2,76,2,ref|YP_009482848.1|(236aa): [hypothetical protein] <-- UB --> [Ankyrin repeat domain con] | ref|YP_009483325.1|(252aa): [hypothetical protein] <-- UB --> [Ubiquitin domain containi]
+Pandoravirus_neocaledonia,NC_037666.1,Pandoraviridae_G76D,1081,1,0,0,1,67,1,ref|YP_009482326.1|(251aa): [F-box domain containing p] <-- UB --> [hypothetical protein]
+PBCV1_Phycodna,NC_000852.5,Phycodnaviridae_GGplus,802,0,0,0,1,0,3,
+Emiliania_huxleyi_virus_86,NC_007346.1,Phycodnaviridae_GGplus,472,0,0,0,2,0,0,
+AcMNPV_Baculo,NC_001623.1,Baculoviridae_GGplus,156,1,0,0,0,0,0,ref|NP_054064.1|(78aa): [AcOrf-34 peptide] <-- UB --> [nuclear matrix associated]
