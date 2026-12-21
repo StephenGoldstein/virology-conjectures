@@ -106,9 +106,11 @@ def compute_family_hits(core_v, thresh=0.10):
             out[p] = h
         return out
 
+    v_gg_noyas = [r for r in v_gg if r["accession"] != "A0A5K0UAC6"]
     h5 = _hits(v_mon, ["Baculoviridae", "Poxviridae_Entomopox", "Phycodnaviridae", "Marseilleviridae", "Imitervirales_Mimiviridae"], merge_bac=True)
     h4 = _hits(v_gg, ["Baculoviridae", "Poxviridae_Entomopox", "Phycodnaviridae", "Imitervirales_Mimiviridae"], merge_bac=True)
-    return h5, h4
+    h4_noyas = _hits(v_gg_noyas, ["Baculoviridae", "Poxviridae_Entomopox", "Phycodnaviridae", "Imitervirales_Mimiviridae"], merge_bac=True)
+    return h5, h4, h4_noyas
 
 
 # Custom journal-palette colormaps (no rainbow / generic magma)
@@ -146,7 +148,7 @@ def make_fig1():
     clade_order = [
         ("Pandoraviridae", "Pandoraviridae (8; 11/11 fusions)", "ω = 0.55"),
         ("Marseilleviridae", "Marseilleviridae (17; 33/33 ΔGG)", "ML ω = 0.047"),
-        ("Imitervirales_Mimiviridae", "Mimiviridae (12; 19 ΔGG)", "ML ω = 0.019*"),
+        ("Imitervirales_Mimiviridae", "Mimiviridae (10; 16 ΔGG*)", "ML ω = 0.019"),
         ("Poxviridae_Chordopox", "Chordopoxvirinae (2)", ""),
         ("Iridoviridae", "Iridoviridae (3)", ""),
         ("Flaviviridae_Pestivirus", "Pestivirus [RNA] (5)", ""),
@@ -159,7 +161,7 @@ def make_fig1():
     y_pos = np.arange(len(clade_order))
     cats = ["GG_intact_propeptide", "GG_intact_mature", "dG76_or_G76D", "dGG_truncated"]
     cat_colors = [P["teal_dark"], P["teal_light"], P["vermilion_light"], P["vermilion"]]
-    cat_labels = ["GG75–76 + C-propeptide", "GG75–76 mature", "ΔG76 / G76D disrupted", "ΔGG75–76 truncated"]
+    cat_labels = ["GG75–76 + C-propeptide", "GG75–76 mature", "ΔG76 / G76D / G76S variant", "ΔGG75–76 truncated"]
 
     fracs = {c: [] for c in cats}
     for fam, _, _ in clade_order:
@@ -199,7 +201,8 @@ def make_fig1():
     axA.set_xlabel("Share of non-redundant viral Ub lineages (%)", fontsize=9.8)
     axA.legend(loc="lower left", bbox_to_anchor=(-0.02, 1.01), ncol=2, frameon=False,
                fontsize=9.0, handlelength=1.1, columnspacing=1.0, borderaxespad=0.0)
-    axA.text(0.0, -0.19, "*3rd independent ΔGG family: Mesomimiviridae (FloV-SA2, PP542043.1).",
+    axA.text(-0.22, -0.175,
+             "*3rd convergent ΔGG family: Mesomimiviridae (FloV-SA2, PP542043.1). Five singleton clades (n = 1) omitted (N = 151 total).",
              transform=axA.transAxes, fontsize=9.0, color=P["ink2"])
 
     # ---- Panel b: Site-specific R54K convergence across 4 canonical Arg sites ----
@@ -345,7 +348,7 @@ def make_fig1():
 # ============================================================================
 def make_fig2():
     core_v = read_csv_rows(DATA_DIR / "viral_core_vub_clean.csv")
-    hits5_map, hits4_map = compute_family_hits(core_v, thresh=0.10)
+    hits5_map, hits4_map, hits4_ny_map = compute_family_hits(core_v, thresh=0.10)
     sites = read_csv_rows(DATA_DIR / "site_76_mavor_tsuboyama_merged.csv")
     tsub_mut = read_csv_rows(DATA_DIR / "tsuboyama_mutant_level_enrichment.csv")
 
@@ -390,80 +393,82 @@ def make_fig2():
         axA.text(i, m + 0.16, f"μ = {m:.2f}", ha="center", va="bottom",
                  fontsize=9.6, fontweight="bold", color=col)
 
-    # Significance brackets (QC-locked: pure GG+ 4-fam p=0.0002; collapsed 5-fam p=0.0022)
+    # Significance brackets (both full GG+ 4-fam AND no-Yasminevirus A0A5K0UAC6 sensitivity!)
     def bracket(ax, x1, x2, y, text, col=P["ink"], bold=False):
         ax.plot([x1, x1, x2, x2], [y - 0.12, y, y, y - 0.12], color=col, lw=1.0)
         ax.text((x1 + x2) / 2, y + 0.08, text, ha="center", va="bottom",
-                fontsize=9.2, fontweight="bold" if bold else "normal", color=col)
+                fontsize=9.0, fontweight="bold" if bold else "normal", color=col)
 
-    bracket(axA, 0, 1, 3.65, "n.s. (p = 1.00)", col=P["ink2"])
-    bracket(axA, 1, 2, 2.75, "22.7× higher (GG+ 4-fam p = 0.0002;\n5-fam p = 0.0022; 14/14 cutoffs)",
+    bracket(axA, 0, 1, 3.82, "n.s. (p = 1.00)", col=P["ink2"])
+    bracket(axA, 1, 2, 2.88, "GG+ 4-fam: p = 0.0002 (13/13 cutoffs)\nno-Yasmine: 0.67 vs 0.00 (p = 0.0028)",
             col=P["vermilion_dark"], bold=True)
-    bracket(axA, 0, 2, 4.35, "p = 5.6 × 10⁻⁵", col=P["ink"])
+    bracket(axA, 0, 2, 4.54, "p = 5.6 × 10⁻⁵ (no-Yasmine: p = 9.0 × 10⁻⁴)", col=P["ink"])
 
     axA.text(
-        0.99, 0.87,
-        "Tier 2 sites:\nQ2, K6, D32,\nG35, A46, N60",
-        transform=axA.transAxes, ha="right", va="top", fontsize=9.0, color=P["vermilion_dark"],
-        bbox=dict(boxstyle="round,pad=0.32", facecolor=P["vermilion_wash"], edgecolor=P["vermilion_light"], lw=0.8),
+        0.99, 0.31,
+        "Tier 2 sites (n=6):\nQ2, K6, D32,\nG35, A46, N60\n(no-Yasmine: 3/6)",
+        transform=axA.transAxes, ha="right", va="bottom", fontsize=9.0, color=P["vermilion_dark"],
+        bbox=dict(boxstyle="round,pad=0.30", facecolor=P["vermilion_wash"], edgecolor=P["vermilion_light"], lw=0.8),
     )
 
     axA.set_xticks([0, 1, 2])
     axA.set_xticklabels([t[0] for t in tiers], fontsize=9.3)
-    axA.set_ylim(-0.22, 4.95)
+    axA.set_ylim(-0.22, 5.22)
     axA.set_yticks([0, 1, 2, 3, 4])
     axA.set_ylabel("Independent GG+ viral families mutating site (0–4)", fontsize=9.8)
     axA.text(0.0, -0.25,
              "Stress-sensitized viral variants: R54K (Caf −0.10, DTT −0.10), D32E (HU −0.14), Q40S (DTT −0.10), Q49S (Caf −0.15).",
              transform=axA.transAxes, fontsize=9.0, color=P["ink2"])
 
-    # ---- Panel b: Folding stability (Tsuboyama ΔΔG) vs functional surface pleiotropy ----
+    # ---- Panel b: Folding stability (Tsuboyama ΔΔG) vs functional surface pleiotropy (consistent hits4!) ----
     axB = fig.add_subplot(gs[0, 1])
     panel_label(axB, "b", x=-0.12, y=1.05)
     axB.set_title("Folding stability (1UBQ ΔΔG) does not explain surface relaxation",
                   fontsize=10.5, fontweight="bold", loc="left", pad=10)
 
-    # Horizontal bar comparison of partial Spearman r on conserved surface (n=30) + ΔΔG tier inset
+    # Consistent collapsed GG+ 4-fam (hits4) on conserved surface (n=30, exact df = n - 2 - k)
     ddg30 = np.array([float(r["ddg_mean_consensus"]) for r in surf30])
     rsa30 = np.array([float(r["rsa_1ubq"]) for r in surf30])
-    h6_30 = np.array([float(r["indep_maj_fam_hits"]) for r in surf30])
+    h4_30 = np.array([hits4_map[int(r["pos"])] for r in surf30], dtype=float)
     ros30 = np.array([float(r["dms_growth_mean"]) for r in surf30])
     dmso30 = np.array([float(r["mavor_DMSO_mean"]) for r in surf30])
     min30 = np.array([float(r["mavor_min_stress"]) for r in surf30])
 
     bars_spec = [
-        ("Tsuboyama ΔΔG\n(controlling RSA)", partial_spearman_r(h6_30, ddg30, [rsa30]), "p = 0.309 (n.s.)", P["gray_mid"]),
-        ("Mavor min(stress)\n(ctrl. RSA + ΔΔG)", partial_spearman_r(h6_30, min30, [rsa30, ddg30]), "p = 4.17 × 10⁻⁴", P["indigo"]),
-        ("Mavor DMSO\n(ctrl. RSA + ΔΔG)", partial_spearman_r(h6_30, dmso30, [rsa30, ddg30]), "p = 3.38 × 10⁻⁵", P["teal"]),
-        ("Roscoe Growth\n(ctrl. RSA + ΔΔG)", partial_spearman_r(h6_30, ros30, [rsa30, ddg30]), "p = 1.16 × 10⁻⁵", P["vermilion"]),
+        ("Tsuboyama ΔΔG\n(controlling RSA)", partial_spearman_r(h4_30, ddg30, [rsa30]), "p = 0.736, n.s.", P["gray_mid"]),
+        ("Mavor min(stress)\n(ctrl. RSA + ΔΔG)", partial_spearman_r(h4_30, min30, [rsa30, ddg30]), "p = 2.50 × 10⁻⁴", P["indigo"]),
+        ("Mavor DMSO\n(ctrl. RSA + ΔΔG)", partial_spearman_r(h4_30, dmso30, [rsa30, ddg30]), "p = 2.32 × 10⁻⁵", P["teal"]),
+        ("Roscoe Growth\n(ctrl. RSA + ΔΔG)", partial_spearman_r(h4_30, ros30, [rsa30, ddg30]), "p = 6.89 × 10⁻⁶", P["vermilion"]),
     ]
     yp = np.arange(len(bars_spec))
     for i, (lbl, rv, ptxt, col) in enumerate(bars_spec):
         axB.barh(i, rv, height=0.56, color=col, edgecolor=P["paper"], lw=0.6)
-        axB.text(rv + 0.02, i, f"r = {rv:+.3f}\n({ptxt})", va="center", ha="left",
+        x_txt = max(rv, 0.0) + 0.025
+        axB.text(x_txt, i, f"r = {rv:+.3f}\n({ptxt})", va="center", ha="left",
                  fontsize=9.1, fontweight="bold" if i >= 2 else "normal",
                  color=P["ink"] if i >= 1 else P["ink2"])
 
     axB.axvline(0, color=P["ink"], lw=0.8)
     axB.set_yticks(yp)
     axB.set_yticklabels([b[0] for b in bars_spec], fontsize=9.3)
-    axB.set_xlim(-0.05, 1.08)
-    axB.set_xlabel("Partial Spearman r with viral convergence (n = 30 conserved surface)", fontsize=9.6)
+    axB.set_xlim(-0.18, 1.15)
+    axB.set_xlabel("Partial Spearman r with GG+ 4-fam hits (n = 30 conserved surface)", fontsize=9.6)
 
-    # Compact verified stability table callout inside lower-right open space
+    # Compact verified stability + no-Yasminevirus callout inside lower-right open space
     t1_ddg = np.mean([float(r["ddg_mean_consensus"]) for r in t1 if r["ddg_mean_consensus"] not in ("", "nan")])
     t2_ddg = np.mean([float(r["ddg_mean_consensus"]) for r in t2 if r["ddg_mean_consensus"] not in ("", "nan")])
     t3_ddg = np.mean([float(r["ddg_mean_consensus"]) for r in t3 if r["ddg_mean_consensus"] not in ("", "nan")])
     core_ddg = np.mean([float(r["ddg_mean_consensus"]) for r in core35])
     axB.text(
-        0.99, 0.05,
+        0.99, 0.04,
         f"Mean 1UBQ ΔΔG (kcal/mol):\n"
-        f"• Tier 1 / 2 / 3 surf: {t1_ddg:.2f} / {t2_ddg:.2f} / {t3_ddg:.2f}\n"
+        f"• T1/T2/T3 surf: {t1_ddg:.2f}/{t2_ddg:.2f}/{t3_ddg:.2f}\n"
         f"  (MW p = 0.53–0.83, n.s.)\n"
         f"• Buried core (n=35): {core_ddg:.2f}\n"
-        f"  (vs surf MW p = 1.3 × 10⁻⁵)",
+        f"• no-Yasmine Growth|RSA+ΔΔG:\n"
+        f"  r = +0.565 (p = 1.7 × 10⁻³)",
         transform=axB.transAxes, ha="right", va="bottom", fontsize=9.0, color=P["ink2"],
-        bbox=dict(boxstyle="round,pad=0.35", facecolor=P["gray_wash"], edgecolor=P["rule"], lw=0.8),
+        bbox=dict(boxstyle="round,pad=0.32", facecolor=P["gray_wash"], edgecolor=P["rule"], lw=0.8),
     )
 
     # ---- Panel c: 3-Regime DMS Landscape Partial Spearman r | RSA ----
@@ -542,6 +547,8 @@ def make_fig2():
 
     keep_order = [
         ("1-nt Missense Null (core)", -1.474, None, P["charcoal"]),
+        ("Pandoraviridae (G76D)", None, "Pandoraviridae_G76D", P["indigo"]),
+        ("Mimiviridae (GG+)", None, "Mimiviridae_GGplus", P["teal_light"]),
         ("Marseilleviridae ΔGG", None, "Marseilleviridae_dGG", P["vermilion"]),
         ("Alphabaculovirus (GG+)", None, "Alphabaculovirus", P["teal"]),
         ("Phycodnaviridae (GG+)", None, "Phycodnaviridae", P["teal"]),
@@ -634,11 +641,11 @@ def make_fig3():
     axA = fig.add_subplot(gs[0, 0])
     add_pymol_panel(
         axA, "view_a1_ubd_rpn13_face.png", "view_a1_ubd_rpn13_face_anchors.json",
-        "Marseilleviridae ΔGG (V9SDB1): Conserved UBD/Rpn13 interface (0N/89S)", "a",
+        "Marseilleviridae ΔGG (V9SDB1): UBD14_bio (0N/89S; excl. Q49S)", "a",
         [
             ("H68", "H68 (0N/4S)", (0.12, 0.80), P["teal_dark"], "left"),
             ("L8",  "L8 (0N/7S)", (0.82, 0.72), P["teal_dark"], "left"),
-            ("I44", "I44 patch\n(0N/0S)", (0.06, 0.56), P["teal_dark"], "left"),
+            ("I44", "I44\n(0N/0S)", (0.06, 0.56), P["teal_dark"], "left"),
             ("S49", "Q49S\n(4N/0S; 3 gains)", (0.04, 0.29), P["vermilion"], "left"),
             ("R42", "R42 (0N/10S)", (0.14, 0.14), P["teal_dark"], "left"),
             ("R74", "R74* (0N/16S)", (0.56, 0.09), P["teal_dark"], "center"),
@@ -663,37 +670,37 @@ def make_fig3():
         ],
     )
 
-    # Panel c: View B — 7 conserved lysines docked to human Rpn13 (5V1Y)
+    # Panel c: View B — 7 conserved lysines docked to human Rpn13 (5V1Y) [zero leader crossings!]
     axC = fig.add_subplot(gs[1, 0])
     add_pymol_panel(
         axC, "view_b_seven_lysines_rpn13.png", "view_b_seven_lysines_rpn13_anchors.json",
         "7 conserved lysines (ML ω = 0.0027) docked to human Rpn13 (5V1Y)", "c",
         [
-            ("Rpn13", "Human Rpn13 Pru\n(5V1Y, 1.42 Å)", (0.02, 0.88), P["ink2"], "left"),
-            ("I44",   "Conserved I44 patch\n(0.43 Å RMSD, 0 clashes)", (0.58, 0.94), P["teal_dark"], "center"),
-            ("K6",    "K6 (4.4 Å)", (0.44, 0.09), P["indigo"], "center"),
-            ("K48",   "K48 (7.6 Å)", (0.82, 0.89), P["indigo"], "left"),
-            ("K63",   "K63 (12.0 Å)", (0.86, 0.67), P["indigo"], "left"),
-            ("K11",   "K11 (14.8 Å)", (0.86, 0.49), P["indigo"], "left"),
-            ("K27",   "K27 (core)", (0.61, 0.11), P["indigo"], "center"),
-            ("K29",   "K29 (20.4 Å)", (0.85, 0.30), P["indigo"], "left"),
-            ("K33",   "K33 (19.3 Å)", (0.80, 0.15), P["indigo"], "left"),
-            ("R74",   "R74* (free)", (0.37, 0.72), P["vermilion"], "right"),
+            ("Rpn13", "Human Rpn13 Pru\n(5V1Y, 1.42 Å)", (0.02, 0.86), P["ink2"], "left"),
+            ("I44",   "Conserved I44 patch\n(0.43 Å RMSD, 0 clashes)", (0.50, 0.94), P["teal_dark"], "center"),
+            ("K6",    "K6 (4.4 Å)", (0.76, 0.92), P["indigo"], "left"),
+            ("K11",   "K11 (14.8 Å)", (0.85, 0.80), P["indigo"], "left"),
+            ("R74",   "R74* (free)", (0.86, 0.65), P["vermilion"], "left"),
+            ("K33",   "K33 (19.3 Å)", (0.86, 0.51), P["indigo"], "left"),
+            ("K29",   "K29 (20.4 Å)", (0.86, 0.35), P["indigo"], "left"),
+            ("K63",   "K63 (12.0 Å)", (0.84, 0.19), P["indigo"], "left"),
+            ("K27",   "K27 (core)", (0.65, 0.10), P["indigo"], "center"),
+            ("K48",   "K48 (7.6 Å)", (0.45, 0.10), P["indigo"], "center"),
         ],
     )
 
-    # Panel d: View C — E1 adenylation channel (4II3, 2.20 Å)
+    # Panel d: View C — E1 adenylation channel (4II3, 2.90 Å)
     axD = fig.add_subplot(gs[1, 1])
     add_pymol_panel(
         axD, "view_c_e1_channel_q49s_dgg.png", "view_c_e1_channel_q49s_dgg_anchors.json",
-        "E1 adenylation channel (Uba1–ATP·Mg²⁺, 4II3, 2.20 Å)", "d",
+        "E1 adenylation channel (Uba1–ATP·Mg²⁺, 4II3, 2.90 Å)", "d",
         [
             ("E1_Xover",  "E1 crossover loop\n(Q583–D584–P585)", (0.56, 0.90), P["charcoal"], "center"),
             ("Q40",       "Q40", (0.12, 0.88), P["vermilion"], "left"),
-            ("S49_Q49S",  "Q49S severs\nIle901 packing", (0.02, 0.11), P["vermilion"], "left"),
-            ("E1_Ile901", "E1 Ile901\n(3.2 Å to Q49)", (0.40, 0.09), P["charcoal"], "center"),
+            ("S49_Q49S",  "Q49S truncates Q49\n(alters Ile901 pocket\n& DUB H-bonds)", (0.01, 0.12), P["vermilion"], "left"),
+            ("E1_Ile901", "E1 Ile901\n(3.2 Å to Q49)", (0.44, 0.09), P["charcoal"], "center"),
             ("R74",       "R74* stops\n8.56 Å short", (0.76, 0.75), P["teal_dark"], "center"),
-            ("G76",       "Truncated G75–G76\n(3.12 Å to ATP α-P)", (0.99, 0.13), P["vermilion"], "right"),
+            ("G76",       "Truncated G75–G76\n(G76.O 3.12 Å to α-P)", (0.99, 0.13), P["vermilion"], "right"),
             ("ATP_PA",    "ATP α-P", (0.97, 0.34), P["charcoal"], "right"),
             ("Mg2",       "Mg²⁺", (0.88, 0.58), P["indigo"], "left"),
         ],
@@ -728,13 +735,25 @@ def make_fig3():
         axE.text((x1 + x2) / 2, y + 0.002, txt, ha="center", va="bottom",
                  fontsize=9.0, fontweight="bold", color=col)
 
-    lrt_bracket(2, 4, 0.103, "Pre-registered 1-df LRT p = 4.8 × 10⁻⁴", P["teal_dark"])
-    lrt_bracket(1, 4, 0.121, "Lys7 vs E1nonLys6: p = 5.9 × 10⁻⁷", P["indigo"])
-    lrt_bracket(0, 4, 0.139, "UBD14_bio vs E1excl8: p = 2.1 × 10⁻⁹", P["vermilion_dark"])
+    lrt_bracket(2, 4, 0.114, "Pre-registered 1-df LRT p = 4.8 × 10⁻⁴", P["teal_dark"])
+    lrt_bracket(1, 4, 0.134, "Lys7 vs E1nonLys6 (excl. K11/K33): p = 5.9 × 10⁻⁷", P["indigo"])
+    lrt_bracket(0, 4, 0.154, "UBD14_bio vs E1excl8: p = 2.1 × 10⁻⁹", P["vermilion_dark"])
+
+    # Explicitly annotate BOTH non-interface surface control LRTs in open upper-left space
+    p_ubd_ctrl = float(lrts["Mars33_UBD15bio_vs_NonIf13_q"]["p_chi2"])
+    p_e1_ctrl = float(lrts["Mars33_E1_8_vs_NonIf13_q"]["p_chi2"])
+    axE.text(
+        0.015, 0.58,
+        f"Non-interface controls (1-df LRT):\n"
+        f"• UBD15_bio vs NonIfSurf: p = {p_ubd_ctrl:.3f} (n.s.)\n"
+        f"• E1excl8 vs NonIfSurf:   p = {p_e1_ctrl:.3f} (*)",
+        transform=axE.transAxes, ha="left", va="top", fontsize=9.0, color=P["ink2"],
+        bbox=dict(boxstyle="round,pad=0.28", facecolor=P["gray_wash"], edgecolor=P["rule"], lw=0.8),
+    )
 
     axE.set_xticks(xe)
     axE.set_xticklabels([b[0] for b in part_bars], fontsize=9.0)
-    axE.set_ylim(0, 0.156)
+    axE.set_ylim(0, 0.174)
     axE.set_ylabel("Parametric ML dN/dS (MG+FQ ω)", fontsize=9.8)
 
     # ---- Panel f (bottom-right): 7-Lysine NZ SASA & steric clearance on Rpn13 (5V1Y) ----
@@ -844,7 +863,7 @@ def make_fig4():
     axA1.set_xticks([0, 2, 4, 6, 8, 10, 12])
     axA1.set_ylim(0, 12.2)
     axA1.legend(loc="upper left", frameon=False, fontsize=9.0, handlelength=1.2)
-    axA1.text(10.0, 9.45, "9.1k TPM\n(5.5× med.)", ha="center", va="bottom",
+    axA1.text(10.0, 9.45, "9.1k TPM\n(5.5× cumul. med.)", ha="center", va="bottom",
               fontsize=9.0, fontweight="bold", color=P["vermilion_dark"])
 
     xt2 = np.arange(len(mchi_lbl))
@@ -860,7 +879,7 @@ def make_fig4():
     axA2.set_ylabel("Expression (×10³ TPM)", fontsize=9.5)
     axA2.set_ylim(0, 26.8)
     axA2.legend(loc="upper right", frameon=False, fontsize=9.0, handlelength=1.2)
-    axA2.text(2.15, 18.6, "18.1k TPM\n(80× med.)", ha="left", va="bottom",
+    axA2.text(2.15, 18.6, "18.1k TPM\n(80× cumul. med.)", ha="left", va="bottom",
               fontsize=9.0, fontweight="bold", color=P["vermilion_dark"])
 
     # ---- Panel b (top-right): Convergent Virion Packaging & Copy Numbers across 4 Studies ----
@@ -873,7 +892,7 @@ def make_fig4():
         ("Host A. castellanii\ncanonical Ub (0/94)", 0.0, 0.0, P["gray_mid"], "0 quantified"),
         ("Viral proteome\nmedian (175 ORFs)", 10.2, 0.0, P["slate"], "10.2 copies/virion"),
         ("MEL_221c (ΔGG)\nMühlberg 2026", float(muhl_key["MEL_221c"]["average copies"]), float(muhl_key["MEL_221c"]["standard deviation"]), P["vermilion"], "12.3 ± 7.5 (#82/175)"),
-        ("Host GTPase L8H730\n(XL-MS, Rep 1–3)", float(muhl_key["L8H730"]["average copies"]), float(muhl_key["L8H730"]["standard deviation"]), P["indigo"], "26.0 ± 11.6"),
+        ("Host GTPase L8H730\n(XL-MS, 1/3 reps)", float(muhl_key["L8H730"]["average copies"]), float(muhl_key["L8H730"]["standard deviation"]), P["indigo"], "26.0 ± 11.6"),
         ("MEL_206 (core DUB)\nAF3 Cys304", float(muhl_key["MEL_206"]["average copies"]), float(muhl_key["MEL_206"]["standard deviation"]), P["teal"], "26.2 ± 6.3 (#71/175)"),
     ]
     yb = np.arange(len(v_items))
@@ -920,67 +939,132 @@ def make_fig4():
             ax.text((x0 + x1)/2, y - h/2 - 0.14, sub, ha="center", va="top", fontsize=9.0, color=P["ink2"])
 
     # Track 1: Marseilleviridae (33/33 genomes = 100%)
-    y1 = 3.65
-    axC.text(0.0, y1 + 0.72, "Marseilleviridae (33 / 33 genomes = 100% ΔGG; Clades A–E + Arctic)",
+    y1 = 3.90
+    axC.text(0.0, y1 + 0.68, "Marseilleviridae (33 / 33 genomes = 100% ΔGG; Clades A–E + Arctic)",
              fontsize=9.5, fontweight="bold", color=P["ink"], zorder=6)
     axC.plot([0.2, 14.7], [y1, y1], color=P["gray_mid"], lw=1.1, zorder=1)
-    draw_arrow(axC, 0.2, 2.55, y1, 0.62, P["teal"], "MEL_206 DUB", "13/14 clades\n(15–21 ORFs)", fs=9.0)
+    draw_arrow(axC, 0.2, 2.55, y1, 0.60, P["teal"], "MEL_206 DUB", "13/14 genomes\n(15–21 ORFs)", fs=9.0)
     axC.text(3.02, y1 + 0.04, "···", fontsize=14, ha="center", va="center", color=P["ink2"], zorder=6)
     draw_arrow(axC, 3.48, 5.18, y1, 0.56, P["gray_wash"], "Endonuc.", "14/14 (±3)", tc=P["ink"], ec=P["slate"], fs=9.0)
     # Positionally conserved promoter box inline on track (text strictly zorder=6 above box zorder=4!)
-    axC.add_patch(FancyBboxPatch((5.55, y1 - 0.30), 2.95, 0.60, boxstyle="round,pad=0.05",
+    axC.add_patch(FancyBboxPatch((5.55, y1 - 0.29), 2.95, 0.58, boxstyle="round,pad=0.05",
                                  facecolor=P["indigo_wash"], edgecolor=P["indigo"], lw=0.9, zorder=4))
     axC.text(7.02, y1, "AAATATTT\n@ −33/−34 bp", ha="center", va="center",
              fontsize=9.0, fontweight="bold", color=P["indigo_dark"], zorder=6)
-    axC.text(7.02, y1 - 0.44, "24/33 (OR = 20.5,\np = 2.0×10⁻¹⁴)", ha="center", va="top",
+    axC.text(7.02, y1 - 0.43, "24/33 (OR = 20.5,\np = 2.0×10⁻¹⁴)", ha="center", va="top",
              fontsize=9.0, color=P["indigo_dark"], zorder=6)
-    draw_arrow(axC, 8.85, 11.75, y1, 0.64, P["vermilion"], "ΔGG Ub (74–75 aa)",
+    draw_arrow(axC, 8.85, 11.75, y1, 0.62, P["vermilion"], "ΔGG Ub (74–75 aa)",
                "24 TAA · 8 TAG · 1 TGA\n0/33 vestigial GG", fs=9.0)
     # 3'-UTR hairpin badge
-    axC.add_patch(FancyBboxPatch((12.05, y1 - 0.30), 2.70, 0.60, boxstyle="round,pad=0.05",
+    axC.add_patch(FancyBboxPatch((12.05, y1 - 0.29), 2.70, 0.58, boxstyle="round,pad=0.05",
                                  facecolor=P["vermilion_wash"], edgecolor=P["vermilion"], lw=0.9, zorder=4))
     axC.text(13.40, y1, "3'-UTR hairpin\n33/33 (≥7 bp)", ha="center", va="center",
              fontsize=9.0, fontweight="bold", color=P["vermilion_dark"], zorder=6)
 
-    # Track 2: Mimiviridae (Megavirus + Moumouvirus, 19/19 genomes)
-    y2 = 1.65
-    axC.text(0.0, y2 + 0.68, "Mimiviridae / Megamimivirinae (19 / 19 genomes; Megavirus & Moumouvirus)",
+    # Track 2: Mimiviridae (Megavirus + Moumouvirus, 16/16 deduplicated genomes; 14 unique CDS)
+    nonm_rows = read_csv_rows(DATA_DIR / "expanded_nonmars_and_arctic_dgg_genomics.csv")
+    mimi_rows = [r for r in nonm_rows if r["group"] == "Mimiviridae_dGG"]
+    n_mimi = len(mimi_rows)
+    n_mimi_cds = len({r["cds_nt"] for r in mimi_rows})
+    n_mimi_prom = sum(1 for r in mimi_rows if r["up_AAAATTGA"] in ("69", "70"))
+    hp_lo = min(int(r["dn_hairpin_stem"]) for r in mimi_rows)
+    hp_hi = max(int(r["dn_hairpin_stem"]) for r in mimi_rows)
+
+    y2 = 1.95
+    axC.text(0.0, y2 + 0.62, f"Mimiviridae / Megamimivirinae ({n_mimi} / {n_mimi} distinct genomes; {n_mimi_cds} unique CDS)",
              fontsize=9.5, fontweight="bold", color=P["ink"], zorder=6)
     axC.plot([0.2, 14.7], [y2, y2], color=P["gray_mid"], lw=1.1, zorder=1)
-    axC.add_patch(FancyBboxPatch((0.25, y2 - 0.30), 3.35, 0.60, boxstyle="round,pad=0.05",
+    axC.add_patch(FancyBboxPatch((0.25, y2 - 0.29), 4.00, 0.58, boxstyle="round,pad=0.05",
                                  facecolor=P["indigo_wash"], edgecolor=P["indigo"], lw=0.9, zorder=4))
-    axC.text(1.92, y2, "AAAATTGA @ −70/−69\n(100% early promoter)", ha="center", va="center",
+    axC.text(2.25, y2, f"AAAATTGA @ −70/−69\n({n_mimi_prom}/{n_mimi} early promoter*)", ha="center", va="center",
              fontsize=9.0, fontweight="bold", color=P["indigo_dark"], zorder=6)
-    axC.add_patch(FancyBboxPatch((3.95, y2 - 0.30), 2.55, 0.60, boxstyle="round,pad=0.05",
-                                 facecolor=P["teal_wash"], edgecolor=P["teal"], lw=0.9, zorder=4))
-    axC.text(5.22, y2, "Ac-Ser2 (+42 Da)\nblocks M1 chains", ha="center", va="center",
-             fontsize=9.0, fontweight="bold", color=P["teal_dark"], zorder=6)
-    draw_arrow(axC, 6.85, 11.65, y2, 0.64, P["vermilion"], "ΔGG Ub (76 aa; ML ω = 0.019)",
-               "19/19 TAA · 0 vestigial GG · 7/7 Lys (0N/9S)", fs=9.0)
-    axC.add_patch(FancyBboxPatch((12.00, y2 - 0.30), 2.75, 0.60, boxstyle="round,pad=0.05",
+    draw_arrow(axC, 5.15, 11.45, y2, 0.62, P["vermilion"], "ΔGG Ub CDS (76 aa; ML ω = 0.019)",
+               f"{n_mimi}/{n_mimi} TAA · 0 vestigial GG · 7/7 Lys (0N/9S)", fs=9.0)
+    axC.add_patch(FancyBboxPatch((11.90, y2 - 0.29), 2.85, 0.58, boxstyle="round,pad=0.05",
                                  facecolor=P["vermilion_wash"], edgecolor=P["vermilion"], lw=0.9, zorder=4))
-    axC.text(13.38, y2, "3'-UTR hairpin\n19/19 (15–18 bp)", ha="center", va="center",
+    axC.text(13.32, y2, f"3'-UTR hairpin\n{n_mimi}/{n_mimi} ({hp_lo}–{hp_hi} bp)", ha="center", va="center",
              fontsize=9.0, fontweight="bold", color=P["vermilion_dark"], zorder=6)
 
-    axC.text(0.0, 0.02,
-             "3rd convergent family — Mesomimiviridae (FloV-SA2, PP542043.1):\n"
-             "74 aa ΔGG (92.1% id), TAA stop, 0 vestigial GG, 9-bp hairpin.",
+    # N-terminal Protein PTM callout cleanly OFF the DNA backbone, anchored to the translated CDS start!
+    axC.annotate(
+        "Translated N-term PTM: Ac-Ser2 (+42 Da)\nNatA co-translational · blocks M1 chains",
+        xy=(5.28, y2 - 0.34), xytext=(0.25, 0.86),
+        ha="left", va="center", fontsize=9.0, fontweight="bold", color=P["teal_dark"],
+        bbox=dict(boxstyle="round,pad=0.28", facecolor=P["teal_wash"], edgecolor=P["teal"], lw=0.9),
+        arrowprops=dict(arrowstyle="->", color=P["teal_dark"], lw=1.2, connectionstyle="arc3,rad=0.18"),
+        zorder=7,
+    )
+
+    axC.text(0.0, -0.34,
+             "*PZ157489.1 re-anchored from GenBank 98-aa TTG to canonical 76-aa ATG (AAAATTGA@-70).\n"
+             "3rd convergent family: Mesomimiviridae (FloV-SA2, PP542043.1; 74 aa ΔGG, TAA, 9-bp hairpin).",
              fontsize=9.0, color=P["ink2"], va="bottom", zorder=6)
 
-    # ---- Panel d (bottom-right): Giant-Virus Ub-Pathway Repertoire & Pandoravirus Contrast ----
+    # ---- Panel d (bottom-right): Giant-Virus Ub-Pathway Repertoire (100% CSV-driven, ZERO hardcoded counts!) ----
     axD = fig.add_subplot(gs[1, 1])
     panel_label(axD, "d", x=-0.26, y=1.05)
     axD.set_title("Giant-virus Ub-pathway repertoire vs. Pandoraviridae G76D fusions",
                   fontsize=10.4, fontweight="bold", loc="left", pad=10)
 
-    # Clean visual matrix of verified pathway components (QC-locked!)
-    repertoire_rows = [
-        ("Marseilleviridae ΔGG\n(33/33; InterPro+AF3)", ["1 ΔGG\n(+2–4 UBL)", "0", "0", "1 RING", "1* (MEL_206)", "5–10\nF-box"], [1, 0, 0, 1, 2, 2]),
-        ("Mimiviridae ΔGG\n(Megavirus/Moumou)",       ["1 ΔGG", "0", "3–4", "2 RING", "2–3", "25–33\nF-box"], [1, 0, 2, 1, 1, 3]),
-        ("CroV / Orpheovirus\n(ΔG76 monomers)",         ["1 ΔG76", "0–1", "1–6", "0–2", "0–2", "0–81\nF-box"], [1, 1, 2, 1, 1, 3]),
-        ("Phycodnaviridae\n(GG+ conjugators)",          ["1–2 GG+", "0", "0", "1–2", "1–2", "0"], [2, 0, 0, 1, 1, 0]),
-        ("Pandoraviridae\n(10 genomes; G76D)",          ["11/11 fusion\n(186–327aa)", "0", "0–1", "2–3", "1–2", "38–118\nF-box"], [3, 0, 1, 1, 1, 3]),
+    mach_rows = [r for r in read_csv_rows(DATA_DIR / "giant_virus_ub_machinery_verified.csv") if r["in_fig4d"] == "True"]
+    pand_10 = read_csv_rows(DATA_DIR / "pandoraviridae_10genomes_g76d_paralogs.csv")
+
+    def fmt_range(vals):
+        lo, hi = min(vals), max(vals)
+        return str(lo) if lo == hi else f"{lo}–{hi}"
+
+    group_order = [
+        "Marseilleviridae_dGG",
+        "Mimiviridae_dGG",
+        "dG76_monomers",
+        "Phycodnaviridae_GGplus",
+        "Pandoraviridae_G76D",
     ]
+    repertoire_rows = []
+    for grp in group_order:
+        sub = [r for r in mach_rows if r["clade_group"] == grp]
+        disp = sub[0]["display_label"].replace("\\n", "\n")
+        e1_v = [int(r["n_e1_ipr"]) for r in sub]
+        e2_v = [int(r["n_e2_ipr"]) for r in sub]
+        rg_v = [int(r["n_ring_ipr001841"]) for r in sub]
+        db_v = [int(r["n_dub_ipr"]) for r in sub]
+        db_af = [int(r["n_dub_structural_af3"]) for r in sub]
+        fb_v = [int(r["n_fbox_ipr"]) for r in sub]
+        ub_v = [int(r["n_ub_ipr000626"]) for r in sub]
+
+        if grp == "Marseilleviridae_dGG":
+            ub_txt = f"1 ΔGG\n(+0–{max(ub_v)-1} UBL)"
+            dub_txt = f"{fmt_range(db_v)} + {max(db_af)}*\n(MEL_206)"
+            codes = [1, 0, 0, 1, 2, 2]
+        elif grp == "Mimiviridae_dGG":
+            ub_txt = f"1 ΔGG\n(+0–{max(ub_v)-1} UBL)"
+            dub_txt = fmt_range(db_v)
+            codes = [1, 0, 2, 1, 1, 3]
+        elif grp == "dG76_monomers":
+            ub_txt = "1 ΔG76"
+            dub_txt = fmt_range(db_v)
+            codes = [1, 1 if max(e1_v) > 0 else 0, 2, 1, 1, 3]
+        elif grp == "Phycodnaviridae_GGplus":
+            ub_txt = f"{fmt_range(ub_v)} GG+"
+            dub_txt = fmt_range(db_v)
+            codes = [2, 0, 0, 1, 1, 0]
+        else:
+            p_lo = min(int(r["aa_len"]) for r in pand_10)
+            p_hi = max(int(r["aa_len"]) for r in pand_10)
+            ub_txt = f"{len(pand_10)}/{len(pand_10)} fusion\n({p_lo}–{p_hi}aa)"
+            dub_txt = fmt_range(db_v)
+            codes = [3, 0, 1 if max(e2_v) > 0 else 0, 1, 1, 3]
+
+        vals = [
+            ub_txt,
+            fmt_range(e1_v),
+            fmt_range(e2_v),
+            f"{fmt_range(rg_v)} RING",
+            dub_txt,
+            f"{fmt_range(fb_v)}\nF-box" if max(fb_v) > 0 else "0",
+        ]
+        repertoire_rows.append((disp, vals, codes))
+
     col_hdrs = ["v-Ub / UBL", "E1", "E2", "E3 RING", "DUB", "F-box SCF"]
     cell_fills = {
         0: P["gray_wash"],
@@ -1017,9 +1101,9 @@ def make_fig4():
     for sp in axD.spines.values():
         sp.set_visible(False)
 
-    axD.text(0.0, -0.13,
-             "*0 sequence-canonical DUBs by InterPro; 1 AF3-validated virion-core DUB (MEL_206, Mühlberg 2026).\n"
-             "Pandoraviridae G76D fusions lack K48 (0/11) and I44 (3/11) — distinct from conjugation-incompetent ΔGG effectors.",
+    axD.text(0.0, -0.15,
+             "UniProt InterPro reference proteomes (giant_virus_ub_machinery_verified.csv). *0 canonical InterPro DUBs + 1 AF3-validated virion DUB (MEL_206).\n"
+             "Pandoraviridae G76D fusions (P. salinus proteome; 11/11 across 10 genomes) lack K48 (0/11) and I44 (3/11).",
              transform=axD.transAxes, fontsize=9.0, color=P["ink2"])
 
     out = save_figure(fig, str(FIG_DIR / "fig4_dgg_expression_synteny_and_genomics"), dpi=300, min_pt=9.0)

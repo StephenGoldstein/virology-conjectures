@@ -2,7 +2,7 @@
 
 **Date:** YYYY-MM-DD  
 **Domain:** <e.g., Mammalian Host–Virus Arms Races / Viral Structural Allostery / RNA Innate Immunity>  
-**Credence:** ~XX% *(calibrated after independent fresh-context QC audit)*  
+**Confidence:** <High / Moderate / Low — optionally split by empirical vs. mechanistic sub-claims, e.g., High (empirical) · Moderate (mechanism; requires wet-lab testing)>  
 **Scope:** Computational discovery & primary-data stress-test. Full algorithmic, statistical, QC audit, and telemetry details are in [METHODS.md](METHODS.md); live API-verified bibliography in [REFERENCES.md](REFERENCES.md).
 
 ---
@@ -12,6 +12,14 @@
 - **Core claim:** <2–3 sentences stating the exact falsifiable biological claim.>
 - **Why it matters if true:** <2–3 sentences explaining what mechanism, prevailing assumption, or broader question in evolutionary virology changes.>
 - **Prior-art boundary (what is known vs. what is new):** <Explicitly separate well-established prior facts/positive controls from the genuinely novel claim.>
+
+### Confidence by Claim
+
+| Sub-Claim | Confidence | Empirical Basis & Boundaries |
+|---|---|---|
+| **1. <Primary empirical finding>** | **High** / **Moderate** / **Low** | <Concise primary-data evidence and key controls> |
+| **2. <Secondary empirical finding>** | **High** / **Moderate** / **Low** | <Concise primary-data evidence and key controls> |
+| **3. <Specific biochemical mechanism>** | **Moderate (requires wet-lab testing)** | <Structural/comparative support and explicit mechanistic boundaries> |
 
 ---
 

@@ -78,7 +78,7 @@ SECTIONS = [
         ("18662542", ["e1", "ubiquitin activation"], "Crystal structure of yeast E1 Uba1–ubiquitin complex (PDB 3CMM)."),
         ("19373254", ["lys 63", "polyubiquitin"], "Crystal structure of Lys63-linked diubiquitin (PDB 2JF5)."),
         ("22842904", ["ring e3", "ubiquitin-loaded"], "Crystal structure of RNF4 RING E3–UbcH5a~ubiquitin complex primed for catalysis (PDB 4AP4)."),
-        ("23416107", ["ubiquitin e1-e2", "thioester"], "2.2 Å crystal structures of S. pombe Uba1–ubiquitin–ATP·Mg²⁺ adenylation complexes (PDB 4II2, 4II3)."),
+        ("23416107", ["ubiquitin e1-e2", "thioester"], "Crystal structures of S. pombe Uba1–ubiquitin–ATP·Mg²⁺ adenylation complexes at 2.2 Å (PDB 4II2) and 2.9 Å (PDB 4II3)."),
         ("24816100", ["ubiquitin-activating", "two ubiquitin"], "Crystal structure of yeast Uba1 doubly loaded with adenylated Ub(A) and thioester-linked Ub(T) (PDB 4NNJ)."),
         ("28442575", ["rpn2", "rpn13", "ubiquitin"], "1.42 Å crystal structure of human Rpn13 Pru–Rpn2–ubiquitin complex (PDB 5V1Y)."),
         ("30279270", ["human ubiquitin e1", "complex"], "Crystal structure of human UBA1–ubiquitin–PPi·Mg²⁺ complex (PDB 6DC6)."),
