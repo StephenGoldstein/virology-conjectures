@@ -5,7 +5,7 @@
       "role": "Free_Ub",
       "description": "Human mono-ubiquitin (X-ray 1.80 A)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/1UBQ.pdb",
+      "file": "pdb/1UBQ.pdb",
       "method": "X-RAY DIFFRACTION",
       "resolution_A": 1.8,
       "pmid": 3041007,
@@ -17,7 +17,7 @@
       "role": "E1_Uba1",
       "description": "S. cerevisiae Uba1-Ub non-covalent (X-ray 2.70 A; pilot E1)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/3CMM.pdb",
+      "file": "pdb/3CMM.pdb",
       "method": "X-RAY DIFFRACTION",
       "resolution_A": 2.7,
       "pmid": 18662542,
@@ -29,7 +29,7 @@
       "role": "E1_Uba1",
       "description": "S. pombe Uba1-Ub(A)-Ubc4-ATP/Mg (X-ray 2.20 A)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/4II2.pdb",
+      "file": "pdb/4II2.pdb",
       "method": "X-RAY DIFFRACTION",
       "resolution_A": 2.2,
       "pmid": 23416107,
@@ -41,7 +41,7 @@
       "role": "E1_Uba1",
       "description": "S. pombe Uba1-Ub(A)-ATP/Mg adenylation (X-ray 2.20 A)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/4II3.pdb",
+      "file": "pdb/4II3.pdb",
       "method": "X-RAY DIFFRACTION",
       "resolution_A": 2.9,
       "pmid": 23416107,
@@ -53,7 +53,7 @@
       "role": "E1_Uba1",
       "description": "S. cerevisiae Uba1-Ub(A)-AMP + Ub(T) doubly loaded (X-ray 2.40 A)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/4NNJ.pdb",
+      "file": "pdb/4NNJ.pdb",
       "method": "X-RAY DIFFRACTION",
       "resolution_A": 2.4,
       "pmid": 24816100,
@@ -65,7 +65,7 @@
       "role": "E1_Uba1",
       "description": "Human UBA1-Ub-ATP/Mg adenylation (X-ray 3.14 A)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/6DC6.pdb",
+      "file": "pdb/6DC6.pdb",
       "method": "X-RAY DIFFRACTION",
       "resolution_A": 3.14,
       "pmid": 30279270,
@@ -77,7 +77,7 @@
       "role": "Rpn13",
       "description": "Mouse Rpn13 Pru-Ub (NMR 20 models; pilot Rpn13)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/2Z59.pdb",
+      "file": "pdb/2Z59.pdb",
       "method": "SOLUTION NMR",
       "resolution_A": null,
       "pmid": 18497827,
@@ -89,7 +89,7 @@
       "role": "Rpn13",
       "description": "Human Rpn13 Pru-Rpn2-Ub ternary (X-ray 1.42 A)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/5V1Y.pdb",
+      "file": "pdb/5V1Y.pdb",
       "method": "X-RAY DIFFRACTION",
       "resolution_A": 1.421,
       "pmid": 28442575,
@@ -101,7 +101,7 @@
       "role": "UBD_CUE",
       "description": "Vps9 CUE-Ub (X-ray 1.70 A; pilot UBD)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/1P3Q.pdb",
+      "file": "pdb/1P3Q.pdb",
       "method": "X-RAY DIFFRACTION",
       "resolution_A": 1.7,
       "pmid": 12787502,
@@ -113,7 +113,7 @@
       "role": "UBD_UIM",
       "description": "Vps27 UIM-Ub (NMR)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/1Q0W.pdb",
+      "file": "pdb/1Q0W.pdb",
       "method": "SOLUTION NMR",
       "resolution_A": null,
       "pmid": 12970172,
@@ -125,7 +125,7 @@
       "role": "UBD_UIM",
       "description": "Hrs double-sided UIM-Ub (X-ray 1.70 A)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/2D3G.pdb",
+      "file": "pdb/2D3G.pdb",
       "method": "X-RAY DIFFRACTION",
       "resolution_A": 1.7,
       "pmid": 16462748,
@@ -137,7 +137,7 @@
       "role": "UBD_SH3",
       "description": "CIN85 SH3-C-Ub (NMR; audited to confirm non-Rpn13)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/2K6D.pdb",
+      "file": "pdb/2K6D.pdb",
       "method": "SOLUTION NMR",
       "resolution_A": null,
       "pmid": 18680311,
@@ -149,7 +149,7 @@
       "role": "DUB_USP7",
       "description": "Human USP7/HAUSP-Ub aldehyde (X-ray 2.30 A; pilot DUB)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/1NBF.pdb",
+      "file": "pdb/1NBF.pdb",
       "method": "X-RAY DIFFRACTION",
       "resolution_A": 2.3,
       "pmid": 12507430,
@@ -161,7 +161,7 @@
       "role": "DUB_USP2",
       "description": "Human USP2-human Ub (X-ray 1.85 A)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/2HD5.pdb",
+      "file": "pdb/2HD5.pdb",
       "method": "X-RAY DIFFRACTION",
       "resolution_A": 1.85,
       "pmid": 16905103,
@@ -173,7 +173,7 @@
       "role": "DUB_USP2_vUb",
       "description": "Human USP2-AcMNPV viral Ub (X-ray 2.10 A)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/9WG9.pdb",
+      "file": "pdb/9WG9.pdb",
       "method": "X-RAY DIFFRACTION",
       "resolution_A": 2.1,
       "pmid": null,
@@ -185,7 +185,7 @@
       "role": "DUB_OTU",
       "description": "Yeast OTU1-Ub (X-ray 2.32 A)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/3C0R.pdb",
+      "file": "pdb/3C0R.pdb",
       "method": "X-RAY DIFFRACTION",
       "resolution_A": 2.315,
       "pmid": 18270205,
@@ -197,7 +197,7 @@
       "role": "DUB_OTU",
       "description": "Human OTUB2-Ub (X-ray 2.05 A)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/4FJV.pdb",
+      "file": "pdb/4FJV.pdb",
       "method": "X-RAY DIFFRACTION",
       "resolution_A": 2.047,
       "pmid": 25590432,
@@ -209,7 +209,7 @@
       "role": "E2_E3_RING",
       "description": "RNF4 RING-UbcH5a~Ub (X-ray 2.21 A; pilot E2/E3)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/4AP4.pdb",
+      "file": "pdb/4AP4.pdb",
       "method": "X-RAY DIFFRACTION",
       "resolution_A": 2.21,
       "pmid": 22842904,
@@ -221,7 +221,7 @@
       "role": "PolyUb_K48",
       "description": "K48-linked di-Ub (X-ray 2.30 A)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/1AAR.pdb",
+      "file": "pdb/1AAR.pdb",
       "method": "X-RAY DIFFRACTION",
       "resolution_A": 2.3,
       "pmid": 1322903,
@@ -233,7 +233,7 @@
       "role": "PolyUb_K63",
       "description": "K63-linked di-Ub (X-ray 1.95 A)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/2JF5.pdb",
+      "file": "pdb/2JF5.pdb",
       "method": "X-RAY DIFFRACTION",
       "resolution_A": 1.95,
       "pmid": 19373254,
@@ -245,7 +245,7 @@
       "role": "ViralUb_AcMNPV",
       "description": "AcMNPV viral Ub P16709 free monomer (NMR; Negi et al. 2020)",
       "format": "pdb",
-      "file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/pdb/6KNA.pdb",
+      "file": "pdb/6KNA.pdb",
       "method": "SOLUTION NMR",
       "resolution_A": null,
       "pmid": 32478812,
@@ -263,9 +263,9 @@
       "afdb_global_plddt": null,
       "afdb_file": null,
       "bfvd_status": 200,
-      "bfvd_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_F2WLH8.pdb",
+      "bfvd_file": "alphafold/BFVD_F2WLH8.pdb",
       "preferred_source": "BFVD_AF2",
-      "preferred_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_F2WLH8.pdb"
+      "preferred_file": "alphafold/BFVD_F2WLH8.pdb"
     },
     {
       "uniprot_acc": "V9SDB1",
@@ -276,9 +276,9 @@
       "afdb_global_plddt": null,
       "afdb_file": null,
       "bfvd_status": 200,
-      "bfvd_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_V9SDB1.pdb",
+      "bfvd_file": "alphafold/BFVD_V9SDB1.pdb",
       "preferred_source": "BFVD_AF2",
-      "preferred_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_V9SDB1.pdb"
+      "preferred_file": "alphafold/BFVD_V9SDB1.pdb"
     },
     {
       "uniprot_acc": "D2XAP7",
@@ -289,9 +289,9 @@
       "afdb_global_plddt": null,
       "afdb_file": null,
       "bfvd_status": 200,
-      "bfvd_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_D2XAP7.pdb",
+      "bfvd_file": "alphafold/BFVD_D2XAP7.pdb",
       "preferred_source": "BFVD_AF2",
-      "preferred_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_D2XAP7.pdb"
+      "preferred_file": "alphafold/BFVD_D2XAP7.pdb"
     },
     {
       "uniprot_acc": "G5CSI0",
@@ -302,9 +302,9 @@
       "afdb_global_plddt": null,
       "afdb_file": null,
       "bfvd_status": 200,
-      "bfvd_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_G5CSI0.pdb",
+      "bfvd_file": "alphafold/BFVD_G5CSI0.pdb",
       "preferred_source": "BFVD_AF2",
-      "preferred_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_G5CSI0.pdb"
+      "preferred_file": "alphafold/BFVD_G5CSI0.pdb"
     },
     {
       "uniprot_acc": "L7RD23",
@@ -315,9 +315,9 @@
       "afdb_global_plddt": null,
       "afdb_file": null,
       "bfvd_status": 200,
-      "bfvd_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_L7RD23.pdb",
+      "bfvd_file": "alphafold/BFVD_L7RD23.pdb",
       "preferred_source": "BFVD_AF2",
-      "preferred_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_L7RD23.pdb"
+      "preferred_file": "alphafold/BFVD_L7RD23.pdb"
     },
     {
       "uniprot_acc": "E3T5C1",
@@ -328,9 +328,9 @@
       "afdb_global_plddt": null,
       "afdb_file": null,
       "bfvd_status": 200,
-      "bfvd_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_E3T5C1.pdb",
+      "bfvd_file": "alphafold/BFVD_E3T5C1.pdb",
       "preferred_source": "BFVD_AF2",
-      "preferred_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_E3T5C1.pdb"
+      "preferred_file": "alphafold/BFVD_E3T5C1.pdb"
     },
     {
       "uniprot_acc": "A0A2I2L344",
@@ -341,9 +341,9 @@
       "afdb_global_plddt": null,
       "afdb_file": null,
       "bfvd_status": 200,
-      "bfvd_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_A0A2I2L344.pdb",
+      "bfvd_file": "alphafold/BFVD_A0A2I2L344.pdb",
       "preferred_source": "BFVD_AF2",
-      "preferred_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_A0A2I2L344.pdb"
+      "preferred_file": "alphafold/BFVD_A0A2I2L344.pdb"
     },
     {
       "uniprot_acc": "P16709",
@@ -352,11 +352,11 @@
       "afdb_status": 200,
       "afdb_entry_id": "AF-0000000365760620",
       "afdb_global_plddt": 94.72,
-      "afdb_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/AFDB_P16709.pdb",
+      "afdb_file": "alphafold/AFDB_P16709.pdb",
       "bfvd_status": 200,
-      "bfvd_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_P16709.pdb",
+      "bfvd_file": "alphafold/BFVD_P16709.pdb",
       "preferred_source": "AlphaFoldDB",
-      "preferred_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/AFDB_P16709.pdb"
+      "preferred_file": "alphafold/AFDB_P16709.pdb"
     },
     {
       "uniprot_acc": "Q2NP30",
@@ -365,11 +365,11 @@
       "afdb_status": 200,
       "afdb_entry_id": "AF-0000000365830223",
       "afdb_global_plddt": 93.87,
-      "afdb_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/AFDB_Q2NP30.pdb",
+      "afdb_file": "alphafold/AFDB_Q2NP30.pdb",
       "bfvd_status": 200,
-      "bfvd_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_Q2NP30.pdb",
+      "bfvd_file": "alphafold/BFVD_Q2NP30.pdb",
       "preferred_source": "AlphaFoldDB",
-      "preferred_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/AFDB_Q2NP30.pdb"
+      "preferred_file": "alphafold/AFDB_Q2NP30.pdb"
     },
     {
       "uniprot_acc": "Q90195",
@@ -378,11 +378,11 @@
       "afdb_status": 200,
       "afdb_entry_id": "AF-0000000365764787",
       "afdb_global_plddt": 93.54,
-      "afdb_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/AFDB_Q90195.pdb",
+      "afdb_file": "alphafold/AFDB_Q90195.pdb",
       "bfvd_status": 200,
-      "bfvd_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_Q90195.pdb",
+      "bfvd_file": "alphafold/BFVD_Q90195.pdb",
       "preferred_source": "AlphaFoldDB",
-      "preferred_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/AFDB_Q90195.pdb"
+      "preferred_file": "alphafold/AFDB_Q90195.pdb"
     },
     {
       "uniprot_acc": "Q91F01",
@@ -391,11 +391,11 @@
       "afdb_status": 200,
       "afdb_entry_id": "AF-0000000365766966",
       "afdb_global_plddt": 87.02,
-      "afdb_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/AFDB_Q91F01.pdb",
+      "afdb_file": "alphafold/AFDB_Q91F01.pdb",
       "bfvd_status": 200,
-      "bfvd_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_Q91F01.pdb",
+      "bfvd_file": "alphafold/BFVD_Q91F01.pdb",
       "preferred_source": "AlphaFoldDB",
-      "preferred_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/AFDB_Q91F01.pdb"
+      "preferred_file": "alphafold/AFDB_Q91F01.pdb"
     },
     {
       "uniprot_acc": "A0AAF1D269",
@@ -404,11 +404,11 @@
       "afdb_status": 200,
       "afdb_entry_id": "AF-0000000365838257",
       "afdb_global_plddt": 84.66,
-      "afdb_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/AFDB_A0AAF1D269.pdb",
+      "afdb_file": "alphafold/AFDB_A0AAF1D269.pdb",
       "bfvd_status": 200,
-      "bfvd_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_A0AAF1D269.pdb",
+      "bfvd_file": "alphafold/BFVD_A0AAF1D269.pdb",
       "preferred_source": "AlphaFoldDB",
-      "preferred_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/AFDB_A0AAF1D269.pdb"
+      "preferred_file": "alphafold/AFDB_A0AAF1D269.pdb"
     },
     {
       "uniprot_acc": "S4W2T1",
@@ -417,11 +417,11 @@
       "afdb_status": 200,
       "afdb_entry_id": "AF-0000000000014137",
       "afdb_global_plddt": 67.77,
-      "afdb_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/AFDB_S4W2T1.pdb",
+      "afdb_file": "alphafold/AFDB_S4W2T1.pdb",
       "bfvd_status": 200,
-      "bfvd_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_S4W2T1.pdb",
+      "bfvd_file": "alphafold/BFVD_S4W2T1.pdb",
       "preferred_source": "AlphaFoldDB",
-      "preferred_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/AFDB_S4W2T1.pdb"
+      "preferred_file": "alphafold/AFDB_S4W2T1.pdb"
     },
     {
       "uniprot_acc": "W6JL18",
@@ -430,11 +430,11 @@
       "afdb_status": 200,
       "afdb_entry_id": "AF-0000000365831271",
       "afdb_global_plddt": 95.29,
-      "afdb_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/AFDB_W6JL18.pdb",
+      "afdb_file": "alphafold/AFDB_W6JL18.pdb",
       "bfvd_status": 200,
-      "bfvd_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_W6JL18.pdb",
+      "bfvd_file": "alphafold/BFVD_W6JL18.pdb",
       "preferred_source": "AlphaFoldDB",
-      "preferred_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/AFDB_W6JL18.pdb"
+      "preferred_file": "alphafold/AFDB_W6JL18.pdb"
     },
     {
       "uniprot_acc": "Q5YFG3",
@@ -443,11 +443,11 @@
       "afdb_status": 200,
       "afdb_entry_id": "AF-0000000365776576",
       "afdb_global_plddt": 95.55,
-      "afdb_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/AFDB_Q5YFG3.pdb",
+      "afdb_file": "alphafold/AFDB_Q5YFG3.pdb",
       "bfvd_status": 200,
-      "bfvd_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/BFVD_Q5YFG3.pdb",
+      "bfvd_file": "alphafold/BFVD_Q5YFG3.pdb",
       "preferred_source": "AlphaFoldDB",
-      "preferred_file": "/Users/stephengoldstein/.gemini/antigravity-cli/brain/ee0a98a4-fefd-43d6-96be-940505f30df8/scratch/struct_3d/alphafold/AFDB_Q5YFG3.pdb"
+      "preferred_file": "alphafold/AFDB_Q5YFG3.pdb"
     }
   ]
 }

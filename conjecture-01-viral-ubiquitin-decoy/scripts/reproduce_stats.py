@@ -165,9 +165,17 @@ def main():
     t2_sites = [f"{r['wt_aa']}{r['pos']}" for r in t2]
     assert t2_sites == ["Q2", "K6", "D32", "G35", "A46", "N60"]
 
+    _, p_t12_4 = stats.mannwhitneyu([hits4_map[int(r["pos"])] for r in t1], [hits4_map[int(r["pos"])] for r in t2])
+    _, p_t13_4 = stats.mannwhitneyu([hits4_map[int(r["pos"])] for r in t1], [hits4_map[int(r["pos"])] for r in t3])
     _, p_t23_6 = stats.mannwhitneyu([hits6_map[int(r["pos"])] for r in t2], [hits6_map[int(r["pos"])] for r in t3])
     _, p_t23_5 = stats.mannwhitneyu([hits5_map[int(r["pos"])] for r in t2], [hits5_map[int(r["pos"])] for r in t3])
     _, p_t23_4 = stats.mannwhitneyu([hits4_map[int(r["pos"])] for r in t2], [hits4_map[int(r["pos"])] for r in t3])
+
+    # Controlling for DMSO + RSA across 4 individual chemical stresses (exact df = n - 2 - k = 30)
+    stress_add_ps = []
+    for cond in ["mavor_Caffeine_mean", "mavor_DTT_mean", "mavor_HU_mean", "mavor_MG132_mean"]:
+        _, ps = partial_spearman(h6_34, [float(r[cond]) for r in surf34], [rsa34, dmso34])
+        stress_add_ps.append(ps)
 
     # Tsuboyama ΔΔG dissociation (n=30 strictly conserved eukaryotic surface covered pos 2-72)
     surf30 = [r for r in surf34 if r["ddg_mean_consensus"] not in ("", "nan", "NaN")]
@@ -177,9 +185,11 @@ def main():
     h6_30 = [hits6_map[int(r["pos"])] for r in surf30]
     ros30 = [float(r["dms_growth_mean"]) for r in surf30]
     dmso30 = [float(r["mavor_DMSO_mean"]) for r in surf30]
+    min30 = [float(r["mavor_min_stress"]) for r in surf30]
     r_ddg_only, p_ddg_only = partial_spearman(h6_30, ddg30, [rsa30])
     r_ros_ctrl, p_ros_ctrl = partial_spearman(h6_30, ros30, [rsa30, ddg30])
     r_dmso_ctrl, p_dmso_ctrl = partial_spearman(h6_30, dmso30, [rsa30, ddg30])
+    r_min_ctrl, p_min_ctrl = partial_spearman(h6_30, min30, [rsa30, ddg30])
 
     # Asgard 3-regime contrast
     asg34 = [float(r["div_asgard"]) for r in surf34]
@@ -198,9 +208,10 @@ def main():
     print(f"  Mavor DMSO |RSA (4-fam GG+): r={r_dmso4:+.3f} (p={p_dmso4:.2e})")
     print(f"  Tier 2 sites (n=6): {', '.join(t2_sites)}")
     print(f"  Tier 1/2/3 means (5-fam): {np.mean([hits5_map[int(r['pos'])] for r in t1]):.2f} / {np.mean([hits5_map[int(r['pos'])] for r in t2]):.2f} / {np.mean([hits5_map[int(r['pos'])] for r in t3]):.2f} (MW T2 vs T3 p={p_t23_5:.4f})")
-    print(f"  Tier 1/2/3 means (4-fam GG+): {np.mean([hits4_map[int(r['pos'])] for r in t1]):.2f} / {np.mean([hits4_map[int(r['pos'])] for r in t2]):.2f} / {np.mean([hits4_map[int(r['pos'])] for r in t3]):.2f} (MW T2 vs T3 p={p_t23_4:.4f})")
+    print(f"  Tier 1/2/3 means (4-fam GG+): {np.mean([hits4_map[int(r['pos'])] for r in t1]):.2f} / {np.mean([hits4_map[int(r['pos'])] for r in t2]):.2f} / {np.mean([hits4_map[int(r['pos'])] for r in t3]):.2f} (MW T1 vs T2 p={p_t12_4:.2f}, T2 vs T3 p={p_t23_4:.4f}, T1 vs T3 p={p_t13_4:.2e})")
+    print(f"  4 stresses | RSA + DMSO (6-fam, df=30): p = {min(stress_add_ps):.2f}–{max(stress_add_ps):.2f}")
     print(f"  Tsuboyama ΔΔG (n={len(surf30)}): ΔΔG|RSA r={r_ddg_only:+.3f} (p={p_ddg_only:.3f} n.s.)")
-    print(f"  Controlling BOTH RSA + ΔΔG (exact df=n-2-k): Roscoe Growth r={r_ros_ctrl:+.3f} (p={p_ros_ctrl:.2e}), Mavor DMSO r={r_dmso_ctrl:+.3f} (p={p_dmso_ctrl:.2e})")
+    print(f"  Controlling BOTH RSA + ΔΔG (exact df=n-2-k): Roscoe Growth r={r_ros_ctrl:+.3f} (p={p_ros_ctrl:.2e}), Mavor DMSO r={r_dmso_ctrl:+.3f} (p={p_dmso_ctrl:.2e}), Mavor min(stress) r={r_min_ctrl:+.3f} (p={p_min_ctrl:.2e})")
     print(f"  Asgard conserved surf across 5 Mavor conds: min p = {min(x[2] for x in asg_mavor_ps):.2f} (all null); all-75 E1|RSA r={r_asg_e1_75:+.3f} (p={p_asg_e1_75:.2e})")
     assert p_t23_5 < 0.003 and p_t23_4 < 0.0005 and p_ddg_only > 0.25 and p_ros_ctrl < 2e-5 and min(x[2] for x in asg_mavor_ps) > 0.35
 
@@ -251,8 +262,8 @@ def main():
     print(f"  Megavirus mchi_501 RNA-seq: sum_TPM = {float(bess['mchi_501']['sum_TPM']):,.1f}, rank = #{int(float(bess['mchi_501']['rank_sum']))}/1,134 ({float(bess['mchi_501']['pct_sum']):.2f}th pct)")
     print(f"  Melbournevirus MEL_221c virion copies: {float(muhl['MEL_221c']['average copies']):.2f} ± {float(muhl['MEL_221c']['standard deviation']):.2f}; DUB MEL_206: {float(muhl['MEL_206']['average copies']):.2f} ± {float(muhl['MEL_206']['standard deviation']):.2f}")
     print(f"  BFVD V9SDB1 ({v9['model']}): core pLDDT = {float(v9['plddt_core_2_70']):.2f}, RMSD vs 1UBQ = {float(v9['rmsd_2_70_1UBQ_free']):.2f} Å, vs 5V1Y chD = {float(v9['rmsd_2_70_5V1Y_Rpn13_chD']):.2f} Å")
-    print(f"  Verified References: {refs['n_pubmed_verified']} PubMed + {refs['n_rcsb_doi_verified']} RCSB DOI = {refs['n_total']} total (100% CrossRef HTTP 200 = {refs['all_crossref_http_200']})")
-    assert n_dub_syn == 13 and refs["all_crossref_http_200"] is True
+    print(f"  Verified References: {refs['n_pubmed_verified']} PubMed + {refs['n_rcsb_doi_verified']} RCSB DOI = {refs['n_total']} total (100% CrossRef HTTP 200 = {refs['all_crossref_http_200']}, Title-Keyword Check = {refs.get('all_title_keywords_matched')})")
+    assert n_dub_syn == 13 and refs["all_crossref_http_200"] is True and refs.get("all_title_keywords_matched") is True
 
     print("\nALL REPRODUCIBILITY ASSERTIONS PASSED (0 DISCREPANCIES).")
 

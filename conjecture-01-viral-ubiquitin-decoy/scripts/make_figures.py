@@ -241,7 +241,7 @@ def make_fig1():
         0.99, 0.96,
         "AT-bias null refuted:\n"
         "• α-Bac GC3: 43.4 vs 42.1%\n"
-        "  (10/10 AAA; MW p = 0.74)\n"
+        "  (10/10 AAA; MW p = 0.759)\n"
         "• Entomopox GC3 16%: 0% K\n"
         "• 1UBQ ΔΔG = +0.25 kcal/mol",
         transform=axB.transAxes, ha="right", va="top", fontsize=9.0, color=P["ink2"],
@@ -304,27 +304,31 @@ def make_fig1():
     axD.spines["right"].set_visible(False)
 
     top_marks = [
-        (6, "K6", P["teal_dark"]),
-        (8, "L8", P["teal_dark"]),
-        (11, "K11", P["teal_dark"]),
-        (19, "P19", P["ink3"]),
-        (28, "A28", P["ink3"]),
-        (32, "D32", P["vermilion"]),
-        (39, "D39", P["vermilion"]),
-        (42, "R42", P["teal_dark"]),
-        (44, "I44", P["teal_dark"]),
-        (48, "K48", P["teal_dark"]),
-        (49, "Q49", P["vermilion"]),
-        (54, "R54", P["indigo"]),
-        (57, "S57", P["ink3"]),
-        (63, "K63", P["teal_dark"]),
-        (70, "V70", P["teal_dark"]),
-        (72, "R72", P["teal_dark"]),
-        (74, "R74", P["teal_dark"]),
-        (75.5, "ΔGG", P["vermilion"]),
+        (6, "K6", P["teal_dark"], 0.0),
+        (8, "L8", P["teal_dark"], 0.0),
+        (11, "K11", P["teal_dark"], 0.0),
+        (19, "P19", P["ink3"], 0.0),
+        (28, "A28", P["ink3"], 0.0),
+        (32, "D32", P["vermilion"], 0.0),
+        (39, "D39", P["vermilion"], 0.0),
+        (42, "R42", P["teal_dark"], 0.0),
+        (44, "I44", P["teal_dark"], 0.0),
+        (48, "K48", P["teal_dark"], -0.55),
+        (49, "Q49", P["vermilion"], +0.55),
+        (54, "R54", P["indigo"], 0.0),
+        (57, "S57", P["ink3"], 0.0),
+        (63, "K63", P["teal_dark"], 0.0),
+        (70, "V70", P["teal_dark"], 0.0),
+        (72, "R72", P["teal_dark"], 0.0),
+        (74, "R74", P["teal_dark"], 0.0),
+        (75.5, "ΔGG", P["vermilion"], 0.0),
     ]
-    for pos, lbl, col in top_marks:
-        axD.text(pos - 1, -0.62, lbl, ha="center", va="bottom", fontsize=9.0,
+    for pos, lbl, col, x_off in top_marks:
+        x_true = pos - 1
+        x_txt = x_true + x_off
+        if abs(x_off) > 0:
+            axD.plot([x_true, x_txt], [-0.51, -0.60], color=col, lw=0.75, clip_on=False)
+        axD.text(x_txt, -0.64, lbl, ha="center", va="bottom", fontsize=9.0,
                  fontweight="bold" if col != P["ink3"] else "normal", color=col, rotation=45)
 
     cbar = fig.colorbar(im, ax=axD, pad=0.015, aspect=14, fraction=0.022)
@@ -392,10 +396,10 @@ def make_fig2():
         ax.text((x1 + x2) / 2, y + 0.08, text, ha="center", va="bottom",
                 fontsize=9.2, fontweight="bold" if bold else "normal", color=col)
 
-    bracket(axA, 0, 1, 3.65, "n.s. (p = 0.96)", col=P["ink2"])
+    bracket(axA, 0, 1, 3.65, "n.s. (p = 1.00)", col=P["ink2"])
     bracket(axA, 1, 2, 2.75, "22.7× higher (GG+ 4-fam p = 0.0002;\n5-fam p = 0.0022; 14/14 cutoffs)",
             col=P["vermilion_dark"], bold=True)
-    bracket(axA, 0, 2, 4.35, "p = 1.9 × 10⁻⁵", col=P["ink"])
+    bracket(axA, 0, 2, 4.35, "p = 5.6 × 10⁻⁵", col=P["ink"])
 
     axA.text(
         0.99, 0.87,
@@ -428,10 +432,10 @@ def make_fig2():
     min30 = np.array([float(r["mavor_min_stress"]) for r in surf30])
 
     bars_spec = [
-        ("Tsuboyama ΔΔG\n(controlling RSA)", partial_spearman_r(h6_30, ddg30, [rsa30]), "p = 0.30 (n.s.)", P["gray_mid"]),
-        ("Mavor min(stress)\n(ctrl. RSA + ΔΔG)", partial_spearman_r(h6_30, min30, [rsa30, ddg30]), "p = 2.5 × 10⁻⁴", P["indigo"]),
-        ("Mavor DMSO\n(ctrl. RSA + ΔΔG)", partial_spearman_r(h6_30, dmso30, [rsa30, ddg30]), "p = 1.7 × 10⁻⁵", P["teal"]),
-        ("Roscoe Growth\n(ctrl. RSA + ΔΔG)", partial_spearman_r(h6_30, ros30, [rsa30, ddg30]), "p = 5.3 × 10⁻⁶", P["vermilion"]),
+        ("Tsuboyama ΔΔG\n(controlling RSA)", partial_spearman_r(h6_30, ddg30, [rsa30]), "p = 0.309 (n.s.)", P["gray_mid"]),
+        ("Mavor min(stress)\n(ctrl. RSA + ΔΔG)", partial_spearman_r(h6_30, min30, [rsa30, ddg30]), "p = 4.17 × 10⁻⁴", P["indigo"]),
+        ("Mavor DMSO\n(ctrl. RSA + ΔΔG)", partial_spearman_r(h6_30, dmso30, [rsa30, ddg30]), "p = 3.38 × 10⁻⁵", P["teal"]),
+        ("Roscoe Growth\n(ctrl. RSA + ΔΔG)", partial_spearman_r(h6_30, ros30, [rsa30, ddg30]), "p = 1.16 × 10⁻⁵", P["vermilion"]),
     ]
     yp = np.arange(len(bars_spec))
     for i, (lbl, rv, ptxt, col) in enumerate(bars_spec):
@@ -505,9 +509,9 @@ def make_fig2():
             p_approx = 2.0 * (1.0 - 0.5 * (1.0 + math.erf(tstat / math.sqrt(2.0)))) if df > 50 else None
             # Exact simple threshold for stars for df=31 or df=72:
             if df == 31:
-                stars = 3 if tstat >= 3.633 else (2 if tstat >= 2.744 else (1 if tstat >= 2.040 else 0))
+                stars = 3 if tstat >= 3.6335 else (2 if tstat >= 2.7440 else (1 if tstat >= 2.0395 else 0))
             else:
-                stars = 3 if tstat >= 3.431 else (2 if tstat >= 2.646 else (1 if tstat >= 1.993 else 0))
+                stars = 3 if tstat >= 3.4308 else (2 if tstat >= 2.6459 else (1 if tstat >= 1.9935 else 0))
             pmat[i, j] = stars
 
     imC = axC.imshow(hmat, aspect="auto", cmap=CMAP_CORR, vmin=-0.80, vmax=0.80)
@@ -686,10 +690,10 @@ def make_fig3():
         [
             ("E1_Xover",  "E1 crossover loop\n(Q583–D584–P585)", (0.56, 0.90), P["charcoal"], "center"),
             ("Q40",       "Q40", (0.12, 0.88), P["vermilion"], "left"),
-            ("S49_Q49S",  "Q49S severs\nIle901 packing", (0.03, 0.19), P["vermilion"], "left"),
+            ("S49_Q49S",  "Q49S severs\nIle901 packing", (0.02, 0.11), P["vermilion"], "left"),
             ("E1_Ile901", "E1 Ile901\n(3.2 Å to Q49)", (0.40, 0.09), P["charcoal"], "center"),
             ("R74",       "R74* stops\n8.56 Å short", (0.76, 0.75), P["teal_dark"], "center"),
-            ("G76",       "Truncated G75–G76\n(3.12 Å to ATP α-P)", (0.74, 0.13), P["vermilion"], "center"),
+            ("G76",       "Truncated G75–G76\n(3.12 Å to ATP α-P)", (0.99, 0.13), P["vermilion"], "right"),
             ("ATP_PA",    "ATP α-P", (0.97, 0.34), P["charcoal"], "right"),
             ("Mg2",       "Mg²⁺", (0.88, 0.58), P["indigo"], "left"),
         ],
@@ -736,37 +740,37 @@ def make_fig3():
     # ---- Panel f (bottom-right): 7-Lysine NZ SASA & steric clearance on Rpn13 (5V1Y) ----
     axF = fig.add_subplot(gs[2, 1])
     panel_label(axF, "f", x=-0.12, y=1.08)
-    axF.set_title("7-Lysine NZ exposure: free ΔGG vs. Rpn13-docked (5V1Y)",
+    axF.set_title("7-Lysine Nζ exposure: matched free Ub vs. Rpn13-bound (5V1Y)",
                   fontsize=10.5, fontweight="bold", loc="left", pad=10)
 
-    free_v = {int(r["pos"]): r for r in kmat if r["state"] == "Free_BFVD_V9SDB1_Q49S"}
     bnd_rpn = {int(r["pos"]): r for r in kmat if r["state"] == "Bound_Rpn13_5V1Y_Xray"}
     lys_order = [63, 11, 33, 29, 48, 6, 27]
     xf = np.arange(len(lys_order))
     wf = 0.36
-    s_free = [float(free_v[k]["nz_sasa_free_A2"]) for k in lys_order]
+    # Matched crystal coordinates: 5V1Y Ub without Rpn13 vs. 5V1Y Ub with Rpn13
+    s_free = [float(bnd_rpn[k]["nz_sasa_free_A2"]) for k in lys_order]
     s_bnd = [float(bnd_rpn[k]["nz_sasa_bound_A2"]) for k in lys_order]
     dists = [float(bnd_rpn[k]["nz_dist_to_partner_A"]) for k in lys_order]
 
     axF.bar(xf - wf / 2, s_free, width=wf, color=P["indigo_light"], edgecolor=P["indigo"], lw=0.8,
-            label="Free ΔGG (V9SDB1)")
+            label="5V1Y Ub alone (matched)")
     axF.bar(xf + wf / 2, s_bnd, width=wf, color=P["indigo"], edgecolor=P["paper"], lw=0.6,
-            label="Docked to Rpn13 (5V1Y)")
+            label="5V1Y Ub + Rpn13 (docked)")
 
     for i, (sf, sb, dist) in enumerate(zip(s_free, s_bnd, dists)):
         top = max(sf, sb)
         tag = "core" if lys_order[i] == 27 else f"{dist:.1f} Å"
         col = P["teal_dark"] if lys_order[i] in (63, 11, 33, 29) else (P["vermilion"] if lys_order[i] in (48, 6) else P["ink3"])
-        axF.text(i, top + 2.2, tag, ha="center", va="bottom", fontsize=9.0, fontweight="bold", color=col)
+        axF.text(i, top + 2.0, tag, ha="center", va="bottom", fontsize=9.0, fontweight="bold", color=col)
 
     axF.axvspan(-0.48, 3.48, color=P["teal_wash"], alpha=0.55, zorder=0)
-    axF.text(1.5, 72.0, "100% clear when docked (ΔSASA = 0)", ha="center", va="top",
+    axF.text(1.5, 67.0, "100% clear when docked (ΔSASA = 0)", ha="center", va="top",
              fontsize=9.1, fontweight="bold", color=P["teal_dark"])
-    axF.text(4.5, 72.0, "I44 rim", ha="center", va="top", fontsize=9.1, fontweight="bold", color=P["vermilion"])
+    axF.text(4.5, 67.0, "I44 rim", ha="center", va="top", fontsize=9.1, fontweight="bold", color=P["vermilion"])
 
     axF.set_xticks(xf)
     axF.set_xticklabels([f"K{k}" for k in lys_order], fontsize=9.5, fontweight="bold")
-    axF.set_ylim(0, 84)
+    axF.set_ylim(0, 80)
     axF.set_ylabel("Lysine Nζ SASA (Å²)", fontsize=9.8)
     axF.legend(loc="upper center", bbox_to_anchor=(0.50, 1.00), ncol=2, frameon=False,
                fontsize=9.1, handlelength=1.2, columnspacing=1.5)

@@ -4,6 +4,7 @@
   "n_rcsb_doi_verified": 1,
   "n_total": 51,
   "all_crossref_http_200": true,
+  "all_title_keywords_matched": true,
   "pubmed_references": [
     {
       "index": 1,
@@ -11,13 +12,19 @@
       "pmid": "23376099",
       "pmcid": "PMC3615125",
       "doi": "10.1016/j.jmb.2013.01.032",
-      "authors": "Roscoe BP, Thayer KM, Zeldovich KB, et al.",
+      "authors": "Roscoe BP, Thayer KM, Zeldovich KB, Fushman D, Bolon DN",
       "year": "2013",
       "title": "Analyses of the effects of all ubiquitin point mutants on yeast growth rate",
       "journal": "J Mol Biol",
       "cite_loc": "425(8):1363-77",
       "crossref_http": 200,
       "crossref_title": "Analyses of the Effects of All Ubiquitin Point Mutants on Yeast Growth Rate",
+      "expected_keywords": [
+        "ubiquitin",
+        "yeast",
+        "growth"
+      ],
+      "title_keyword_check": true,
       "note": "Whole-cell yeast EMPIRIC DMS of all ubiquitin point mutants (MaveDB 00000037-a-1)."
     },
     {
@@ -33,6 +40,12 @@
       "cite_loc": "426(7):1377-89",
       "crossref_http": 200,
       "crossref_title": "Alanine Scan of Core Positions in Ubiquitin Reveals Links between Dynamics, Stability, and Function",
+      "expected_keywords": [
+        "alanine",
+        "ubiquitin",
+        "stability"
+      ],
+      "title_keyword_check": true,
       "note": "Hydrophobic core alanine scan linking ubiquitin folding dynamics and stability to fitness."
     },
     {
@@ -48,6 +61,12 @@
       "cite_loc": "426(15):2854-70",
       "crossref_http": 200,
       "crossref_title": "Systematic Exploration of Ubiquitin Sequence, E1 Activation Efficiency, and Experimental Fitness in Yeast",
+      "expected_keywords": [
+        "ubiquitin",
+        "e1",
+        "fitness"
+      ],
+      "title_keyword_check": true,
       "note": "Isolated E1 activation DMS separating conjugation efficiency from cellular pleiotropy (MaveDB 00000038-a-1)."
     },
     {
@@ -63,6 +82,12 @@
       "cite_loc": "5",
       "crossref_http": 200,
       "crossref_title": "Determination of ubiquitin fitness landscapes under different chemical stresses in a classroom setting",
+      "expected_keywords": [
+        "ubiquitin",
+        "fitness",
+        "chemical stresses"
+      ],
+      "title_keyword_check": true,
       "note": "5-condition chemical-stress ubiquitin DMS (DMSO, Caffeine, DTT, HU, MG132) exposing stress-specific surface pleiotropy."
     },
     {
@@ -78,6 +103,12 @@
       "cite_loc": "7",
       "crossref_http": 200,
       "crossref_title": "Extending chemical perturbations of the ubiquitin fitness landscape in a classroom setting reveals new constraints on sequence tolerance",
+      "expected_keywords": [
+        "chemical perturbations",
+        "ubiquitin",
+        "fitness"
+      ],
+      "title_keyword_check": true,
       "note": "Extended chemical perturbations of the ubiquitin fitness landscape confirming stress-contingent constraint."
     },
     {
@@ -86,13 +117,19 @@
       "pmid": "37656625",
       "pmcid": "",
       "doi": "10.1016/j.celrep.2023.113064",
-      "authors": "Padhy AA, Mavor D, Sahoo S, et al.",
+      "authors": "Padhy AA, Mavor D, Sahoo S, Bolon DNA, Mishra P",
       "year": "2023",
       "title": "Systematic profiling of dominant ubiquitin variants reveals key functional nodes contributing to evolutionary selection",
       "journal": "Cell Rep",
       "cite_loc": "42(9):113064",
       "crossref_http": 200,
       "crossref_title": "Systematic profiling of dominant ubiquitin variants reveals key functional nodes contributing to evolutionary selection",
+      "expected_keywords": [
+        "dominant",
+        "ubiquitin",
+        "variants"
+      ],
+      "title_keyword_check": true,
       "note": "Co-expression profiling of >400 dominant-negative ubiquitin variants alongside WT ubiquitin."
     },
     {
@@ -108,6 +145,11 @@
       "cite_loc": "620(7973):434-444",
       "crossref_http": 200,
       "crossref_title": "Mega-scale experimental analysis of protein folding stability in biology and design",
+      "expected_keywords": [
+        "mega-scale",
+        "folding stability"
+      ],
+      "title_keyword_check": true,
       "note": "Mega-scale cDNA proteolysis folding stability (\u0394\u0394G) dataset including human ubiquitin (1UBQ) across four backgrounds."
     },
     {
@@ -123,6 +165,11 @@
       "cite_loc": "87(1):409-13",
       "crossref_http": 200,
       "crossref_title": "Identification of a viral gene encoding a ubiquitin-like protein.",
+      "expected_keywords": [
+        "viral",
+        "ubiquitin"
+      ],
+      "title_keyword_check": true,
       "note": "Original discovery of virus-encoded ubiquitin in Autographa californica MNPV."
     },
     {
@@ -138,6 +185,11 @@
       "cite_loc": "197(1):74-85",
       "crossref_http": 200,
       "crossref_title": "Processing of Poly-ubiquitin in the Polyprotein of an RNA Virus",
+      "expected_keywords": [
+        "poly-ubiquitin",
+        "rna virus"
+      ],
+      "title_keyword_check": true,
       "note": "Discovery of host ubiquitin sequence insertion in cytopathogenic Pestivirus (BVDV) polyproteins."
     },
     {
@@ -146,13 +198,19 @@
       "pmid": "8611528",
       "pmcid": "",
       "doi": "10.1021/bi9524981",
-      "authors": "Haas AL, Katzung DJ, Reback PM, et al.",
+      "authors": "Haas AL, Katzung DJ, Reback PM, Guarino LA",
       "year": "1996",
       "title": "Functional characterization of the ubiquitin variant encoded by the baculovirus Autographa californica",
       "journal": "Biochemistry",
       "cite_loc": "35(17):5385-94",
       "crossref_http": 200,
       "crossref_title": "Functional Characterization of the Ubiquitin Variant Encoded by the Baculovirus <i>Autographa californica</i>",
+      "expected_keywords": [
+        "ubiquitin",
+        "baculovirus",
+        "autographa"
+      ],
+      "title_keyword_check": true,
       "note": "Biochemical characterization of AcMNPV viral ubiquitin showing altered proteasomal degradation dynamics."
     },
     {
@@ -168,6 +226,11 @@
       "cite_loc": "218(1):243-7",
       "crossref_http": 200,
       "crossref_title": "The Viral Ubiquitin Gene ofAutographa californicaNuclear Polyhedrosis Virus Is Not Essential for Viral Replication",
+      "expected_keywords": [
+        "viral ubiquitin",
+        "autographa"
+      ],
+      "title_keyword_check": true,
       "note": "Knockout of AcMNPV viral ubiquitin demonstrating non-essentiality for viability but reduction in budded virion yield."
     },
     {
@@ -183,6 +246,12 @@
       "cite_loc": "477(12):2193-2219",
       "crossref_http": 200,
       "crossref_title": "A novel polyubiquitin chain linkage formed by viral Ubiquitin is resistant to host deubiquitinating enzymes",
+      "expected_keywords": [
+        "polyubiquitin",
+        "viral ubiquitin",
+        "deubiquitinating"
+      ],
+      "title_keyword_check": true,
       "note": "Structural/biochemical discovery that AcMNPV v-Ub R54K builds host-DUB-resistant K54 polyubiquitin chains (PDB 6KNA)."
     },
     {
@@ -198,6 +267,11 @@
       "cite_loc": "393(6813):eaec6299",
       "crossref_http": 200,
       "crossref_title": "Virome-wide ubiquitin ligase discovery reveals diverse mechanisms of immune evasion",
+      "expected_keywords": [
+        "virome-wide",
+        "ubiquitin ligase"
+      ],
+      "title_keyword_check": true,
       "note": "Virome-wide discovery of virus-encoded E3 ubiquitin ligases (distinct from virus-encoded Ub monomers)."
     },
     {
@@ -213,6 +287,11 @@
       "cite_loc": "106(51):21848-53",
       "crossref_http": 200,
       "crossref_title": "Giant Marseillevirus highlights the role of amoebae as a melting pot in emergence of chimeric microorganisms",
+      "expected_keywords": [
+        "marseillevirus",
+        "amoebae"
+      ],
+      "title_keyword_check": true,
       "note": "Discovery of Marseillevirus and its amoeba-infecting giant virus genome encoding ubiquitin-pathway components."
     },
     {
@@ -228,6 +307,12 @@
       "cite_loc": "832:15-63",
       "crossref_http": 200,
       "crossref_title": "Structure and Evolution of Ubiquitin and Ubiquitin-Related Domains",
+      "expected_keywords": [
+        "ubiquitin",
+        "evolution",
+        "domains"
+      ],
+      "title_keyword_check": true,
       "note": "Comparative genomics of ubiquitin-signaling and F-box expansions across nucleocytoplasmic large DNA viruses."
     },
     {
@@ -243,7 +328,12 @@
       "cite_loc": "341(6143):281-6",
       "crossref_http": 200,
       "crossref_title": "Pandoraviruses: Amoeba Viruses with Genomes Up to 2.5 Mb Reaching That of Parasitic Eukaryotes",
-      "note": "Discovery of Pandoraviruses (P. salinus / P. dulcis) with massive F-box and ubiquitin-domain fusion repertoires."
+      "expected_keywords": [
+        "pandoraviruses",
+        "amoeba"
+      ],
+      "title_keyword_check": true,
+      "note": "Discovery of Pandoraviruses (P. salinus / P. dulcis) with extensive F-box and ubiquitin-domain fusion repertoires."
     },
     {
       "index": 17,
@@ -251,13 +341,18 @@
       "pmid": "25275139",
       "pmcid": "PMC4249118",
       "doi": "10.1128/JVI.02414-14",
-      "authors": "Doutre G, Philippe N, Abergel C, et al.",
+      "authors": "Doutre G, Philippe N, Abergel C, Claverie JM",
       "year": "2014",
       "title": "Genome analysis of the first Marseilleviridae representative from Australia indicates that most of its genes contribute to virus fitness",
       "journal": "J Virol",
       "cite_loc": "88(24):14340-9",
       "crossref_http": 200,
       "crossref_title": "Genome Analysis of the First Marseilleviridae Representative from Australia Indicates that Most of Its Genes Contribute to Virus Fitness",
+      "expected_keywords": [
+        "marseilleviridae",
+        "australia"
+      ],
+      "title_keyword_check": true,
       "note": "Discovery and genome analysis of Melbournevirus (Marseilleviridae Clade A)."
     },
     {
@@ -273,6 +368,11 @@
       "cite_loc": "102(41):14689-93",
       "crossref_http": 200,
       "crossref_title": "Mimivirus gene promoters exhibit an unprecedented conservation among all eukaryotes",
+      "expected_keywords": [
+        "mimivirus",
+        "promoters"
+      ],
+      "title_keyword_check": true,
       "note": "Discovery of the conserved Mimiviridae early promoter motif AAAATTGA."
     },
     {
@@ -288,6 +388,11 @@
       "cite_loc": "19(7):1233-42",
       "crossref_http": 200,
       "crossref_title": "The polyadenylation site of Mimivirus transcripts obeys a stringent \u2018hairpin rule\u2019",
+      "expected_keywords": [
+        "mimivirus",
+        "hairpin"
+      ],
+      "title_keyword_check": true,
       "note": "Characterization of Mimivirus 3'-UTR inverted-repeat hairpin polyadenylation/termination signals."
     },
     {
@@ -303,6 +408,12 @@
       "cite_loc": "20(5):664-74",
       "crossref_http": 200,
       "crossref_title": "mRNA deep sequencing reveals 75 new genes and a complex transcriptional landscape in Mimivirus",
+      "expected_keywords": [
+        "mrna",
+        "mimivirus",
+        "transcriptional"
+      ],
+      "title_keyword_check": true,
       "note": "Deep RNA-seq transcriptional landscape of Mimivirus infection."
     },
     {
@@ -318,6 +429,12 @@
       "cite_loc": "91",
       "crossref_http": 200,
       "crossref_title": "The Investigation of Promoter Sequences of Marseilleviruses Highlights a Remarkable Abundance of the AAATATTT Motif in Intergenic Regions",
+      "expected_keywords": [
+        "promoter",
+        "marseilleviruses",
+        "aaatattt"
+      ],
+      "title_keyword_check": true,
       "note": "Characterization of the Marseilleviridae intergenic AAATATTT promoter motif."
     },
     {
@@ -326,13 +443,18 @@
       "pmid": "24973308",
       "pmcid": "",
       "doi": "10.1016/j.virol.2014.05.029",
-      "authors": "Fischer MG, Kelly I, Foster LJ, et al.",
+      "authors": "Fischer MG, Kelly I, Foster LJ, Suttle CA",
       "year": "2014",
       "title": "The virion of Cafeteria roenbergensis virus (CroV) contains a complex suite of proteins for transcription and DNA repair",
       "journal": "Virology",
       "cite_loc": "466-467:82-94",
       "crossref_http": 200,
       "crossref_title": "The virion of Cafeteria roenbergensis virus (CroV) contains a complex suite of proteins for transcription and DNA repair",
+      "expected_keywords": [
+        "cafeteria roenbergensis",
+        "virion"
+      ],
+      "title_keyword_check": true,
       "note": "Purified virion LC-MS/MS proteome of Cafeteria roenbergensis virus (CroV; PXD000993; honest negative for crov350 \u0394G76)."
     },
     {
@@ -348,6 +470,11 @@
       "cite_loc": "8:15087",
       "crossref_http": 200,
       "crossref_title": "Noumeavirus replication relies on a transient remote control of the host nucleus",
+      "expected_keywords": [
+        "noumeavirus",
+        "nucleus"
+      ],
+      "title_keyword_check": true,
       "note": "Purified virion LC-MS/MS proteomes of Noumeavirus (NMV_210, #81) and Melbournevirus (MEL_221c, #112; PXD003910)."
     },
     {
@@ -363,6 +490,11 @@
       "cite_loc": "11:651",
       "crossref_http": 200,
       "crossref_title": "Analysis of a Marseillevirus Transcriptome Reveals Temporal Gene Expression Profile and Host Transcriptional Shift",
+      "expected_keywords": [
+        "marseillevirus",
+        "transcriptome"
+      ],
+      "title_keyword_check": true,
       "note": "Time-course RNA-seq of Marseillevirus T19 infection (MAR_ORF247 Late, #58/457; ERP117375)."
     },
     {
@@ -378,6 +510,11 @@
       "cite_loc": "96(14):e0081322",
       "crossref_http": 200,
       "crossref_title": "Role of an FNIP Repeat Domain-Containing Protein Encoded by Megavirus Baoshan during Viral Infection",
+      "expected_keywords": [
+        "megavirus",
+        "fnip"
+      ],
+      "title_keyword_check": true,
       "note": "Prior-art boundary: Megavirus baoshan F-box SCF E3 hijacking and high viral Ub expression (without recognizing \u0394GG truncation)."
     },
     {
@@ -393,6 +530,11 @@
       "cite_loc": "5:uqae006",
       "crossref_http": 200,
       "crossref_title": "Functional redundancy revealed by the deletion of the mimivirus GMC-oxidoreductase genes",
+      "expected_keywords": [
+        "mimivirus",
+        "gmc-oxidoreductase"
+      ],
+      "title_keyword_check": true,
       "note": "Purified virion proteomics of Megavirus and Moumouvirus (PXD041298; MS/MS proof of Ac-Ser2 on mg507 and ma434)."
     },
     {
@@ -408,6 +550,12 @@
       "cite_loc": "15(1):8608",
       "crossref_http": 200,
       "crossref_title": "Complex transcriptional regulations of a hyperparasitic quadripartite system in giant viruses infecting protists",
+      "expected_keywords": [
+        "transcriptional",
+        "giant viruses",
+        "protists"
+      ],
+      "title_keyword_check": true,
       "note": "Megavirus chilensis time-course RNA-seq (mchi_501 #11/1,134, top 1%) and virion proteome (PXD052049)."
     },
     {
@@ -416,13 +564,18 @@
       "pmid": "39464202",
       "pmcid": "PMC11499249",
       "doi": "10.1038/s44298-024-00060-2",
-      "authors": "Thomy J, Schvarcz CR, McBeain KA, et al.",
+      "authors": "Thomy J, Schvarcz CR, McBeain KA, Edwards KF, Steward GF",
       "year": "2024",
       "title": "Eukaryotic viruses encode the ribosomal protein eL40",
       "journal": "Npj Viruses",
       "cite_loc": "2(1):51",
       "crossref_http": 200,
       "crossref_title": "Eukaryotic viruses encode the ribosomal protein eL40",
+      "expected_keywords": [
+        "eukaryotic viruses",
+        "el40"
+      ],
+      "title_keyword_check": true,
       "note": "Prior-art boundary: Florenciella virus SA2 (Mesomimiviridae) eL40 and GVMAG ubiquitin census (without recognizing FloV-SA2 \u0394GG)."
     },
     {
@@ -438,7 +591,12 @@
       "cite_loc": "99(3):e0171524",
       "crossref_http": 200,
       "crossref_title": "Evolution of ubiquitin, cytoskeleton, and vesicular trafficking machinery in giant viruses",
-      "note": "Prior-art boundary: Phylogenomic survey of giant-virus ubiquitin-protease enzymes (not Ub monomers or \u0394GG decoys)."
+      "expected_keywords": [
+        "ubiquitin",
+        "giant viruses"
+      ],
+      "title_keyword_check": true,
+      "note": "Prior-art boundary: Phylogenomic survey of giant-virus ubiquitin-protease enzymes (not Ub monomers or conjugation-incompetent \u0394GG effectors)."
     },
     {
       "index": 30,
@@ -453,6 +611,11 @@
       "cite_loc": "17",
       "crossref_http": 200,
       "crossref_title": "Integrative structural interactomics reveals protein organization and structure in a giant virus",
+      "expected_keywords": [
+        "interactomics",
+        "giant virus"
+      ],
+      "title_keyword_check": true,
       "note": "Integrative structural interactomics of Melbournevirus virions (PXD064933; MEL_221c 12.29 copies/virion, AF3-validated core DUB MEL_206, K48 di-Gly)."
     },
     {
@@ -468,6 +631,11 @@
       "cite_loc": "39(8):3204-23",
       "crossref_http": 200,
       "crossref_title": "Insights into the evolution of Archaea and eukaryotic protein modifier systems revealed by the genome of a novel archaeal group",
+      "expected_keywords": [
+        "archaea",
+        "protein modifier"
+      ],
+      "title_keyword_check": true,
       "note": "Discovery of an archaeal ubiquitin-like modifier system in Candidatus Caldiarchaeum subterraneum."
     },
     {
@@ -483,6 +651,12 @@
       "cite_loc": "521(7551):173-179",
       "crossref_http": 200,
       "crossref_title": "Complex archaea that bridge the gap between prokaryotes and eukaryotes",
+      "expected_keywords": [
+        "archaea",
+        "eukaryotes",
+        "bridge"
+      ],
+      "title_keyword_check": true,
       "note": "Discovery of Lokiarchaeota bridging archaea and eukaryotes, including ancestral ubiquitin-modifier genes."
     },
     {
@@ -498,6 +672,11 @@
       "cite_loc": "541(7637):353-358",
       "crossref_http": 200,
       "crossref_title": "Asgard archaea illuminate the origin of eukaryotic cellular complexity",
+      "expected_keywords": [
+        "asgard archaea",
+        "eukaryotic"
+      ],
+      "title_keyword_check": true,
       "note": "Genomic expansion of Asgard archaea revealing widespread pre-LECA eukaryotic signature proteins including Ub/ESCRT."
     },
     {
@@ -513,6 +692,11 @@
       "cite_loc": "13(1):3398",
       "crossref_http": 200,
       "crossref_title": "Asgard archaea shed light on the evolutionary origins of the eukaryotic ubiquitin-ESCRT machinery",
+      "expected_keywords": [
+        "asgard archaea",
+        "ubiquitin-escrt"
+      ],
+      "title_keyword_check": true,
       "note": "Functional characterization of Asgard archaeal ubiquitin-ESCRT machinery predating the eukaryotic proteasome hub."
     },
     {
@@ -528,6 +712,10 @@
       "cite_loc": "81:203-29",
       "crossref_http": 200,
       "crossref_title": "The Ubiquitin Code",
+      "expected_keywords": [
+        "ubiquitin code"
+      ],
+      "title_keyword_check": true,
       "note": "Foundational review of the eukaryotic ubiquitin code (all 7 lysines, Met1, and multi-partner recognition)."
     },
     {
@@ -543,6 +731,11 @@
       "cite_loc": "194(3):531-44",
       "crossref_http": 200,
       "crossref_title": "Structure of ubiquitin refined at 1.8 \u00c5 resolution",
+      "expected_keywords": [
+        "structure of ubiquitin",
+        "1.8"
+      ],
+      "title_keyword_check": true,
       "note": "1.8 \u00c5 crystal structure of free human ubiquitin (PDB 1UBQ) used for RSA and superposition."
     },
     {
@@ -551,13 +744,18 @@
       "pmid": "1322903",
       "pmcid": "",
       "doi": "10.2210/pdb1aar/pdb",
-      "authors": "Cook WJ, Jeffrey LC, Carson M, et al.",
+      "authors": "Cook WJ, Jeffrey LC, Carson M, Chen Z, Pickart CM",
       "year": "1992",
       "title": "Structure of a diubiquitin conjugate and a model for interaction with ubiquitin conjugating enzyme (E2)",
       "journal": "J Biol Chem",
       "cite_loc": "267(23):16467-71",
       "crossref_http": 200,
       "crossref_title": "STRUCTURE OF A DIUBIQUITIN CONJUGATE AND A MODEL FOR INTERACTION WITH UBIQUITIN CONJUGATING ENZYME (E2)",
+      "expected_keywords": [
+        "diubiquitin",
+        "conjugating"
+      ],
+      "title_keyword_check": true,
       "note": "Crystal structure of Lys48-linked diubiquitin (PDB 1AAR)."
     },
     {
@@ -573,6 +771,11 @@
       "cite_loc": "111(7):1041-54",
       "crossref_http": 200,
       "crossref_title": "Crystal Structure of a UBP-Family Deubiquitinating Enzyme in Isolation and in Complex with Ubiquitin Aldehyde",
+      "expected_keywords": [
+        "deubiquitinating",
+        "ubiquitin aldehyde"
+      ],
+      "title_keyword_check": true,
       "note": "Crystal structure of human USP7/HAUSP deubiquitinase bound to ubiquitin aldehyde (PDB 1NBF)."
     },
     {
@@ -588,6 +791,12 @@
       "cite_loc": "113(5):609-20",
       "crossref_http": 200,
       "crossref_title": "Mechanism of Ubiquitin Recognition by the CUE Domain of Vps9p",
+      "expected_keywords": [
+        "ubiquitin",
+        "cue",
+        "vps9"
+      ],
+      "title_keyword_check": true,
       "note": "Crystal structure of Vps9p CUE domain bound to ubiquitin (PDB 1P3Q; PISA Biomolecule 1 V\u2194Q+R)."
     },
     {
@@ -603,6 +812,11 @@
       "cite_loc": "13(3):272-7",
       "crossref_http": 200,
       "crossref_title": "Double-sided ubiquitin binding of Hrs-UIM in endosomal protein sorting",
+      "expected_keywords": [
+        "ubiquitin",
+        "hrs-uim"
+      ],
+      "title_keyword_check": true,
       "note": "Crystal structure of Hrs double-sided UIM bound to ubiquitin (PDB 2D3G)."
     },
     {
@@ -618,6 +832,11 @@
       "cite_loc": "14(8):1293-302",
       "crossref_http": 200,
       "crossref_title": "Structural Basis of Ubiquitin Recognition by the Deubiquitinating Protease USP2",
+      "expected_keywords": [
+        "ubiquitin",
+        "usp2"
+      ],
+      "title_keyword_check": true,
       "note": "Crystal structure of human USP2 catalytic domain bound to human ubiquitin (PDB 2HD5)."
     },
     {
@@ -633,6 +852,12 @@
       "cite_loc": "453(7194):548-52",
       "crossref_http": 200,
       "crossref_title": "Ubiquitin docking at the proteasome through a novel pleckstrin-homology domain interaction",
+      "expected_keywords": [
+        "ubiquitin",
+        "proteasome",
+        "pleckstrin"
+      ],
+      "title_keyword_check": true,
       "note": "NMR structure of mouse proteasomal receptor Rpn13 Pru domain bound to ubiquitin (PDB 2Z59)."
     },
     {
@@ -648,6 +873,11 @@
       "cite_loc": "134(2):268-78",
       "crossref_http": 200,
       "crossref_title": "Structural Insights into E1-Catalyzed Ubiquitin Activation and Transfer to Conjugating Enzymes",
+      "expected_keywords": [
+        "e1",
+        "ubiquitin activation"
+      ],
+      "title_keyword_check": true,
       "note": "Crystal structure of yeast E1 Uba1\u2013ubiquitin complex (PDB 3CMM)."
     },
     {
@@ -663,6 +893,11 @@
       "cite_loc": "10(5):466-73",
       "crossref_http": 200,
       "crossref_title": "Molecular discrimination of structurally equivalent Lys 63\u2010linked and linear polyubiquitin chains",
+      "expected_keywords": [
+        "lys 63",
+        "polyubiquitin"
+      ],
+      "title_keyword_check": true,
       "note": "Crystal structure of Lys63-linked diubiquitin (PDB 2JF5)."
     },
     {
@@ -671,13 +906,18 @@
       "pmid": "22842904",
       "pmcid": "PMC3442243",
       "doi": "10.1038/nature11376",
-      "authors": "Plechanovov\u00e1 A, Jaffray EG, Tatham MH, et al.",
+      "authors": "Plechanovov\u00e1 A, Jaffray EG, Tatham MH, Naismith JH, Hay RT",
       "year": "2012",
       "title": "Structure of a RING E3 ligase and ubiquitin-loaded E2 primed for catalysis",
       "journal": "Nature",
       "cite_loc": "489(7414):115-20",
       "crossref_http": 200,
       "crossref_title": "Structure of a RING E3 ligase and ubiquitin-loaded E2 primed for catalysis",
+      "expected_keywords": [
+        "ring e3",
+        "ubiquitin-loaded"
+      ],
+      "title_keyword_check": true,
       "note": "Crystal structure of RNF4 RING E3\u2013UbcH5a~ubiquitin complex primed for catalysis (PDB 4AP4)."
     },
     {
@@ -693,6 +933,11 @@
       "cite_loc": "49(5):884-96",
       "crossref_http": 200,
       "crossref_title": "Structure of a Ubiquitin E1-E2 Complex: Insights to E1-E2 Thioester Transfer",
+      "expected_keywords": [
+        "ubiquitin e1-e2",
+        "thioester"
+      ],
+      "title_keyword_check": true,
       "note": "2.2 \u00c5 crystal structures of S. pombe Uba1\u2013ubiquitin\u2013ATP\u00b7Mg\u00b2\u207a adenylation complexes (PDB 4II2, 4II3)."
     },
     {
@@ -708,6 +953,11 @@
       "cite_loc": "70(Pt 5):1311-20",
       "crossref_http": 200,
       "crossref_title": "Structure of the ubiquitin-activating enzyme loaded with two ubiquitin molecules",
+      "expected_keywords": [
+        "ubiquitin-activating",
+        "two ubiquitin"
+      ],
+      "title_keyword_check": true,
       "note": "Crystal structure of yeast Uba1 doubly loaded with adenylated Ub(A) and thioester-linked Ub(T) (PDB 4NNJ)."
     },
     {
@@ -716,13 +966,19 @@
       "pmid": "28442575",
       "pmcid": "PMC5465478",
       "doi": "10.1074/jbc.M117.785287",
-      "authors": "VanderLinden RT, Hemmis CW, Yao T, et al.",
+      "authors": "VanderLinden RT, Hemmis CW, Yao T, Robinson H, Hill CP",
       "year": "2017",
       "title": "Structure and energetics of pairwise interactions between proteasome subunits RPN2, RPN13, and ubiquitin clarify a substrate recruitment mechanism",
       "journal": "J Biol Chem",
       "cite_loc": "292(23):9493-9504",
       "crossref_http": 200,
       "crossref_title": "Structure and energetics of pairwise interactions between proteasome subunits RPN2, RPN13, and ubiquitin clarify a substrate recruitment mechanism",
+      "expected_keywords": [
+        "rpn2",
+        "rpn13",
+        "ubiquitin"
+      ],
+      "title_keyword_check": true,
       "note": "1.42 \u00c5 crystal structure of human Rpn13 Pru\u2013Rpn2\u2013ubiquitin complex (PDB 5V1Y)."
     },
     {
@@ -731,43 +987,60 @@
       "pmid": "30279270",
       "pmcid": "PMC6254350",
       "doi": "10.1074/jbc.RA118.003975",
-      "authors": "Lv Z, Williams KM, Yuan L, et al.",
+      "authors": "Lv Z, Williams KM, Yuan L, Atkison JH, Olsen SK",
       "year": "2018",
       "title": "Crystal structure of a human ubiquitin E1-ubiquitin complex reveals conserved functional elements essential for activity",
       "journal": "J Biol Chem",
       "cite_loc": "293(47):18337-18352",
       "crossref_http": 200,
       "crossref_title": "Crystal structure of a human ubiquitin E1\u2013ubiquitin complex reveals conserved functional elements essential for activity",
+      "expected_keywords": [
+        "human ubiquitin e1",
+        "complex"
+      ],
+      "title_keyword_check": true,
       "note": "Crystal structure of human UBA1\u2013ubiquitin\u2013PPi\u00b7Mg\u00b2\u207a complex (PDB 6DC6)."
     },
     {
       "index": 50,
       "section": "5. Experimental 3D Structures (RCSB PDB) & Viral Structural Database (BFVD)",
-      "pmid": "39558170",
-      "pmcid": "PMC11662676",
-      "doi": "10.1093/nar/gkae1027",
-      "authors": "Tripathi D, Bhattacharyya C, Basu A",
-      "year": "2024",
-      "title": "Deep learning insights into distinct patterns of polygenic adaptation across human populations",
+      "pmid": "39574394",
+      "pmcid": "PMC11701548",
+      "doi": "10.1093/nar/gkae1119",
+      "authors": "Kim RS, Levy Karin E, Mirdita M, Chikhi R, Steinegger M",
+      "year": "2025",
+      "title": "BFVD-a large repository of predicted viral protein structures",
       "journal": "Nucleic Acids Res",
-      "cite_loc": "52(22):e102",
+      "cite_loc": "53(D1):D340-D347",
       "crossref_http": 200,
-      "crossref_title": "Deep learning insights into distinct patterns of polygenic adaptation across human populations",
+      "crossref_title": "BFVD\u2014a large repository of predicted viral protein structures",
+      "expected_keywords": [
+        "bfvd",
+        "viral protein structures"
+      ],
+      "title_keyword_check": true,
       "note": "Big Fantastic Virus Database (BFVD): ColabFold/AlphaFold2 predicted structures of viral proteins."
     }
   ],
   "rcsb_references": [
     {
       "section": "5. Experimental 3D Structures (RCSB PDB) & Viral Structural Database (BFVD)",
+      "pdb_id": "9WG9",
       "authors": "Phale S, Kumari N, Das R",
       "year": "2026",
       "title": "Crystal structure of human USP2 catalytic domain in complex with Autographa californica MNPV viral ubiquitin (R54K) [PDB 9WG9]",
       "journal": "RCSB Protein Data Bank",
       "doi": "10.2210/pdb9wg9/pdb",
+      "expected_keywords": [
+        "usp2",
+        "viral ubiquitin"
+      ],
       "note": "2.10 \u00c5 X-ray structure of AcMNPV v-Ub bound to human USP2 (PDB 9WG9; experimental benchmark for AFDB/BFVD RMSD and K54 solvent projection).",
       "index": 51,
       "crossref_http": 200,
-      "crossref_title": ""
+      "crossref_title": "",
+      "rcsb_live_title": "Structure of Usp2/viral ubiquitin complex",
+      "title_keyword_check": true
     }
   ]
 }
