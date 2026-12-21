@@ -19,7 +19,7 @@ We split Conjecture 01 into three independently testable computational sub-claim
 2. **Convergent giant-virus conjugation-incompetent `ΔGG` effectors (Sub-claim B).** Giant viruses in three independent families (*Marseilleviridae*, *Mimiviridae*, and *Mesomimiviridae*) convergently lost `Gly75-Gly76` (`ΔGG`) to encode transcribed, virion-packaged, positionally regulated, purifying-selected conjugation-incompetent proteins rather than degraded pseudogenes or annotation artifacts.
 3. **Candidate competitive UBD/DUB/Rpn13 binding-inhibitor and/or internal-lysine polyubiquitin-acceptor mechanism (Sub-claim C).** Purifying selection in *Marseilleviridae* `ΔGG` preserves the fold (`ω = 0.047`), the biological-assembly UBD/Rpn13 interface (`UBD14_bio` `0N/89S`), and all 7 internal lysines (`K6-K63`, `ω = 0.0027`) while focally relaxing E1-exclusive surface contacts (`E1excl8 vs NonIfSurf p = 0.034`, including `ΔGG`-exclusive `Q49S`), pairing clash-free Rpn13/UBD superposition (`0.42-0.45 Å` RMSD) with `100%` solvent clearance on `K63, K11, K33, K29` and chemical `Ac-Ser2` blocking of linear `Met1` ubiquitination.
 
-All local analyses ran on macOS (`Apple Silicon arm64`, 8 GB RAM MacBook Air, `< 1 GB` peak RAM, single-threaded compute via `nice -n 15 ... -nt 1` and `set max_threads, 1`) using `Python 3`, `uv` (`matplotlib`, `numpy`, `scipy`), `IQ-TREE 3.0.1`, `MAFFT`, and open-source `PyMOL` (`pymol -cq`).
+Analyses used `Python 3`, `uv` (`matplotlib`, `numpy`, `scipy`), `IQ-TREE 3.0.1`, `MAFFT`, and open-source `PyMOL` (`pymol -cq`).
 
 ---
 
@@ -113,7 +113,7 @@ All four figures (`figures/fig1_panvirome_landscape_and_r54k.{png,svg}`, `figure
 
 ## Session and compute telemetry
 
-Pilot telemetry was read directly from the local bench log (`gemini_pilots/quota_log.csv`). Graduation work was carried out by a fresh-context multi-agent swarm (`coordinator`, `data-deepener`, `struct-3d`, `qc-auditor`, `packager`, `editor`, followed by bug-fix passes `fixer`, `fixer-v2`, `prose-editor`, and two blind fresh-context reviewers) on the same 8 GB RAM MacBook Air under single-thread / `< 1 GB` RAM guardrails, with durations and token totals extracted from local Antigravity CLI transcripts.
+Pilot telemetry was read directly from the local bench log (`gemini_pilots/quota_log.csv`). Graduation work was carried out by a fresh-context multi-agent swarm (`coordinator`, `data-deepener`, `struct-3d`, `qc-auditor`, `packager`, `editor`, followed by bug-fix passes `fixer`, `fixer-v2`, `prose-editor`, and two blind fresh-context reviewers), with model, duration, and token totals extracted from local Antigravity CLI transcripts.
 
 | Metric | Pilot Night 1 (2026-12-01) | Pilot Night 2 (2026-12-03) | Combined 2-Night Pilot | Fresh-Context QC & Graduation Swarm (2026-12-20) |
 |---|---|---|---|---|

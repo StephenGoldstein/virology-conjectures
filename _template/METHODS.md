@@ -13,7 +13,7 @@
 
 ## Study design and falsifiable predictions
 
-`<Partition the conjecture into independently testable predictions and state OS, hardware, and exact software or package versions.>`
+`<Partition the conjecture into independently testable predictions and state exact software and package versions.>`
 
 ---
 
