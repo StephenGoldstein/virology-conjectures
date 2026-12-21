@@ -95,8 +95,9 @@
 
 ## Repository Contents
 
+- [`interactive_supplement.html`](interactive_supplement.html) — Self-contained, zero-CDN offline interactive HTML supplement (76-residue ubiquitin DMS/SLAC explorer, live partial Spearman & Mavor Tier-2 cutoff sweeper, full-resolution Figures 1–4 + 3D PyMOL gallery, RNA-seq/proteomics/64-locus genome & codon-LRT explorers, 17-row QC audit log, prior-art boundary, and 51 searchable live-verified references; download and open in any browser).
 - [`METHODS.md`](METHODS.md) — Exhaustive Online Methods, full dataset/accession tables, statistical/codon-LRT/structural/InterPro algorithms, **17-row Independent Fresh-Context QC Audit Log**, code/data manifest, and pilot/swarm telemetry.
 - [`REFERENCES.md`](REFERENCES.md) — **51/51** live PubMed `esummary` + CrossRef HTTP 200 + title-keyword verified bibliography (`data/verified_references.json`).
 - [`figures/`](figures/) — Publication-grade 300-DPI PNG and editable SVG versions of Figures 1–4 (`>= 9.0 pt` verified via `verify_min_font`), plus unannotated PyMOL ray-traced renders, normalized `(u, v)` anchors, and `.pse` sessions in `figures/pymol/`.
 - [`data/`](data/) — Curated primary sequence panels (`N = 151` core, `N = 189` expanded), WT-verified DMS/Mavor/Tsuboyama tables, expanded `33/33` *Marseilleviridae* & deduplicated `16/16` *Mimiviridae* genomics/codon-SLAC/LRT tables, live UniProt InterPro Ub-pathway table (`giant_virus_ub_machinery_verified.csv`), primary omics tables (`data/omics/`), and PISA-audited 3D structural tables (`data/structural/`).
-- [`scripts/`](scripts/) — Portable, self-contained reproducibility scripts (`reproduce_stats.py`, `make_figures.py`, `verify_references.py`) and single-threaded PyMOL `.pml` scripts (`scripts/pymol/`, with `fetch_pymol_structures.py`).
+- [`scripts/`](scripts/) — Portable, self-contained reproducibility scripts (`reproduce_stats.py`, `make_figures.py`, `verify_references.py`, `build_interactive_supplement.py`) and single-threaded PyMOL `.pml` scripts (`scripts/pymol/`, with `fetch_pymol_structures.py`).

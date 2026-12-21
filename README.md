@@ -22,7 +22,7 @@ Every entry published here:
 
 | ID | Conjecture | Domain | Date | Confidence | Overview & Artifacts |
 |---:|---|---|---|---|---|
-| **#01** | [Selective Relaxation of Stress-Dependent Surface Constraint in Viral Ubiquitins and Convergent Conjugation-Incompetent Giant-Virus `ΔGG` Effectors](conjecture-01-viral-ubiquitin-decoy/README.md) | Pan-Virome Protein Evolution & Giant Viruses | 2026-12-20 | **High (empirical) · Moderate (mechanism)** | [Brief (`README`)](conjecture-01-viral-ubiquitin-decoy/README.md) · [Methods & QC Log](conjecture-01-viral-ubiquitin-decoy/METHODS.md) · [References (51/51)](conjecture-01-viral-ubiquitin-decoy/REFERENCES.md) · [Figures](conjecture-01-viral-ubiquitin-decoy/figures/) |
+| **#01** | [Selective Relaxation of Stress-Dependent Surface Constraint in Viral Ubiquitins and Convergent Conjugation-Incompetent Giant-Virus `ΔGG` Effectors](conjecture-01-viral-ubiquitin-decoy/README.md) | Pan-Virome Protein Evolution & Giant Viruses | 2026-12-20 | **High (empirical) · Moderate (mechanism)** | [Brief (`README`)](conjecture-01-viral-ubiquitin-decoy/README.md) · [Methods & QC Log](conjecture-01-viral-ubiquitin-decoy/METHODS.md) · [References (51/51)](conjecture-01-viral-ubiquitin-decoy/REFERENCES.md) · [Figures](conjecture-01-viral-ubiquitin-decoy/figures/) · [Interactive HTML](conjecture-01-viral-ubiquitin-decoy/interactive_supplement.html) |
 
 ---
 

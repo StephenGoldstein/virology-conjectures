@@ -116,6 +116,7 @@ Pilot discovery telemetry was extracted directly from the autonomous pilot bench
 | `scripts/reproduce_stats.py` | End-to-end statistical auditor verifying all locked headline counts, host controls, Mavor tiers (`hits4` + `no-Yasminevirus` + 13-pair grid), Tsuboyama `ΔΔG` partial correlations (`df = n − 2 − k`), 33/33 *Marseilleviridae* & 16/16 *Mimiviridae* genomics, codon LRTs + non-interface controls, omics, InterPro repertoire table, and 3D metrics directly from `data/` |
 | `scripts/make_figures.py` | Programmatic generator for Figures 1–4 (`300 DPI` PNG + editable SVG, `verify_min_font(fig, min_pt=9.0)`) importing `../style/figure_style.py` (zero hardcoded Ub-pathway counts) |
 | `scripts/verify_references.py` | Live NCBI PubMed `esummary` + CrossRef HTTP 200 + live RCSB REST + mandatory title-keyword sanity verifier generating `REFERENCES.md` and `data/verified_references.json` |
+| `scripts/build_interactive_supplement.py` & `interactive_supplement.html` | Self-contained, zero-CDN offline HTML interactive supplement (6.4 MB) generated programmatically from `data/` and `figures/` |
 | `scripts/pymol/fetch_pymol_structures.py` & `view_*.pml` | Portable fetcher downloading the 5 RCSB/BFVD input PDBs (`1UBQ`, `4II3`, `5V1Y`, `9WG9`, `BFVD_V9SDB1`) into `cache/` + single-threaded (`max_threads = 1`) PyMOL ray-tracing scripts for Views A, B, C, and D |
 | `data/*.csv`, `data/*.json`, `data/*.contree` | Curated sequence panels (`N = 151` core, `N = 189` expanded), WT-verified DMS/Mavor/Tsuboyama tables, deduplicated expanded giant-virus genomics, live UniProt InterPro Ub-pathway table (`giant_virus_ub_machinery_verified.csv`), synteny, codon SLAC/LRT results, and live reference verification manifest |
 | `data/omics/*.csv` | Curated primary RNA-seq (`Rodrigues 2020`, `Bessenay 2024`) and virion LC-MS/MS (`Mühlberg 2026`, `Alempic 2024`) tables |
@@ -132,7 +133,10 @@ uv run --with matplotlib --with numpy python3 conjecture-01-viral-ubiquitin-deco
 # 3. Re-verify all 51 references live against NCBI PubMed esummary, CrossRef HTTP 200, and title keywords
 python3 conjecture-01-viral-ubiquitin-decoy/scripts/verify_references.py
 
-# 4. (Optional) Fetch the 5 public PDB/BFVD structures into cache/ and re-render headless PyMOL views
+# 4. Regenerate the self-contained offline interactive HTML supplement
+uv run --with pillow python3 conjecture-01-viral-ubiquitin-decoy/scripts/build_interactive_supplement.py
+
+# 5. (Optional) Fetch the 5 public PDB/BFVD structures into cache/ and re-render headless PyMOL views
 python3 conjecture-01-viral-ubiquitin-decoy/scripts/pymol/fetch_pymol_structures.py
 cd conjecture-01-viral-ubiquitin-decoy/scripts/pymol && nice -n 15 pymol -cq view_*.pml
 ```
