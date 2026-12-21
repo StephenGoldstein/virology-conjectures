@@ -526,27 +526,6 @@ QC_AUDIT_ROWS = [
      "Fixed every visual and data defect (0 leader crossings in Fig 3c, matched 5V1Y SASA in Fig 3f, Ac-Ser2 moved to N-terminal protein PTM callout off DNA track in Fig 4c, Pandoraviridae G76D and Mimiviridae GG+ added in Fig 2d), verified >= 9.0 pt (0 violations), and visually inspected all 4 PNGs.", "Resolved"),
 ]
 
-RETIRED_VS_LOCKED = [
-    ("Pilot genome census (\"0 DUBs in 8/8 Marseilleviridae\")",
-     "0 E1, 0 E2, 0 sequence-canonical DUBs (UniProt InterPro) plus 1 AF3-validated virion-core DUB (MEL_206, Cys304, 26.2 copies; conserved in 13/14 genomes 15-21 ORFs from ΔGG)."),
-    ("Draft omics (\"2 virion-packaged DUBs, MEL_206 and MEL_275 OTUD2-like\")",
-     "1 confirmed structural virion DUB (MEL_206 only). MEL_275 (MAR_ORF306) is the ~1,000-aa early transcription factor large subunit (dropped as a DUB)."),
-    ("Pilot stop-codon sample (\"7 audited Marseilleviridae RefSeq genomes\")",
-     "33 / 33 (100%) distinct NCBI Marseilleviridae genomes (incl. rescued Melbournevirus MEL_221c, 3 unannotated ORFs, and 3 Arctic genomes), with 24 TAA, 8 TAG, 1 TGA, and 0/33 vestigial GG."),
-    ("Pilot post-hoc Fisher (excl. Q49, incl. 1P3Q ASU artifacts) as sole headline",
-     "Lead with pre-registered bio-clean UBD15_bio (incl. Q49) vs E1excl8 exact IQ-TREE MG+FQ codon LRT on 24 CDS (1-df p = 4.80×10⁻⁴, 2-df p = 7.01×10⁻⁴), then UBD14_bio excl. Q49 (0N/89S, p = 2.11×10⁻⁹) and Lys7 (p = 5.94×10⁻⁷)."),
-    ("Draft finite Q49 ML ω quote on 1-site partition (S = 0)",
-     "Unbounded 1-site ML ceiling (4N / 0S across 3 parallel Q49S gains; relaxed/neutral)."),
-    ("Draft D2XAP7 (Marseillevirus T19) mutation label with +1 N-term shift",
-     "Verified D2XAP7 = D32E / K33R / P37F (WT D39); 5V1Y RMSD = 0.42-0.45 Å (chD) / 0.68-0.69 Å (chC), 0 clashes < 2.5 Å."),
-    ("Pilot Mimiviridae Met1 denominator (43%), broken Chlorella ID, and C. murinana codon offset",
-     "Excluded 112-aa UBL Yasminevirus (3/4 = 75% true ΔGG extend Met1; MS/MS Ac-Ser2 proven); live-verified Chlorella E1Z5I7 (P19S, S57A); fixed C. murinana NPV to AAA (10/10 AAA, α-Bac GC3 43.4% vs 42.1%)."),
-    ("Overstated \"DMSO beats all stresses on every metric\" and \"Asgard null on all 75\"",
-     "No stress adds significant surface constraint |DMSO+RSA (hits4 p = 0.201-0.891, no-Yasmine p = 0.154-0.580, exact df = 30); Asgard is strictly null on all 5 Mavor conditions on strictly conserved eukaryotic surface sites (n=34, p ≥ 0.39) with weak core-stability signal on all 75."),
-    ("Draft 19 Mimiviridae ΔGG / 4 ΔG76 (RefSeq mirrors), 15-18 bp hairpins, and 4II3 2.20 Å",
-     "Deduplicated to 16 distinct Mimiviridae ΔGG genomes (14 unique CDS; PZ157489.1 re-anchored to canonical 76-aa ATG with AAAATTGA@-70; 15-19 bp hairpins), 3 distinct ΔG76 monomers, and PDB 4II3 = 2.90 Å (4II2 = 2.20 Å)."),
-]
-
 PRIOR_ART_ROWS = [
     ("Guarino 1990; Haas 1996; Reilly & Guarino 1996", "Single-virus baculovirus (AcMNPV) v-Ub discovery, altered degradation, and budded-virion role", "Single viral clade; no pan-virome comparison, DMS mapping, or giant-virus ΔGG effectors"),
     ("Tautz et al. 1993", "Pestivirus (RNA virus) ubiquitin insertion for polyprotein cleavage", "Single RNA genus; GG+ cleavage signal only"),
@@ -575,7 +554,6 @@ def render_html(payload):
         "lrts": payload["lrts"],
         "refs": payload["refs"],
         "qc_rows": QC_AUDIT_ROWS,
-        "retired_rows": RETIRED_VS_LOCKED,
         "prior_art": PRIOR_ART_ROWS,
     })
     images_js = safe_json(payload["images"])
@@ -2162,8 +2140,8 @@ table.booktabs.compact tbody td {{
   <!-- ==================== TAB 5: QC AUDIT & PRIOR ART ==================== -->
   <section id="tab-qc" class="tab-panel">
     <div class="sec-header">
-      <h2 class="sec-title">Independent Adversarial QC Audit &amp; Prior-Art Boundary</h2>
-      <p class="sec-sub">Full audit log of all 17 fresh-context checks, retired draft numbers, and full-text PMC prior-art verification.</p>
+      <h2 class="sec-title">Independent QC Audit &amp; Prior-Art Boundary</h2>
+      <p class="sec-sub">Full audit log of all 17 fresh-context checks and full-text PMC prior-art verification.</p>
     </div>
 
     <div class="sub-head">
@@ -2176,24 +2154,6 @@ table.booktabs.compact tbody td {{
       </div>
     </div>
     <div id="qcList" class="qc-ledger"></div>
-
-    <div class="sub-block">
-      <div class="sub-head">
-        <h3 class="sub-title">Retired Draft Numbers vs. Locked Publication Numbers</h3>
-        <span class="mono sub-note">Commit {commit_hash}</span>
-      </div>
-      <div class="tbl-scroll">
-        <table class="booktabs" id="retiredTable">
-          <thead>
-            <tr>
-              <th style="width:42%">Retired Draft Statement (Purged)</th>
-              <th>Locked Verified Value (Commit <code>{commit_hash}</code>)</th>
-            </tr>
-          </thead>
-          <tbody></tbody>
-        </table>
-      </div>
-    </div>
 
     <div class="sub-block">
       <div class="sub-head">
@@ -3267,8 +3227,6 @@ const WB_IMAGES = {images_js};
   }}));
   document.getElementById("qcSearch").addEventListener("input", renderQC);
 
-  document.getElementById("retiredTable").querySelector("tbody").innerHTML = WB_DATA.retired_rows.map(([ret, loc]) =>
-    `<tr><td class="strike">${{esc(ret)}}</td><td><strong style="color:var(--ink)">${{esc(loc)}}</strong></td></tr>`).join("");
   document.getElementById("priorTable").querySelector("tbody").innerHTML = WB_DATA.prior_art.map(([p, k, n]) =>
     `<tr><td><strong style="color:var(--ink)">${{esc(p)}}</strong></td><td style="color:var(--ink-3)">${{esc(k)}}</td><td>${{esc(n)}}</td></tr>`).join("");
 
