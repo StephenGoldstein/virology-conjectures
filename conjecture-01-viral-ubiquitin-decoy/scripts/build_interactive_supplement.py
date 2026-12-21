@@ -123,38 +123,38 @@ def build_payload():
             "usp7_dist": fnum(dub_r["nz_dist_to_partner_A"]) if dub_r else None,
         }
 
-    # Landmark biological notes (strictly QC-locked)
+    # Landmark biological notes (strictly QC-locked, zero em-dashes, zero colons)
     notes = {
-        1: "Initiator Met1: cleaved + NatA-compatible co-translational N-terminal α-acetylation on Ser2 (+42.0106 Da) in Megavirus mg507 (2 Ac-Ser2 PSMs; 12 total / 9 virus-unique PSMs) and Moumouvirus ma434 (3 Ac-Ser2 PSMs; 16 total), chemically blocking linear M1 polyubiquitination.",
+        1: "Initiator Met1 is cleaved, followed by NatA-compatible co-translational N-terminal α-acetylation on Ser2 (+42.0106 Da) in Megavirus mg507 (2 Ac-Ser2 PSMs; 12 total / 9 virus-unique PSMs) and Moumouvirus ma434 (3 Ac-Ser2 PSMs; 16 total), chemically blocking linear M1 polyubiquitination.",
         2: "Mavor Tier 2 stress-sensitized surface site (DMSO −0.100, min stress −0.278); 0/4 GG+ viral family hits in the core panel (substituted in CroV ΔG76 [Q2N], Ascoviridae [Q2I], and Pandoraviridae G76D fusions).",
-        6: "Canonical Lys6 (0N/4S in 24-CDS Marseilleviridae, p = 1.5×10⁻⁴) AND Mavor Tier 2 stress-only site (1/4 GG+ hits via Yasminevirus A0A5K0UAC6; 0/4 without Yasminevirus). Fully exposed in free solution (NZ SASA 56.9 Å²); sits on the I44 rim (4.4 Å from Rpn13 5V1Y).",
-        8: "Canonical Ile44-patch anchor Leu8: 100% invariant across all 33 Marseilleviridae genomes (0N/7S in 24-CDS SLAC, p = 1.1×10⁻⁴; 6-fold synonymous Leu codon jump artifact fixed by QC).",
-        11: "Canonical Lys11 (0N/3S in Marseilleviridae, p = 1.4×10⁻³). Stays 100% solvent-exposed (ΔSASA = 0, 14.8 Å clearance) when docked to human Rpn13 (5V1Y). Virus-unique XL-MS cross-link site in Melbournevirus MEL_221c (Reps 1–3).",
-        19: "Eukaryote-polymorphic site (>2% div_euk; P19S in A. castellanii & C. variabilis, P19A in B. mori, P19G in D. discoideum). Properly excluded from the 34 strictly conserved eukaryotic surface sites; dark Marseilleviridae column in Fig 1d reflects 100% identity to A. castellanii host Ub.",
-        27: "Canonical Lys27 (0N/2S in Marseilleviridae, p = 0.012). Structurally buried core stabilizer (RSA 0.056–0.080).",
+        6: "Canonical Lys6 (0N/4S in 24-CDS Marseilleviridae, p = 1.5×10⁻⁴) and Mavor Tier 2 stress-only site (1/4 GG+ hits via Yasminevirus A0A5K0UAC6; 0/4 without Yasminevirus). Fully exposed in free solution (NZ SASA 56.9 Å²); sits on the I44 rim (4.4 Å from Rpn13 5V1Y).",
+        8: "Canonical Ile44-patch anchor Leu8 is 100% invariant across all 33 Marseilleviridae genomes (0N/7S in 24-CDS SLAC, p = 1.1×10⁻⁴; 6-fold synonymous Leu codon jump artifact fixed by QC).",
+        11: "Canonical Lys11 (0N/3S in Marseilleviridae, p = 1.4×10⁻³). Stays 100% solvent-exposed (ΔSASA = 0, 14.8 Å clearance) when docked to human Rpn13 (5V1Y). Virus-unique XL-MS cross-link site in Melbournevirus MEL_221c (Reps 1-3).",
+        19: "Eukaryote-polymorphic site (>2% div_euk; P19S in A. castellanii and C. variabilis, P19A in B. mori, P19G in D. discoideum). Excluded from the 34 strictly conserved eukaryotic surface sites; the dark Marseilleviridae column in Fig 1d matches A. castellanii host Ub.",
+        27: "Canonical Lys27 (0N/2S in Marseilleviridae, p = 0.012). Structurally buried core stabilizer (RSA 0.056-0.080).",
         28: "Eukaryote-polymorphic site (A28Q in A. castellanii, A28S in yeast). Excluded from the 34 strictly conserved eukaryotic surface sites; Marseilleviridae matches A. castellanii host Ub.",
         29: "Canonical Lys29 (0N/3S in Marseilleviridae, p = 1.4×10⁻³). Stays 100% solvent-exposed (ΔSASA = 0, 20.4 Å clearance) when docked to human Rpn13 (5V1Y).",
-        32: "Mavor Tier 2 stress-only surface site (hit in 2/4 GG+ families even after removing Yasminevirus) AND E1 FCCH-domain contact (2.81–3.66 Å to E1 Arg201/202/239; 19.7 Å from Rpn13). Recurrent viral variant D32E is DMSO-neutral (+0.010), HU-sensitized (−0.136), and folding-stabilizing (+0.315 kcal/mol in 4/4 Tsuboyama constructs). Relaxed in Marseilleviridae (4N/4S).",
-        33: "Canonical Lys33 (1N/3S in Marseilleviridae, p = 5.6×10⁻³; K33R in Marseillevirus T19 D2XAP7). Stays 100% solvent-exposed (ΔSASA = 0, 19.3 Å clearance) when docked to Rpn13 (5V1Y). Virus-unique XL-MS site in MEL_221c (Reps 1–3).",
-        35: "Mavor Tier 2 stress-only pleiotropic surface site; under relaxed purifying constraint in viral ubiquitins (survives no-Yasminevirus sensitivity) despite strict eukaryotic conservation.",
-        39: "E1-exclusive crossover-loop contact (3.18–3.44 Å; 12.0 Å from Rpn13). Strongly relaxed in Marseilleviridae ΔGG (5N/1S across D/I/L/P; note D2XAP7 has WT D39, with K33R/P37F).",
+        32: "Mavor Tier 2 stress-only surface site (hit in 2/4 GG+ families even after removing Yasminevirus) and E1 FCCH-domain contact (2.81-3.66 Å to E1 Arg201/202/239; 19.7 Å from Rpn13). Recurrent viral variant D32E is DMSO-neutral (+0.010), HU-sensitized (−0.136), and folding-stabilizing (+0.315 kcal/mol in 4/4 Tsuboyama constructs). Relaxed in Marseilleviridae (4N/4S).",
+        33: "Canonical Lys33 (1N/3S in Marseilleviridae, p = 5.6×10⁻³; K33R in Marseillevirus T19 D2XAP7). Stays 100% solvent-exposed (ΔSASA = 0, 19.3 Å clearance) when docked to Rpn13 (5V1Y). Virus-unique XL-MS site in MEL_221c (Reps 1-3).",
+        35: "Mavor Tier 2 stress-only pleiotropic surface site under relaxed purifying constraint in viral ubiquitins (survives no-Yasminevirus sensitivity) despite strict eukaryotic conservation.",
+        39: "E1-exclusive crossover-loop contact (3.18-3.44 Å; 12.0 Å from Rpn13). Strongly relaxed in Marseilleviridae ΔGG (5N/1S across D/I/L/P; D2XAP7 carries WT D39, with K33R/P37F).",
         40: "E1-exclusive crossover-loop contact (10.2 Å from Rpn13). Recurrent variant Q40S is DMSO-neutral (−0.010) yet DTT/HU-sensitized (−0.100/−0.086); relaxed in Marseilleviridae (3N/7S across A/Q/S).",
         42: "Canonical UBD/Rpn13/E1/DUB arginine (0N/10S in 24-CDS Marseilleviridae, p = 2.8×10⁻⁴; 0/143 R→K across non-Pandora viral ubiquitins).",
-        44: "Canonical Ile44 hydrophobic patch core: 100% invariant across all 33 Marseilleviridae genomes (0N/0S). Docked clash-free onto human Rpn13 (5V1Y, 0.42–0.45 Å RMSD, 0 clashes < 2.5 Å). Shared across Rpn13, UBDs, DUBs, and ESCRT/autophagy receptors; lost in 73% of Pandoraviridae G76D fusions.",
-        46: "Mavor Tier 2 stress-only pleiotropic surface site; under relaxed purifying constraint across viral families (survives no-Yasminevirus sensitivity).",
-        48: "Canonical Lys48: 100% invariant across all 33 Marseilleviridae genomes (0N/5S, p = 1.7×10⁻⁵) and 0/11 in Pandoraviridae G76D fusions. Fully exposed in free solution (NZ SASA 56.9 Å²), rim-accessible on Rpn13 (7.6 Å). Note K48 di-Gly peptide LIFAGK[+114]QLEDGR in Melbournevirus virions (4/4 reps) is 100% identical to host P49633 Ub.",
-        49: "KEY FINDING — Q49S is 100% exclusive to conjugation-incompetent ΔGG effectors virome-wide (7/26 vs 0/163, Fisher p = 4.31×10⁻⁷; 3 independent intra-Marseilleviridae Fitch-parsimony gains; 4N/0S). Makes 0 contacts ≤ 4.0 Å in human Rpn13 (5V1Y, 4.42 Å, 0 H-bonds), whereas Q49S truncates Q49 — altering the E1 AAD Ile901/Leu940 pocket (rigid S49.OG sits 3.27 Å from Ile901.CD1 in 4II3, 2.90 Å) and abolishing conserved 2.78–3.13 Å DUB H-bonds across 4 DUB complexes.",
-        54: "KEY CONVERGENCE — R54K arose independently ≥ 6 times across 5 viral families (Alphabaculovirus Grp I & II, Betabaculovirus HcGV, Orpheovirus/Pithovirus, Mimivirus LCMiAC01, crustacean Nimaviridae_endogenous BDV49910.1) vs 0/143 R→K at R42/R72/R74. Refutes AT-bias (α-Bac GC3 43.4% vs 42.1%, 10/10 AAA, MW p = 0.759; Entomopox GC3 = 16.1%, 0% K). Folding-stabilizing (+0.246 kcal/mol in 4/4 Tsuboyama constructs), DMSO-neutral (−0.007) yet Caffeine/DTT-sensitized (−0.10), and projects 9.13 Å clear of USP2 in experimental 2.10 Å PDB 9WG9 (NZ SASA 50.3 Å²; builds DUB-resistant K54 chains, Negi 2020).",
-        57: "Eukaryote-polymorphic site (S57A in A. castellanii & C. variabilis). Properly excluded from the 34 strictly conserved eukaryotic surface sites; Marseilleviridae matches A. castellanii host Ub.",
-        60: "Mavor Tier 2 stress-only site. QC structural audit caught that pilot 1P3Q ASU contact (3.80 Å) was a crystal-packing artifact of monomer chain U (true PISA Biomolecule 1 distance = 9.96 Å) and 1NBF contact was cross-ASU (2.40→5.08 Å); removed from UBD15_bio.",
-        62: "QC structural audit caught that pilot 1P3Q ASU contact (2.33 Å) was a crystal-packing artifact of monomer chain U (true PISA Biomolecule 1 distance = 13.06 Å); removed from UBD15_bio.",
+        44: "Canonical Ile44 hydrophobic patch core is 100% invariant across all 33 Marseilleviridae genomes (0N/0S). Docked clash-free onto human Rpn13 (5V1Y, 0.42-0.45 Å RMSD, 0 clashes < 2.5 Å). Shared across Rpn13, UBDs, DUBs, and ESCRT/autophagy receptors; lost in 73% of Pandoraviridae G76D fusions.",
+        46: "Mavor Tier 2 stress-only pleiotropic surface site under relaxed purifying constraint across viral families (survives no-Yasminevirus sensitivity).",
+        48: "Canonical Lys48 is 100% invariant across all 33 Marseilleviridae genomes (0N/5S, p = 1.7×10⁻⁵) and 0/11 in Pandoraviridae G76D fusions. Fully exposed in free solution (NZ SASA 56.9 Å²), rim-accessible on Rpn13 (7.6 Å). The K48 di-Gly peptide LIFAGK[+114]QLEDGR in Melbournevirus virions (4/4 reps) is 100% identical to host P49633 Ub.",
+        49: "Q49S is 100% exclusive to conjugation-incompetent ΔGG effectors virome-wide (7/26 vs 0/163, Fisher p = 4.31×10⁻⁷; 3 independent intra-Marseilleviridae Fitch-parsimony gains; 4N/0S). Makes 0 contacts ≤ 4.0 Å in human Rpn13 (5V1Y, 4.42 Å, 0 H-bonds), whereas Q49S truncates Q49, altering the E1 AAD Ile901/Leu940 pocket (rigid S49.OG sits 3.27 Å from Ile901.CD1 in 4II3, 2.90 Å) and abolishing conserved 2.78-3.13 Å DUB H-bonds across 4 DUB complexes.",
+        54: "R54K arose independently ≥ 6 times across 5 viral families (Alphabaculovirus Grp I and II, Betabaculovirus HcGV, Orpheovirus/Pithovirus, Mimivirus LCMiAC01, crustacean Nimaviridae_endogenous BDV49910.1) vs 0/143 R→K at R42/R72/R74. Refutes AT-bias (α-Bac GC3 43.4% vs 42.1%, 10/10 AAA, MW p = 0.759; Entomopox GC3 = 16.1%, 0% K). Folding-stabilizing (+0.246 kcal/mol in 4/4 Tsuboyama constructs), DMSO-neutral (−0.007) yet Caffeine/DTT-sensitized (−0.10), and projects 9.13 Å clear of USP2 in experimental 2.10 Å PDB 9WG9 (NZ SASA 50.3 Å²; builds DUB-resistant K54 chains, Negi 2020).",
+        57: "Eukaryote-polymorphic site (S57A in A. castellanii and C. variabilis). Excluded from the 34 strictly conserved eukaryotic surface sites; Marseilleviridae matches A. castellanii host Ub.",
+        60: "Mavor Tier 2 stress-only site. Structural QC caught that the pilot 1P3Q ASU contact (3.80 Å) was a crystal-packing artifact of monomer chain U (true PISA Biomolecule 1 distance = 9.96 Å) and the 1NBF contact was cross-ASU (2.40→5.08 Å); removed from UBD15_bio.",
+        62: "Structural QC caught that the pilot 1P3Q ASU contact (2.33 Å) was a crystal-packing artifact of monomer chain U (true PISA Biomolecule 1 distance = 13.06 Å); removed from UBD15_bio.",
         63: "Canonical Lys63 (0N/2S in Marseilleviridae, p = 0.012). Stays 100% solvent-exposed (ΔSASA = 0, NZ SASA 52.5 Å², 12.0 Å clearance) when docked to human Rpn13 (5V1Y).",
-        68: "Canonical UBD/Rpn13 contact His68: 100% invariant across all 33 Marseilleviridae genomes (0N/4S, p = 1.5×10⁻⁴).",
-        70: "Canonical Ile44-patch partner Val70: 100% invariant across all 33 Marseilleviridae genomes (0N/5S, p = 4.1×10⁻³).",
+        68: "Canonical UBD/Rpn13 contact His68 is 100% invariant across all 33 Marseilleviridae genomes (0N/4S, p = 1.5×10⁻⁴).",
+        70: "Canonical Ile44-patch partner Val70 is 100% invariant across all 33 Marseilleviridae genomes (0N/5S, p = 4.1×10⁻³).",
         72: "Canonical UBD/Rpn13/E1/DUB arginine (0N/1S in Marseilleviridae; 0/143 R→K across viral ubiquitins).",
-        74: "Terminal Arg74* in conjugation-incompetent ΔGG effectors: 100% invariant across all 33 Marseilleviridae genomes (0N/16S in 24-CDS SLAC, p = 1.4×10⁻⁷; followed directly by 24 TAA, 8 TAG, 1 TGA with 0/33 vestigial GG). Stops 8.56 Å short of ATP α-P in E1 4II3 (2.90 Å; 10.58 Å in human 6DC6), physically blocking adenylation while remaining tightly constrained (heavy DUB/E1 contacts; disordered in human Rpn13 5V1Y).",
-        75: "C-terminally truncated in 33/33 Marseilleviridae, 16/16 distinct Megamimivirinae, and Mesomimiviridae FloV-SA2 (ΔGG75–76). Disordered/unused in human Rpn13 (5V1Y) and CUE (1P3Q).",
-        76: "C-terminal catalytic Gly76: C-terminally truncated in ΔGG (removes 6.21–7.07 Å reach; in 4II3 [2.90 Å], G76.O → ATP α-P = 3.12 Å and G76.C → ATP α-P = 3.67 Å) and 3 distinct ΔG76 monomers (CroV/Orpheovirus/ChoanoV1), and mutated to G76D in 11/11 Pandoraviridae 186–327 aa UBL fusions.",
+        74: "Terminal Arg74* in conjugation-incompetent ΔGG effectors is 100% invariant across all 33 Marseilleviridae genomes (0N/16S in 24-CDS SLAC, p = 1.4×10⁻⁷; followed directly by 24 TAA, 8 TAG, 1 TGA with 0/33 vestigial GG). Stops 8.56 Å short of ATP α-P in E1 4II3 (2.90 Å; 10.58 Å in human 6DC6), physically blocking adenylation while remaining tightly constrained (heavy DUB/E1 contacts; disordered in human Rpn13 5V1Y).",
+        75: "C-terminally truncated in 33/33 Marseilleviridae, 16/16 distinct Megamimivirinae, and Mesomimiviridae FloV-SA2 (ΔGG75-76). Disordered and unused in human Rpn13 (5V1Y) and CUE (1P3Q).",
+        76: "C-terminal catalytic Gly76 is truncated in ΔGG (removing 6.21-7.07 Å reach; in 4II3 [2.90 Å], G76.O → ATP α-P = 3.12 Å and G76.C → ATP α-P = 3.67 Å) and 3 distinct ΔG76 monomers (CroV/Orpheovirus/ChoanoV1), and mutated to G76D in 11/11 Pandoraviridae 186-327 aa UBL fusions.",
     }
 
     ubd15_bio_set = set()
@@ -214,7 +214,7 @@ def build_payload():
         for h in hosts:
             seq = h["seq_76"]
             if len(seq) >= p and seq[p - 1] != HUMAN_UB[p - 1]:
-                host_diffs.append(f"{h['host'].replace('_', ' ')}: {HUMAN_UB[p-1]}{p}{seq[p-1]}")
+                host_diffs.append(f"{h['host'].replace('_', ' ')} ({HUMAN_UB[p-1]}{p}{seq[p-1]})")
 
         m33_n = fnum(sm["obs_N"]) if sm else None
         m33_s = fnum(sm["obs_S"]) if sm else None
@@ -326,7 +326,7 @@ def build_payload():
             "promoter": f"AAATATTT @ −{r['up_AAATATTT_dist']}" if r["up_AAATATTT_dist"] else "none",
             "hairpin": f"{r['dn_hairpin_stem']} bp",
             "aa49": r["aa49"],
-            "dub_dist": f"{int(float(sy['dub206_orf_dist']))} ORFs" if sy.get("dub206_orf_dist") else ("absent (Clade E)" if r["acc"] == "NC_031465.1" else "—"),
+            "dub_dist": f"{int(float(sy['dub206_orf_dist']))} ORFs" if sy.get("dub206_orf_dist") else ("absent (Clade E)" if r["acc"] == "NC_031465.1" else "-"),
             "note": "Rescued 6-frame ORF" if r["annotated"] == "False" else "Annotated",
         })
     nonm = read_csv_rows(DATA_DIR / "expanded_nonmars_and_arctic_dgg_genomics.csv")
@@ -342,15 +342,15 @@ def build_payload():
             aa49 = r["aa_seq"][50] if (r["aa_seq"].startswith("MS") and len(r["aa_seq"]) >= 51) else (r["aa_seq"][48] if len(r["aa_seq"]) >= 49 else "?")
         elif grp == "Mesomimiviridae_dGG":
             fam, arch = "Mesomimiviridae", "ΔGG"
-            prom = f"AAAATTGA @ −{r['up_AAAATTGA']}" if r["up_AAAATTGA"] else "—"
+            prom = f"AAAATTGA @ −{r['up_AAAATTGA']}" if r["up_AAAATTGA"] else "-"
             aa49 = r["aa_seq"][48] if len(r["aa_seq"]) >= 49 else "?"
         elif grp == "Mimiviridae_dG76":
             fam, arch = "Mimiviridae (Aliimimivirinae)", "ΔG76"
-            prom = f"AAAATTGA @ −{r['up_AAAATTGA']}" if r["up_AAAATTGA"] else "—"
+            prom = f"AAAATTGA @ −{r['up_AAAATTGA']}" if r["up_AAAATTGA"] else "-"
             aa49 = r["aa_seq"][48] if len(r["aa_seq"]) >= 49 else "?"
         else:
             fam, arch = "Orpheoviridae", "ΔG76"
-            prom = "—"
+            prom = "-"
             aa49 = r["aa_seq"][48] if len(r["aa_seq"]) >= 49 else "?"
         sy = synt_map.get(r["acc"], {})
         ann_note = r.get("annotation_note", "")
@@ -370,7 +370,7 @@ def build_payload():
             "promoter": prom,
             "hairpin": f"{r['dn_hairpin_stem']} bp",
             "aa49": aa49,
-            "dub_dist": f"{int(float(sy['dub206_orf_dist']))} ORFs" if sy.get("dub206_orf_dist") else "—",
+            "dub_dist": f"{int(float(sy['dub206_orf_dist']))} ORFs" if sy.get("dub206_orf_dist") else "-",
             "note": base_note,
         })
     p10 = read_csv_rows(DATA_DIR / "pandoraviridae_10genomes_g76d_paralogs.csv")
@@ -383,10 +383,10 @@ def build_payload():
             "aa_len": int(r["aa_len"]),
             "stop": "fusion",
             "vestigial_gg": f"{r['aa75_76']}",
-            "promoter": "—",
-            "hairpin": "—",
-            "aa49": "—",
-            "dub_dist": "—",
+            "promoter": "-",
+            "hairpin": "-",
+            "aa49": "-",
+            "dub_dist": "-",
             "note": f"K48→{r['aa48']}, I44→{r['aa44']}, id={100*float(r['ub_ident']):.0f}%",
         })
 
@@ -408,10 +408,10 @@ def build_payload():
             "p": float(r["p_chi2"]),
             "highlight": r["test"] in ("Mars33_UBD15bio_vs_E1_8_q", "Mars33_UBD14bio_vs_E1_8_q", "Mars33_Lys7_vs_E1nonLys6_FQ", "Mars33_E1_8_vs_NonIf13_q", "Mars33_UBD15bio_vs_NonIf13_q", "Mimi_UBD17_vs_E1_8_FQ"),
             "note": "Primary pre-registered bio-clean LRT (incl. Q49)" if r["test"] == "Mars33_UBD15bio_vs_E1_8_q"
-                    else ("Unbounded 1-site ML ceiling (S=0; relaxed/neutral)" if r["p2"] == "Q49"
-                    else ("Control: UBD15_bio not more conserved than NonIfSurf (gene-wide constraint)" if r["test"] == "Mars33_UBD15bio_vs_NonIf13_q"
-                    else ("Control: Focal E1-exclusive surface relaxation above NonIfSurf" if r["test"] == "Mars33_E1_8_vs_NonIf13_q"
-                    else ("Honest null in younger Mimiviridae crown (tree_len=1.63)" if r["test"] == "Mimi_UBD17_vs_E1_8_FQ" else "")))),
+                    else ("Unbounded 1-site ML ceiling (S = 0; relaxed/neutral)" if r["p2"] == "Q49"
+                    else ("Control (UBD15_bio not more conserved than NonIfSurf; gene-wide constraint)" if r["test"] == "Mars33_UBD15bio_vs_NonIf13_q"
+                    else ("Control (focal E1-exclusive surface relaxation above NonIfSurf)" if r["test"] == "Mars33_E1_8_vs_NonIf13_q"
+                    else ("Honest null in younger Mimiviridae crown (tree_len = 1.63)" if r["test"] == "Mimi_UBD17_vs_E1_8_FQ" else "")))),
         })
 
     # Verified References (51/51)
@@ -474,90 +474,90 @@ def build_payload():
 
 QC_AUDIT_ROWS = [
     (1, "MaveDB coordinate offset (00000037-a-1, 00000038-a-1)",
-     "Night-1 initial parse gave 4/75 WT match (−1 shift, Met1 omitted); Mavor 2016 had 1,596 rows (76×21 incl. WT & STOP, floored at −0.50).",
-     "Locked offset = +1 (75/75 WT match, 0 mismatches); independently verified 0 WT mismatches across all 5 Mavor 2016 matrices and fixed Night-1 n=33 typo to exact n=34 strictly conserved eukaryotic surface sites (n=32 excl. G75–G76).", "Resolved"),
-    (2, "Phylogenetic pseudoreplication, no-Yasminevirus leverage & exact 13-pair Tier 2 grid",
-     "Pilot hits_6fam split Alphabaculovirus/Betabaculovirus; single n=5 Mimiviridae GG+ outlier A0A5K0UAC6 (Yasminevirus) drove 2/5 Tier-2 hits; 2D grid count (14 vs 13 pairs with min_stress < DMSO) needed exact audit.",
-     "Adopted consistent collapsed GG+ 4-fam (hits4, p = 0.0002, perm p = 0.0008) across Fig 2a–b, explicitly reporting no-Yasminevirus sensitivity (0.67 vs 0.00, MW p = 0.0028, 3/6 sites D32/G35/A46; T1 vs T3 p = 9.04×10⁻⁴); verified exact 13/13 valid 2D cutoffs (hits4 p = 5.8×10⁻⁵–0.0323; no-Yasmine p = 0.00027–0.0073) & 4/4 delta_stress cutoffs.", "Resolved"),
-    (3, "Folding-stability (ΔΔG) confounding & consistent hits4 metric",
-     "Fig 2b previously plotted uncollapsed hits6 while Fig 2a used hits4; Tsuboyama mutant count (1,349/bg vs 1,368 consensus) needed precision.",
-     "Unified Fig 2a–b on consistent hits4 (n=30, exact df = n − 2 − k): ΔΔG|RSA r = −0.065 (p = 0.736 n.s., df = 27; Tiers 1–3 MW p = 0.53–0.83), while Roscoe Growth |RSA+ΔΔG r = +0.740 (p = 6.89×10⁻⁶), Mavor DMSO r = +0.710 (p = 2.32×10⁻⁵), and Mavor min r = +0.639 (p = 2.50×10⁻⁴) survive (no-Yasmine Growth r = +0.565, p = 1.74×10⁻³). Clarified 1,349 single muts/bg (1,368 consensus pos 1–72).", "Resolved"),
-    (4, "Post-hoc Q49 exclusion, Fisher pseudoreplication & dS saturation",
-     "Pilot headline excluded Q49 post hoc, pooled counts across 27 branches, and listed tree-total dS without per-branch saturation checks.",
+     "Night-1 parse gave 4/75 WT match (−1 shift, Met1 omitted); Mavor 2016 had 1,596 rows (76×21 incl. WT and STOP, floored at −0.50).",
+     "Locked offset = +1 (75/75 WT match, 0 mismatches); verified 0 WT mismatches across all 5 Mavor 2016 matrices and fixed Night-1 n=33 typo to exact n=34 strictly conserved eukaryotic surface sites (n=32 excl. G75-G76).", "Resolved"),
+    (2, "Phylogenetic pseudoreplication, no-Yasminevirus leverage, and exact 13-pair Tier 2 grid",
+     "Pilot hits_6fam split Alphabaculovirus/Betabaculovirus; single n=5 Mimiviridae GG+ outlier A0A5K0UAC6 (Yasminevirus) drove 2/5 Tier-2 hits; 2D grid count (14 vs 13 pairs with min_stress < DMSO) needed checking.",
+     "Adopted consistent collapsed GG+ 4-fam (hits4, p = 0.0002, perm p = 0.0008) across Fig 2a-b and reported no-Yasminevirus sensitivity (0.67 vs 0.00, MW p = 0.0028, 3/6 sites D32/G35/A46; T1 vs T3 p = 9.04×10⁻⁴); verified exact 13/13 valid 2D cutoffs (hits4 p = 5.8×10⁻⁵ to 0.0323; no-Yasmine p = 0.00027 to 0.0073) and 4/4 delta_stress cutoffs.", "Resolved"),
+    (3, "Folding-stability (ΔΔG) confounding and consistent hits4 metric",
+     "Fig 2b plotted uncollapsed hits6 while Fig 2a used hits4; Tsuboyama mutant count (1,349/bg vs 1,368 consensus) needed precision.",
+     "Unified Fig 2a-b on consistent hits4 (n=30, exact df = n − 2 − k), where ΔΔG|RSA r = −0.065 (p = 0.736 n.s., df = 27; Tiers 1-3 MW p = 0.53-0.83), while Roscoe Growth |RSA+ΔΔG r = +0.740 (p = 6.89×10⁻⁶), Mavor DMSO r = +0.710 (p = 2.32×10⁻⁵), and Mavor min r = +0.639 (p = 2.50×10⁻⁴) survive (no-Yasmine Growth r = +0.565, p = 1.74×10⁻³). Clarified 1,349 single muts/bg (1,368 consensus pos 1-72).", "Resolved"),
+    (4, "Post-hoc Q49 exclusion, Fisher pseudoreplication, and dS saturation",
+     "Pilot headline dropped Q49 post hoc, pooled counts across 27 branches, and listed tree-total dS without per-branch saturation checks.",
      "Verified median per-branch dS_JC = 0.199 (1/27 branches > 1.0; unsaturated Fisher p = 6.78×10⁻⁵); replaced Fisher-only claim with pre-registered IQ-TREE MG+FQ ML codon LRTs WITH Q49 included (UBD15_bio 1-df p = 4.80×10⁻⁴, 2-df p = 7.01×10⁻⁴; Lys7 vs E1nonLys6 1-df p = 5.94×10⁻⁷, 1.74× total rate).", "Resolved"),
     (5, "Six-fold synonymous Leu8 / Arg74 path-counting artifact",
-     "Naive NG86 multi-nt path-averaging assigned 5–6 false N counts on 100%-invariant L8 (TTG↔CTC) and R74 (AGA↔CGT).",
+     "Naive NG86 multi-nt path-averaging assigned 5-6 false N counts on 100%-invariant L8 (TTG↔CTC) and R74 (AGA↔CGT).",
      "Confirmed 100% AA invariance across all 46 leaf+ASR nodes and patched Marseilleviridae_33_expanded_codon_slac.csv to same-AA-synonymous step counting (UBD16 = 0N/96S; UBD14_bio = 0N/89S), while leading with path-free ML codon LRTs.", "Resolved"),
-    (6, "Non-interface surface controls (UBD15_bio & E1excl8 vs NonIfSurf) & unbounded Q49 ML ω",
+    (6, "Non-interface surface controls (UBD15_bio and E1excl8 vs NonIfSurf) and unbounded Q49 ML ω",
      "Pilot lacked non-interface surface controls and quoted a finite 1-site ML ceiling on Q49 (S = 0); draft under-emphasized the UBD15_bio vs NonIfSurf null.",
-     "Prominently reported BOTH controls (Fig 3e, README, reproduce_stats.py): UBD15_bio vs NonIfSurf is null (2ΔlnL = 2.25, p = 0.134) while E1excl8 vs NonIfSurf is elevated (2ΔlnL = 4.52, p = 0.034) → framed as strong gene-wide purifying selection (ω = 0.047) with focal E1-face relaxation; bounded Q49 as an unbounded 1-site ML ceiling (4N/0S).", "Resolved"),
-    (7, "1P3Q/1NBF packing artifacts, PDB 4II3 resolution (2.90 Å) & Q49S/G76 geometry",
-     "Pilot pooled ASU chains in 1P3Q (N60/Q62 artifacts) & 1NBF; draft mis-labeled 4II3 as 2.20 Å (resolution of 4II2), overstated Q49S severing Ile901 (rigid S49.OG = 3.27 Å), and conflated G76.O (3.12 Å) vs G76.C (3.67 Å) to ATP α-P.",
-     "Audited all 21 PDBs via REMARK 350/PISA (UBD15_bio p = 4.80×10⁻⁴ incl. Q49, 2.11×10⁻⁹ excl. Q49); corrected 4II3 to 2.90 Å everywhere (manifest, PyMOL, Ref #46, Fig 3d); revised Q49S to truncation altering Ile901 pocket & DUB H-bonds; distinguished G76.O (3.12 Å) vs G76.C (3.67 Å).", "Resolved"),
-    (8, "D2XAP7 N-terminal offset label, 5V1Y chain RMSD & 15-protein/16-model count",
+     "Reported BOTH controls prominently (Fig 3e, README, reproduce_stats.py), where UBD15_bio vs NonIfSurf is null (2ΔlnL = 2.25, p = 0.134) while E1excl8 vs NonIfSurf is elevated (2ΔlnL = 4.52, p = 0.034), framing the pattern as strong gene-wide purifying selection (ω = 0.047) with focal E1-face relaxation; bounded Q49 as an unbounded 1-site ML ceiling (4N/0S).", "Resolved"),
+    (7, "1P3Q/1NBF packing artifacts, PDB 4II3 resolution (2.90 Å), and Q49S/G76 geometry",
+     "Pilot pooled ASU chains in 1P3Q (N60/Q62 artifacts) and 1NBF; draft mis-labeled 4II3 as 2.20 Å (resolution of 4II2), overstated Q49S severing Ile901 (rigid S49.OG = 3.27 Å), and conflated G76.O (3.12 Å) vs G76.C (3.67 Å) to ATP α-P.",
+     "Audited all 21 PDBs via REMARK 350/PISA (UBD15_bio p = 4.80×10⁻⁴ incl. Q49, 2.11×10⁻⁹ excl. Q49); corrected 4II3 to 2.90 Å everywhere (manifest, PyMOL, Ref #46, Fig 3d); revised Q49S to truncation altering the Ile901 pocket and DUB H-bonds; distinguished G76.O (3.12 Å) vs G76.C (3.67 Å).", "Resolved"),
+    (8, "D2XAP7 N-terminal offset label, 5V1Y chain RMSD, and 15-protein/16-model count",
      "Structural draft mis-labeled Marseillevirus T19 D2XAP7 (MYQIFV..., +1 offset) and omitted 5V1Y chain specificity and P16709 dual AFDB/BFVD cross-check.",
-     "Patched to verified D32E/K33R/P37F (WT D39); documented both 5V1Y chain D (0.42–0.45 Å) and chain C (0.68–0.69 Å, 0 clashes < 2.5 Å) and exact 15 viral proteins (16 AFDB/BFVD models).", "Resolved"),
-    (9, "Melbournevirus RefSeq ORF omission & CSV-driven UniProt InterPro Ub-pathway audit",
+     "Patched to verified D32E/K33R/P37F (WT D39); documented both 5V1Y chain D (0.42-0.45 Å) and chain C (0.68-0.69 Å, 0 clashes < 2.5 Å) and exact 15 viral proteins (16 AFDB/BFVD models).", "Resolved"),
+    (9, "Melbournevirus RefSeq ORF omission and CSV-driven UniProt InterPro Ub-pathway audit",
      "RefSeq NC_025412.1 dropped MEL_221c, RefSeq text missed Lausannevirus F-box F2WM01 and miscounted Megavirus/Pandoravirus F-boxes, and Fig 4d had hardcoded pathway numbers.",
      "Rescued MEL_221c + 3 unannotated Marseilleviridae ΔGG ORFs (33/33 = 100% retention); live-queried UniProt InterPro proteomes into data/giant_virus_ub_machinery_verified.csv (12 genomes) and made Fig 4d 100% CSV-driven.", "Resolved"),
-    (10, "Mühlberg 2026 MEL_275, L8H730 XL-MS, di-Gly identity & Alempic Ac-Ser2 PSM counts",
-     "Draft called MEL_275 a second DUB, did not bound replicate XL-MS (L8H730) or host-identical K48 di-Gly, and over-reported mg507 Ac-Ser2 PSM count (actual: 2 Ac-Ser2 / 12 total).",
-     "Dropped MEL_275 as a DUB (early TF large subunit; ONLY AF3-validated MEL_206 locked); bounded MEL_221c XL-MS to Reps 1–3 (MEL_247 2/3, MEL_223b 2/3, host GTPase L8H730 1/3 [26.0 ± 11.6 copies]); flagged LIFAGK[+114]QLEDGR 100% host Ub identity; corrected mg507 Ac-Ser2 to exact 2 PSMs (12 total).", "Caveat"),
+    (10, "Mühlberg 2026 MEL_275, L8H730 XL-MS, di-Gly identity, and Alempic Ac-Ser2 PSM counts",
+     "Draft called MEL_275 a second DUB, did not bound replicate XL-MS (L8H730) or host-identical K48 di-Gly, and miscounted mg507 Ac-Ser2 PSMs (actual count is 2 Ac-Ser2 / 12 total).",
+     "Dropped MEL_275 as a DUB (early TF large subunit; only AF3-validated MEL_206 kept); bounded MEL_221c XL-MS to Reps 1-3 (MEL_247 2/3, MEL_223b 2/3, host GTPase L8H730 1/3 [26.0 ± 11.6 copies]); flagged LIFAGK[+114]QLEDGR 100% host Ub identity; corrected mg507 Ac-Ser2 to exact 2 PSMs (12 total).", "Caveat"),
     (11, "Q49S (7/26 vs 0/163) phylogenetic pseudoreplication",
      "All 7 Q49S tips occur inside Marseilleviridae (1 family), inflating tip-level Fisher p = 4.31×10⁻⁷.",
-     "Ran Fitch parsimony on the 24-CDS Marseilleviridae tree (min_steps = 4: 3 independent intra-family Q→S gains + 1 reversal); paired tip-level Fisher with explicit intra-family convergence framing.", "Resolved"),
-    (12, "Core panel taxonomy & sequence hygiene (A0A5K0U951, FloV-SA2, Q65815, majaniviruses)",
-     "Pilot viral_core_vub_clean.csv retained retired 112-aa UBL A0A5K0U951, grouped Mesomimiviridae FloV-SA2 inside Mimiviridae (5/12 = 41.7%), and mislabeled Pestivirus Q65815 (LRLRGS) as dG76_truncated; 7 majaniviruses were Unclassified_Virus.",
+     "Ran Fitch parsimony on the 24-CDS Marseilleviridae tree (min_steps = 4, 3 independent intra-family Q→S gains plus 1 reversal); paired tip-level Fisher with explicit intra-family convergence framing.", "Resolved"),
+    (12, "Core panel taxonomy and sequence hygiene (A0A5K0U951, FloV-SA2, Q65815, majaniviruses)",
+     "Pilot viral_core_vub_clean.csv kept retired 112-aa UBL A0A5K0U951, grouped Mesomimiviridae FloV-SA2 inside Mimiviridae (5/12 = 41.7%), and mislabeled Pestivirus Q65815 (LRLRGS) as dG76_truncated; 7 majaniviruses were Unclassified_Virus.",
      "Removed A0A5K0U951 (N = 151 across 15 clades), moved FloV-SA2 to Imitervirales_Mesomimiviridae (true Mimiviridae 3/10 = 30.0% ΔGG), reclassified Q65815 as G76S_cleavage_variant (verified live on UniProt), labeled 7 majaniviruses Nimaviridae_endogenous (7 + 1 = 8), and replaced broken Chlorella Ub with E1Z5I7.", "Resolved"),
-    (13, "Mimiviridae ΔGG / CroV mirror deduplication, PZ157489.1 start codon & 15–19 bp hairpins",
-     "expanded_nonmars_and_arctic_dgg_genomics.csv had 4 exact RefSeq/GenBank mirror pairs, listed PZ157489.1 at automated 98-aa TTG start bisecting AAAA|TTGA, and quoted 15–18 bp hairpins despite two 19 bp stems.",
-     "Deduplicated 4 mirrors (16 distinct Mimiviridae ΔGG genomes, 14 unique canonical 76-aa CDS; 3 distinct ΔG76 monomers), live-verified PZ157489.1 via NCBI efetch and re-anchored to canonical 76-aa ATG (686928, AAAATTGA@-70 → 16/16), and updated hairpins to 15–19 bp everywhere.", "Resolved"),
-    (14, "baculo_r54k_gc3.json codon offset & 76-aa tree bootstrap",
-     "YP_008992217.1 (C. murinana NPV) has a 16-aa N-terminal leader causing pilot script to read GTG instead of codon 54; 76-aa gene tree has median UFBoot 58.5%.",
-     "Aligned past leader (codon 54 = AAA, 10/10 AAA, true GC3 = 53.95%, mean 43.4% vs 42.1%, MW p = 0.759); anchored ≥ 6 independent R54K origins to taxonomy + supported nodes (Grp I 94%, Grp II Ep+Eran 79%).", "Resolved"),
-    (15, "Full-text Prior-Art Boundary sweep & live citation title-keyword verification",
-     "Pilot checked PubMed titles/abstracts only, missing 2022–2026 giant-virus Ub papers; early BFVD ref #50 had a swapped PMID.",
-     "Audited full-text XML of all 5 works (0 prior mentions of giant-virus ΔGG effectors, MEL_221c, Ac-Ser2, or stress-pleiotropy relaxation); fixed BFVD to PMID:39574394, added mandatory title-keyword checks to verify_references.py (51/51 live PASS), and updated #46 (4II2 2.2 Å / 4II3 2.9 Å).", "Resolved"),
-    (16, "Open-access caveats (Padhy 2023, Mavor 2018) & Asgard / Mimiviridae nuances",
-     "Padhy 2023 Table S1 & Mavor 2018 matrices are not in open APIs; Asgard shows weak core correlation on all 75 sites; Mimiviridae crown UBD vs E1 is null (p = 1.00).",
-     "Preserved all explicitly in README.md Remaining Open Caveats and honest-null reporting; never overstated or bypassed access controls.", "Caveat"),
-    (17, "Visual, structural-label & typographical audit on publication figures",
-     "Visual and blind reviews caught Fig 3f rotamer mismatch, Fig 3c R74* leader crossing I44, Fig 3a/3e label precision, Fig 4a cumulative-vs-instantaneous median labels, Fig 4c Ac-Ser2 drawn on DNA backbone and 13/14 clades → genomes, and Fig 2d missing Pandoraviridae (G76D).",
-     "Fixed every visual and data defect (0 leader crossings in Fig 3c, matched 5V1Y SASA in Fig 3f, Ac-Ser2 moved to N-terminal protein PTM callout off DNA track in Fig 4c, Pandoraviridae G76D & Mimiviridae GG+ added in Fig 2d), verified >= 9.0 pt (0 violations), and visually inspected all 4 PNGs.", "Resolved"),
+    (13, "Mimiviridae ΔGG / CroV mirror deduplication, PZ157489.1 start codon, and 15-19 bp hairpins",
+     "expanded_nonmars_and_arctic_dgg_genomics.csv had 4 exact RefSeq/GenBank mirror pairs, listed PZ157489.1 at automated 98-aa TTG start bisecting AAAA|TTGA, and quoted 15-18 bp hairpins despite two 19 bp stems.",
+     "Deduplicated 4 mirrors (16 distinct Mimiviridae ΔGG genomes, 14 unique canonical 76-aa CDS; 3 distinct ΔG76 monomers), live-verified PZ157489.1 via NCBI efetch and re-anchored to canonical 76-aa ATG (686928, AAAATTGA@-70 → 16/16), and updated hairpins to 15-19 bp everywhere.", "Resolved"),
+    (14, "baculo_r54k_gc3.json codon offset and 76-aa tree bootstrap",
+     "YP_008992217.1 (C. murinana NPV) has a 16-aa N-terminal leader that made the pilot script read GTG instead of codon 54; 76-aa gene tree has median UFBoot 58.5%.",
+     "Aligned past leader (codon 54 = AAA, 10/10 AAA, true GC3 = 53.95%, mean 43.4% vs 42.1%, MW p = 0.759); anchored ≥ 6 independent R54K origins to taxonomy and supported nodes (Grp I 94%, Grp II Ep+Eran 79%).", "Resolved"),
+    (15, "Full-text prior-art sweep and live citation title-keyword verification",
+     "Pilot checked PubMed titles and abstracts only, missing 2022-2026 giant-virus Ub papers; early BFVD ref #50 had a swapped PMID.",
+     "Audited full-text XML of all 5 works (0 prior mentions of giant-virus ΔGG effectors, MEL_221c, Ac-Ser2, or stress-pleiotropy relaxation); fixed BFVD to PMID 39574394, added mandatory title-keyword checks to verify_references.py (51/51 live PASS), and updated #46 (4II2 2.2 Å / 4II3 2.9 Å).", "Resolved"),
+    (16, "Open-access caveats (Padhy 2023, Mavor 2018) and Asgard / Mimiviridae nuances",
+     "Padhy 2023 Table S1 and Mavor 2018 matrices are not in open APIs; Asgard shows weak core correlation on all 75 sites; Mimiviridae crown UBD vs E1 is null (p = 1.00).",
+     "Documented in README.md Open caveats and honest-null reporting; publisher-gated tables were left out of quantitative merges.", "Caveat"),
+    (17, "Visual, structural-label, and typographical audit on publication figures",
+     "Visual and blind reviews caught Fig 3f rotamer mismatch, Fig 3c R74* leader crossing I44, Fig 3a/3e label precision, Fig 4a cumulative-vs-instantaneous median labels, Fig 4c Ac-Ser2 on DNA backbone and 13/14 clades vs genomes, and Fig 2d missing Pandoraviridae (G76D).",
+     "Fixed every visual and data defect (0 leader crossings in Fig 3c, matched 5V1Y SASA in Fig 3f, Ac-Ser2 moved to N-terminal protein PTM callout off DNA track in Fig 4c, Pandoraviridae G76D and Mimiviridae GG+ added in Fig 2d), verified >= 9.0 pt (0 violations), and visually inspected all 4 PNGs.", "Resolved"),
 ]
 
 RETIRED_VS_LOCKED = [
-    ("Pilot genome census: \"0 DUBs in 8/8 Marseilleviridae\"",
-     "0 E1, 0 E2, 0 sequence-canonical DUBs (UniProt InterPro) + 1 AF3-validated virion-core DUB (MEL_206, Cys304, 26.2 copies; conserved 13/14 clades 15–21 ORFs from ΔGG)."),
-    ("Draft omics: \"2 virion-packaged DUBs (MEL_206 and MEL_275 OTUD2-like)\"",
+    ("Pilot genome census (\"0 DUBs in 8/8 Marseilleviridae\")",
+     "0 E1, 0 E2, 0 sequence-canonical DUBs (UniProt InterPro) plus 1 AF3-validated virion-core DUB (MEL_206, Cys304, 26.2 copies; conserved in 13/14 genomes 15-21 ORFs from ΔGG)."),
+    ("Draft omics (\"2 virion-packaged DUBs, MEL_206 and MEL_275 OTUD2-like\")",
      "1 confirmed structural virion DUB (MEL_206 only). MEL_275 (MAR_ORF306) is the ~1,000-aa early transcription factor large subunit (dropped as a DUB)."),
-    ("Pilot stop-codon sample: \"7 audited Marseilleviridae RefSeq genomes\"",
-     "33 / 33 (100%) distinct NCBI Marseilleviridae genomes (incl. rescued Melbournevirus MEL_221c + 3 unannotated ORFs + 3 Arctic genomes): 24 TAA, 8 TAG, 1 TGA, 0/33 vestigial GG."),
+    ("Pilot stop-codon sample (\"7 audited Marseilleviridae RefSeq genomes\")",
+     "33 / 33 (100%) distinct NCBI Marseilleviridae genomes (incl. rescued Melbournevirus MEL_221c, 3 unannotated ORFs, and 3 Arctic genomes), with 24 TAA, 8 TAG, 1 TGA, and 0/33 vestigial GG."),
     ("Pilot post-hoc Fisher (excl. Q49, incl. 1P3Q ASU artifacts) as sole headline",
-     "Lead with pre-registered bio-clean UBD15_bio (incl. Q49) vs E1excl8 exact IQ-TREE MG+FQ codon LRT on 24 CDS (1-df p = 4.80×10⁻⁴, 2-df p = 7.01×10⁻⁴), then UBD14_bio excl. Q49 (0N/89S, p = 2.11×10⁻⁹) & Lys7 (p = 5.94×10⁻⁷)."),
+     "Lead with pre-registered bio-clean UBD15_bio (incl. Q49) vs E1excl8 exact IQ-TREE MG+FQ codon LRT on 24 CDS (1-df p = 4.80×10⁻⁴, 2-df p = 7.01×10⁻⁴), then UBD14_bio excl. Q49 (0N/89S, p = 2.11×10⁻⁹) and Lys7 (p = 5.94×10⁻⁷)."),
     ("Draft finite Q49 ML ω quote on 1-site partition (S = 0)",
      "Unbounded 1-site ML ceiling (4N / 0S across 3 parallel Q49S gains; relaxed/neutral)."),
     ("Draft D2XAP7 (Marseillevirus T19) mutation label with +1 N-term shift",
-     "Verified D2XAP7 = D32E / K33R / P37F (WT D39); 5V1Y RMSD = 0.42–0.45 Å (chD) / 0.68–0.69 Å (chC), 0 clashes < 2.5 Å."),
-    ("Pilot Mimiviridae Met1 denominator (43%), broken Chlorella ID, & C. murinana codon offset",
+     "Verified D2XAP7 = D32E / K33R / P37F (WT D39); 5V1Y RMSD = 0.42-0.45 Å (chD) / 0.68-0.69 Å (chC), 0 clashes < 2.5 Å."),
+    ("Pilot Mimiviridae Met1 denominator (43%), broken Chlorella ID, and C. murinana codon offset",
      "Excluded 112-aa UBL Yasminevirus (3/4 = 75% true ΔGG extend Met1; MS/MS Ac-Ser2 proven); live-verified Chlorella E1Z5I7 (P19S, S57A); fixed C. murinana NPV to AAA (10/10 AAA, α-Bac GC3 43.4% vs 42.1%)."),
-    ("Overstated \"DMSO beats all stresses on every metric\" & \"Asgard null on all 75\"",
-     "No stress adds significant surface constraint |DMSO+RSA (hits4 p = 0.201–0.891, no-Yasmine p = 0.154–0.580, exact df = 30); Asgard is strictly null on all 5 Mavor conditions on strictly conserved eukaryotic surface sites (n=34, p ≥ 0.39) with weak core-stability signal on all 75."),
-    ("Draft 19 Mimiviridae ΔGG / 4 ΔG76 (RefSeq mirrors), 15–18 bp hairpins & 4II3 2.20 Å",
-     "Deduplicated to 16 distinct Mimiviridae ΔGG genomes (14 unique CDS; PZ157489.1 re-anchored to canonical 76-aa ATG with AAAATTGA@-70; 15–19 bp hairpins), 3 distinct ΔG76 monomers, and PDB 4II3 = 2.90 Å (4II2 = 2.20 Å)."),
+    ("Overstated \"DMSO beats all stresses on every metric\" and \"Asgard null on all 75\"",
+     "No stress adds significant surface constraint |DMSO+RSA (hits4 p = 0.201-0.891, no-Yasmine p = 0.154-0.580, exact df = 30); Asgard is strictly null on all 5 Mavor conditions on strictly conserved eukaryotic surface sites (n=34, p ≥ 0.39) with weak core-stability signal on all 75."),
+    ("Draft 19 Mimiviridae ΔGG / 4 ΔG76 (RefSeq mirrors), 15-18 bp hairpins, and 4II3 2.20 Å",
+     "Deduplicated to 16 distinct Mimiviridae ΔGG genomes (14 unique CDS; PZ157489.1 re-anchored to canonical 76-aa ATG with AAAATTGA@-70; 15-19 bp hairpins), 3 distinct ΔG76 monomers, and PDB 4II3 = 2.90 Å (4II2 = 2.20 Å)."),
 ]
 
 PRIOR_ART_ROWS = [
-    ("Guarino 1990; Haas 1996; Reilly & Guarino 1996", "Single-virus baculovirus (AcMNPV) v-Ub discovery, altered degradation & budded-virion role", "Single viral clade; no pan-virome comparison, DMS mapping, or giant-virus ΔGG effectors"),
+    ("Guarino 1990; Haas 1996; Reilly & Guarino 1996", "Single-virus baculovirus (AcMNPV) v-Ub discovery, altered degradation, and budded-virion role", "Single viral clade; no pan-virome comparison, DMS mapping, or giant-virus ΔGG effectors"),
     ("Tautz et al. 1993", "Pestivirus (RNA virus) ubiquitin insertion for polyprotein cleavage", "Single RNA genus; GG+ cleavage signal only"),
-    ("Negi et al. 2020 (PDB 6KNA) & Phale et al. 2026 (PDB 9WG9)", "AcMNPV R54K builds host-DUB-resistant K54 poly-Ub chains; 2.1 Å USP2–AcMNPV X-ray structure", "Single baculovirus; did not map ≥ 6 parallel R54K origins across 5 families, AT-bias control, or ΔΔG stability"),
-    ("Roscoe 2013/2014; Mavor 2016/2018; Padhy 2023; Tsuboyama 2023", "Yeast whole-cell, E1, 5-stress, dominant-negative DMS & mega-scale 1UBQ ΔΔG landscapes", "Cellular yeast/biophysical landscapes; never overlaid against pan-virome v-Ub capture or Asgard archaea"),
-    ("Nunoura 2011; Spang 2015; Zaremba-Niedzwiedzka 2017; Hatano 2022", "Pre-LECA Asgard archaeal ubiquitin–ESCRT evolutionary origins", "Did not test Asgard vs eukaryotic multi-stress DMS or viral relaxed-constraint regimes"),
-    ("Boyer 2009; Burroughs 2012; Philippe 2013; Glassman 2026", "Giant-virus F-box/Ub-system expansions & virome-wide viral E3 ligases", "Enzymes/E3 adaptors & Pandoravirus F-box catalogs; no conjugation-incompetent ΔGG Ub effector mechanism"),
-    ("Xia et al. 2022 (PMID:35762756)", "Megavirus baoshan F-box SCF hijacking & noted high viral Ub expression", "Missed ΔGG75–76 truncation, Ac-Ser2 M1-blocking, and conjugation-incompetent effector architecture"),
-    ("Thomy et al. 2024 (PMID:39464202)", "Florenciella virus SA2 eL40 discovery & 35% GVMAG Ub census", "Missed that FloV-SA2's own Ub (XDO02293.1) is conjugation-incompetent ΔGG"),
-    ("Karki & Aylward 2025 (PMID:39932282)", "Phylogenomics of giant-virus ubiquitin-protease enzymes (Ulp1, E1, DUBs, U-box)", "Enzymes only; zero analysis of ubiquitin monomers, conjugation-incompetent ΔGG effectors, codon LRTs, or yeast DMS"),
-    ("Rodrigues 2020; Fabre 2017; Bessenay 2024; Alempic 2024; Mühlberg 2026 (PMID:42443172)", "Primary giant-virus RNA-seq & virion LC-MS/MS archives; Mühlberg 2026 structurally discovered core DUB MEL_206", "0 mentions of MEL_221c in Mühlberg 2026 main text (PMC13365592); zero recognition of ΔGG truncation, Ac-Ser2 M1-blocking, or purifying-selected UBD/Rpn13-binding interface"),
+    ("Negi et al. 2020 (PDB 6KNA) & Phale et al. 2026 (PDB 9WG9)", "AcMNPV R54K builds host-DUB-resistant K54 poly-Ub chains; 2.1 Å USP2-AcMNPV X-ray structure", "Single baculovirus; did not map ≥ 6 parallel R54K origins across 5 families, AT-bias control, or ΔΔG stability"),
+    ("Roscoe 2013/2014; Mavor 2016/2018; Padhy 2023; Tsuboyama 2023", "Yeast whole-cell, E1, 5-stress, dominant-negative DMS, and mega-scale 1UBQ ΔΔG datasets", "Cellular yeast and biophysical datasets; never overlaid against pan-virome v-Ub capture or Asgard archaea"),
+    ("Nunoura 2011; Spang 2015; Zaremba-Niedzwiedzka 2017; Hatano 2022", "Pre-LECA Asgard archaeal ubiquitin-ESCRT evolutionary origins", "Did not test Asgard vs eukaryotic multi-stress DMS or viral relaxed-constraint regimes"),
+    ("Boyer 2009; Burroughs 2012; Philippe 2013; Glassman 2026", "Giant-virus F-box/Ub-system expansions and virome-wide viral E3 ligases", "Enzymes, E3 adaptors, and Pandoravirus F-box catalogs; no conjugation-incompetent ΔGG Ub effector mechanism"),
+    ("Xia et al. 2022 (PMID 35762756)", "Megavirus baoshan F-box SCF hijacking and high viral Ub expression", "Missed ΔGG75-76 truncation, Ac-Ser2 M1-blocking, and conjugation-incompetent effector architecture"),
+    ("Thomy et al. 2024 (PMID 39464202)", "Florenciella virus SA2 eL40 discovery and 35% GVMAG Ub census", "Missed that FloV-SA2's own Ub (XDO02293.1) is conjugation-incompetent ΔGG"),
+    ("Karki & Aylward 2025 (PMID 39932282)", "Phylogenomics of giant-virus ubiquitin-protease enzymes (Ulp1, E1, DUBs, U-box)", "Enzymes only; zero analysis of ubiquitin monomers, conjugation-incompetent ΔGG effectors, codon LRTs, or yeast DMS"),
+    ("Rodrigues 2020; Fabre 2017; Bessenay 2024; Alempic 2024; Mühlberg 2026 (PMID 42443172)", "Primary giant-virus RNA-seq and virion LC-MS/MS archives; Mühlberg 2026 structurally identified core DUB MEL_206", "0 mentions of MEL_221c in Mühlberg 2026 main text (PMC13365592); zero recognition of ΔGG truncation, Ac-Ser2 M1-blocking, or purifying-selected UBD/Rpn13-binding interface"),
 ]
 
 
@@ -585,7 +585,7 @@ def render_html(payload):
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Conjecture #01 — Interactive Data &amp; Figure Supplement</title>
+<title>Relaxed surface constraint in viral ubiquitins and convergent giant-virus &Delta;GG effectors &middot; Conjecture 01</title>
 <style>
 :root {{
   --paper: #ffffff;
@@ -1766,10 +1766,10 @@ table.booktabs.compact tbody td {{
 <header class="masthead">
   <div class="container">
     <div class="masthead-inner">
-      <div class="masthead-kicker">Virology Conjectures &middot; Conjecture 01 &middot; Commit {commit_hash_upper} &middot; main</div>
-      <h1 class="masthead-title">Selective Relaxation of Stress-Dependent Surface Constraint in Viral Ubiquitins and Convergent Conjugation-Incompetent Giant-Virus &Delta;GG Effectors</h1>
+      <div class="masthead-kicker">Conjecture 01 &middot; Virology Conjectures &middot; Commit {commit_hash_upper} &middot; main</div>
+      <h1 class="masthead-title">Relaxed surface constraint in viral ubiquitins and convergent giant-virus &Delta;GG effectors</h1>
       <div class="masthead-meta">
-        <span>Confidence: <span class="conf-hi">High</span> (comparative &amp; omics) &middot; <span class="conf-mod">Moderate</span> (mechanism; requires wet-lab testing)</span>
+        <span>Confidence <span class="conf-hi">High</span> (comparative &amp; omics) &middot; <span class="conf-mod">Moderate</span> (mechanism, requires wet-lab testing)</span>
         <span class="meta-sep">&middot;</span>
         <span>51 live-verified references</span>
         <span class="meta-sep">&middot;</span>
@@ -1791,7 +1791,7 @@ table.booktabs.compact tbody td {{
       <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-refs">References (51)</button>
     </div>
     <div class="nav-utils">
-      <input type="text" id="quickJump" class="nav-jump" placeholder="Jump: Q49, R54" aria-label="Jump to ubiquitin residue" />
+      <input type="text" id="quickJump" class="nav-jump" placeholder="Jump (Q49, R54)" aria-label="Jump to ubiquitin residue" />
       <button type="button" id="notesBtn" class="nav-notes-btn">Notes<span id="notesDot" class="notes-dot" aria-hidden="true"></span></button>
     </div>
   </div>
@@ -1825,7 +1825,7 @@ table.booktabs.compact tbody td {{
       <div>
         <div class="metric-val">4.80&times;10<sup>&minus;4</sup></div>
         <div class="metric-lbl">Bio-Clean UBD15 LRT</div>
-        <div class="metric-sub">NonIf: UBD .134 &middot; E1 .034</div>
+        <div class="metric-sub">NonIf UBD .134 &middot; E1 .034</div>
       </div>
       <div>
         <div class="metric-val">51 / 51</div>
@@ -1836,14 +1836,14 @@ table.booktabs.compact tbody td {{
 
     <div class="cols-2 prose">
       <div>
-        <h3>Core Falsifiable Claim</h3>
-        <p>Independently captured virus-encoded ubiquitins (v-Ub) across eukaryotic dsDNA and RNA viruses preserve core folding stability (Tsuboyama et al. 2023 &Delta;&Delta;G) and baseline conjugation constraints (Mavor et al. 2016 Tier 3), yet undergo <strong>selective relaxation of purifying constraint specifically at stress-only surface pleiotropy sites (Tier 2)</strong>.</p>
-        <p>In amoeba- and protist-infecting giant viruses across <strong>three independent families</strong> (<em>Marseilleviridae</em>, <em>Mimiviridae</em>, <em>Mesomimiviridae</em>), viral ubiquitins exhibit convergent C-terminal truncation of Gly75&ndash;Gly76 (&Delta;GG) to encode <strong>actively transcribed, virion-packaged, purifying-selected conjugation-incompetent effectors</strong> preserving the Ile44/UBD-binding surface and all 7 internal lysines while blocking linear Met1 chains via Ac-Ser2 and focally relaxing E1-exclusive contacts such as Q49S &mdash; a <strong>candidate local UBD/<code>MEL_206</code>-DUB/ESCRT-autophagy/Rpn13 competitive inhibitor and/or internal-lysine polyubiquitin-acceptor substrate</strong>.</p>
+        <h3>Core claim</h3>
+        <p>Virus-encoded ubiquitins (v-Ub) captured independently across eukaryotic dsDNA and RNA viruses preserve core folding stability (Tsuboyama et al. 2023 &Delta;&Delta;G) and baseline conjugation constraints (Mavor et al. 2016 Tier 3), yet show <strong>relaxed purifying constraint specifically at stress-only surface sites (Tier 2)</strong>.</p>
+        <p>In amoeba- and protist-infecting giant viruses across <strong>three separate families</strong> (<em>Marseilleviridae</em>, <em>Mimiviridae</em>, and <em>Mesomimiviridae</em>), viral ubiquitins repeatedly lost Gly75-Gly76 (&Delta;GG) to encode <strong>transcribed, virion-packaged, purifying-selected conjugation-incompetent proteins</strong>. They preserve the Ile44/UBD-binding surface and all 7 internal lysines, block linear Met1 chains via Ac-Ser2, and focally relax E1-exclusive contacts such as Q49S. We hypothesize that these &Delta;GG proteins function as <strong>local UBD, <code>MEL_206</code>-DUB, ESCRT/autophagy, or Rpn13 competitive inhibitors and/or internal-lysine polyubiquitin-acceptor substrates</strong>.</p>
       </div>
       <div>
-        <h3>Significance &amp; Novelty Boundary</h3>
-        <p>Resolves the Roscoe et al. (2013) / Mavor et al. (2016) discrepancy between eukaryotic ubiquitin&rsquo;s extreme sequence conservation and its mutational tolerance under standard laboratory growth using natural horizontal gene transfers as a multi-replicated evolutionary experiment: <strong>multi-stress interaction pleiotropy</strong> &mdash; independent of thermodynamic folding stability (<code>hits4</code> |RSA+&Delta;&Delta;G <em>r</em> = +0.740, <em>p</em> = 6.89&times;10<sup>&minus;6</sup>, exact df = <em>n</em> &minus; 2 &minus; <em>k</em>) &mdash; constrains eukaryotic ubiquitin surface residues.</p>
-        <p>Simultaneously uncovers an unrecognized family-wide class of virion-delivered conjugation-incompetent &Delta;GG effectors (33/33 <em>Marseilleviridae</em>; 16 distinct <em>Mimiviridae</em>; FloV-SA2) naturally paralleling engineered non-conjugatable Ub&Delta;GG/UbV inhibitors by ~10<sup>8</sup> years. Live PMC full-text sweeps confirm 0 prior recognition of giant-virus &Delta;GG truncation or non-conjugatable effectors in Xia et al. (2022), Thomy et al. (2024), Karki &amp; Aylward (2025), or M&uuml;hlberg et al. (2026) (0 main-text hits for <code>MEL_221c</code>).</p>
+        <h3>Why it matters and prior-art boundary</h3>
+        <p>Eukaryotic ubiquitin is 96-100% conserved across >1.5 billion years despite yeast deep mutational scans (Roscoe et al. 2013; Mavor et al. 2016) showing dozens of invariant surface residues tolerate mutation during normal growth and show fitness defects only under chemical stress. Pan-virome horizontal captures test this directly in nature, showing that <strong>multi-stress interaction pleiotropy</strong>, independent of folding stability (<code>hits4</code> |RSA+&Delta;&Delta;G <em>r</em> = +0.740, <em>p</em> = 6.89&times;10<sup>&minus;6</sup>, exact df = <em>n</em> &minus; 2 &minus; <em>k</em>), constrains the eukaryotic ubiquitin surface.</p>
+        <p>The comparative scan also identifies a family-wide group of virion-packaged conjugation-incompetent &Delta;GG proteins (33/33 <em>Marseilleviridae</em>, 16 distinct <em>Mimiviridae</em>, and FloV-SA2) that mirror engineered non-conjugatable Ub&Delta;GG/UbV variants through natural selection. Full-text PMC audits confirm 0 prior recognition of giant-virus &Delta;GG truncation or non-conjugatable ubiquitin effectors in Xia et al. (2022), Thomy et al. (2024), Karki &amp; Aylward (2025), or M&uuml;hlberg et al. (2026) (0 main-text hits for <code>MEL_221c</code>).</p>
       </div>
     </div>
 
@@ -1863,31 +1863,31 @@ table.booktabs.compact tbody td {{
           </thead>
           <tbody>
             <tr>
-              <td><strong style="font-weight:600;color:var(--ink)">1. Selective relaxation of stress-sensitive surface constraint (independent of folding &Delta;&Delta;G)</strong></td>
+              <td><strong style="font-weight:600;color:var(--ink)">1. Relaxed purifying constraint at stress-only surface sites (independent of folding &Delta;&Delta;G)</strong></td>
               <td id="confBadge1"><span class="rating rating-high">High</span></td>
-              <td>Holds across independent viral clades (<code>hits4</code> Tier 2 vs Tier 3 MW <em>p</em> = 0.0002, 13/13 cutoffs), survives removing single outlier <em>Yasminevirus</em> <code>A0A5K0UAC6</code> (0.67 vs 0.00, <em>p</em> = 0.0028; 13/13 cutoffs), and dissociates cleanly from folding &Delta;&Delta;G (&Delta;&Delta;G|RSA <em>r</em> = &minus;0.065, <em>p</em> = 0.736; Roscoe Growth |RSA+&Delta;&Delta;G <em>r</em> = +0.740, <em>p</em> = 6.89&times;10<sup>&minus;6</sup>).</td>
+              <td>Holds across independent viral clades (<code>hits4</code> Tier 2 vs Tier 3 MW <em>p</em> = 0.0002, 13/13 cutoffs), survives removing single outlier <em>Yasminevirus</em> <code>A0A5K0UAC6</code> (0.67 vs 0.00, <em>p</em> = 0.0028; 13/13 cutoffs), and dissociates from folding &Delta;&Delta;G (&Delta;&Delta;G|RSA <em>r</em> = &minus;0.065, <em>p</em> = 0.736; Roscoe Growth |RSA+&Delta;&Delta;G <em>r</em> = +0.740, <em>p</em> = 6.89&times;10<sup>&minus;6</sup>).</td>
             </tr>
             <tr>
-              <td><strong style="font-weight:600;color:var(--ink)">2. Convergent, actively expressed, virion-packaged, purifying-selected giant-virus &Delta;GG ubiquitins</strong></td>
+              <td><strong style="font-weight:600;color:var(--ink)">2. Convergent, transcribed, virion-packaged, purifying-selected giant-virus &Delta;GG ubiquitins</strong></td>
               <td id="confBadge2"><span class="rating rating-high">High</span></td>
-              <td>Conserved across 33/33 <em>Marseilleviridae</em>, 16 distinct <em>Mimiviridae</em> (14 unique CDS), and <em>Mesomimiviridae</em> FloV-SA2, transcribed and virion-packaged across 4 independent LC-MS/MS studies (with Ac-Ser2 confirmed in <code>mg507</code>/<code>ma434</code>), under strong gene-wide purifying selection (&omega; = 0.047) with focal E1-face relaxation (<code>E1excl8</code> vs <code>NonIfSurf</code> <em>p</em> = 0.034).</td>
+              <td>Retained across 33/33 <em>Marseilleviridae</em>, 16 distinct <em>Mimiviridae</em> (14 unique CDS), and <em>Mesomimiviridae</em> FloV-SA2, transcribed and virion-packaged across 4 independent LC-MS/MS studies (with Ac-Ser2 confirmed in <code>mg507</code> and <code>ma434</code>), under strong gene-wide purifying selection (&omega; = 0.047) with focal E1-face relaxation (<code>E1excl8</code> vs <code>NonIfSurf</code> <em>p</em> = 0.034).</td>
             </tr>
             <tr>
               <td><strong style="font-weight:600;color:var(--ink)">3. Specific biochemical mechanism (local UBD / MEL_206-DUB / Rpn13 / ESCRT competitive inhibitor and/or poly-Ub acceptor)</strong></td>
               <td id="confBadge3"><span class="rating rating-mod">Moderate</span><span class="rating-sub">requires wet-lab testing</span></td>
-              <td>Structurally compatible with clash-free Ile44-patch engagement (0.42&ndash;0.45 &Aring; vs 5V1Y) and unobstructed K63/K11/K33/K29 accessibility, but sequence conservation cannot uniquely pinpoint Rpn13 (<code>UBD15_bio</code> vs <code>NonIfSurf</code> <em>p</em> = 0.134, shared Ile44 surface), virion K48 di-Gly is host-identical, and <code>MEL_221c</code> stoichiometry (12.3 copies/virion, Late) vs <em>Megavirus</em> <code>mchi_501</code> (top-1%, Early-Intermediate) requires wet-lab resolution.</td>
+              <td>Structurally compatible with clash-free Ile44-patch binding (0.42-0.45 &Aring; vs 5V1Y) and unobstructed K63/K11/K33/K29 accessibility, but sequence conservation alone cannot pinpoint Rpn13 (<code>UBD15_bio</code> vs <code>NonIfSurf</code> <em>p</em> = 0.134, shared Ile44 surface), virion K48 di-Gly is host-identical, and <code>MEL_221c</code> stoichiometry (12.3 copies/virion, Late) vs <em>Megavirus</em> <code>mchi_501</code> (top-1%, Early-Intermediate) requires wet-lab resolution.</td>
             </tr>
           </tbody>
         </table>
       </div>
       <div class="stress-row no-print">
-        <div class="stress-label">Empirical-control &amp; assumption stress-tests (toggle to inspect sensitivity):</div>
+        <div class="stress-label">Empirical-control and assumption stress-tests (toggle to inspect sensitivity)</div>
         <div class="stress-chips" id="assumpChips">
-          <button type="button" class="ctl-btn" data-c1="High" data-c2="High" data-c3="Moderate" data-desc="<strong>no-Yasminevirus sensitivity (A0A5K0UAC6 removed):</strong> Claim 1 remains <strong>High</strong> &mdash; Tier 2 vs Tier 3 stays significant (0.67 vs 0.00, MW p = 0.0028; 13/13 cutoffs; 3/6 sites D32, G35, A46), Tier 1 vs Tier 3 = 0.73 vs 0.00 (p = 9.04&times;10<sup>&minus;4</sup>), and Roscoe Growth |RSA+&Delta;&Delta;G = +0.565 (p = 1.74&times;10<sup>&minus;3</sup>).">Remove Yasminevirus outlier (A0A5K0UAC6)</button>
-          <button type="button" class="ctl-btn" data-c1="High" data-c2="High" data-c3="Moderate" data-desc="<strong>Non-interface surface control (UBD15_bio vs NonIfSurf p = 0.134):</strong> Claim 2 remains <strong>High</strong> (gene-wide &omega; = 0.047 + focal E1excl8 relaxation vs NonIfSurf p = 0.034), while Claim 3 stays bounded at <strong>Moderate (requires wet-lab testing)</strong> because I44-patch conservation is shared across Rpn13, UBDs, MEL_206 DUB, and ESCRT/autophagy receptors.">UBD15_bio vs NonIfSurf null (p = 0.134)</button>
-          <button type="button" class="ctl-btn" data-c1="High" data-c2="High" data-c3="Moderate" data-desc="<strong>K48 di-Gly host identity:</strong> LIFAGK[+114]QLEDGR is 100% identical to host A. castellanii Ub (P49633). Treating it strictly as host-chain signal leaves Claim 2 <strong>High</strong> and 7-Lys codon LRT (p = 5.94&times;10<sup>&minus;7</sup>) intact, while keeping Claim 3 at <strong>Moderate (requires wet-lab testing)</strong> until virus-unique di-Gly MS/MS is run.">Treat K48 di-Gly as 100% host-derived</button>
-          <button type="button" class="ctl-btn" data-c1="High" data-c2="High" data-c3="Moderate" data-desc="<strong>Stoichiometry &amp; timing contrast:</strong> MEL_221c (~12.3 copies/virion, Late peaking at 10 h) cannot bulk-titrate cytoplasmic proteasomes at entry, favoring a local viral-factory/core or compartment-restricted role in Marseilleviridae versus top-1% Early-Intermediate Megavirus mchi_501 (Claim 3: <strong>Moderate &mdash; requires wet-lab testing</strong>).">MEL_221c stoichiometry (12.3 copies, Late)</button>
-          <button type="button" class="ctl-btn" data-c1="High" data-c2="High" data-c3="High" data-desc="<strong>Hypothetical Wet-Lab Test #1 confirmation:</strong> Recombinant V9SDB1 binds candidate I44 partner(s) at low-&mu;M Kd (I44A abolishes), shows 0% E1 charging, and accepts host poly-Ub chains on K63/K11/K33/K48 in vitro &rarr; elevates Claim 3 from <strong>Moderate</strong> to <strong>High</strong>.">If Wet-Lab Test #1 confirms partner &amp; acceptor</button>
+          <button type="button" class="ctl-btn" data-c1="High" data-c2="High" data-c3="Moderate" data-desc="<strong>no-Yasminevirus sensitivity (A0A5K0UAC6 removed).</strong> Claim 1 stays <strong>High</strong>. Tier 2 vs Tier 3 remains significant (0.67 vs 0.00, MW p = 0.0028; 13/13 cutoffs; 3/6 sites D32, G35, A46), Tier 1 vs Tier 3 = 0.73 vs 0.00 (p = 9.04&times;10<sup>&minus;4</sup>), and Roscoe Growth |RSA+&Delta;&Delta;G = +0.565 (p = 1.74&times;10<sup>&minus;3</sup>).">Remove Yasminevirus outlier (A0A5K0UAC6)</button>
+          <button type="button" class="ctl-btn" data-c1="High" data-c2="High" data-c3="Moderate" data-desc="<strong>Non-interface surface control (UBD15_bio vs NonIfSurf p = 0.134).</strong> Claim 2 stays <strong>High</strong> (gene-wide &omega; = 0.047 plus focal E1excl8 relaxation vs NonIfSurf p = 0.034), while Claim 3 stays bounded at <strong>Moderate (requires wet-lab testing)</strong> because I44-patch conservation is shared across Rpn13, UBDs, MEL_206 DUB, and ESCRT/autophagy receptors.">UBD15_bio vs NonIfSurf null (p = 0.134)</button>
+          <button type="button" class="ctl-btn" data-c1="High" data-c2="High" data-c3="Moderate" data-desc="<strong>K48 di-Gly host identity.</strong> LIFAGK[+114]QLEDGR is 100% identical to host A. castellanii Ub (P49633). Treating it strictly as host-chain signal leaves Claim 2 <strong>High</strong> and the 7-Lys codon LRT (p = 5.94&times;10<sup>&minus;7</sup>) intact, while keeping Claim 3 at <strong>Moderate (requires wet-lab testing)</strong> until virus-unique di-Gly MS/MS is run.">Treat K48 di-Gly as 100% host-derived</button>
+          <button type="button" class="ctl-btn" data-c1="High" data-c2="High" data-c3="Moderate" data-desc="<strong>Stoichiometry and timing contrast.</strong> MEL_221c (~12.3 copies/virion, Late peaking at 10 h) cannot bulk-titrate cytoplasmic proteasomes at entry, consistent with a local viral-factory or core role in Marseilleviridae versus top-1% Early-Intermediate Megavirus mchi_501 (Claim 3 stays <strong>Moderate, requires wet-lab testing</strong>).">MEL_221c stoichiometry (12.3 copies, Late)</button>
+          <button type="button" class="ctl-btn" data-c1="High" data-c2="High" data-c3="High" data-desc="<strong>Hypothetical Wet-Lab Test 1 confirmation.</strong> Recombinant V9SDB1 binds candidate I44 partner(s) at low-&mu;M Kd (I44A abolishes), shows 0% E1 charging, and accepts host poly-Ub chains on K63/K11/K33/K48 in vitro, lifting Claim 3 from <strong>Moderate</strong> to <strong>High</strong>.">If Wet-Lab Test 1 confirms partner &amp; acceptor</button>
         </div>
         <div id="assumpNote" class="ed-note ed-note-ink" style="display:none"></div>
       </div>
@@ -1901,21 +1901,21 @@ table.booktabs.compact tbody td {{
         <table class="booktabs">
           <thead>
             <tr>
-              <th style="width:19%">Test / Control</th>
+              <th style="width:19%">Test or Control</th>
               <th style="width:22%">Primary Source</th>
               <th>Verified Quantitative Result</th>
-              <th style="width:22%">Implication</th>
+              <th style="width:22%">Takeaway</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>Orthology &amp; Host Controls</strong></td><td>151 core (15 clades) / 189 exp v-Ub; 73 euk; 7 host Ubs</td><td>All host&ndash;human diffs (0&ndash;3/76) fall strictly inside 8 excluded polymorphic sites; retired A0A5K0U951 removed; 7 majaniviruses labeled <code>Nimaviridae_endogenous</code></td><td>Rules out UBL &amp; host-polymorphism artifacts</td></tr>
-            <tr><td><strong>Stress-Pleiotropy Tiers</strong></td><td>Roscoe &rsquo;13/&rsquo;14 + Mavor &rsquo;16 5-stress (n=34)</td><td><code>hits4</code> Roscoe Growth |RSA r=+0.749 (p=5.24&times;10<sup>&minus;7</sup>); Tier 2 (Q2,K6,D32,G35,A46,N60) 1.33 vs 0.06 (p=0.0002, <strong>13/13 cutoffs</strong>); <strong>no-Yasmine: 0.67 vs 0.00 (p=0.0028, 3/6 sites)</strong></td><td>Selective relaxation of stress-only surface constraint</td></tr>
-            <tr><td><strong>Stability (&Delta;&Delta;G) Dissociation</strong></td><td>Tsuboyama &rsquo;23 1UBQ (1,349/bg; 1,368 cons.; n=30 surf)</td><td>Consistent <code>hits4</code>: &Delta;&Delta;G|RSA <strong>r=&minus;0.065 (p=0.736 n.s.)</strong>; ctrl RSA+&Delta;&Delta;G: RosGr <strong>r=+0.740 (p=6.89&times;10<sup>&minus;6</sup>)</strong>, DMSO <strong>r=+0.710 (p=2.32&times;10<sup>&minus;5</sup>)</strong>, no-Yasmine r=+0.565 (p=1.74&times;10<sup>&minus;3</sup>)</td><td>Functional pleiotropy, not cryptic folding stability</td></tr>
-            <tr><td><strong>Asgard Pre-LECA Contrast</strong></td><td>28 Asgard Ub (29.3% id, 82.1% GG+)</td><td>Zero corr. with ANY Mavor condition on conserved surf (p &ge; 0.39); all-75 tracks E1 (|RSA r=+0.365, p=1.40&times;10<sup>&minus;3</sup>)</td><td>Pre-LECA Ub predates eukaryotic surface constraint</td></tr>
-            <tr><td><strong>&Delta;GG Retention &amp; Regulation</strong></td><td>33 Marseille + 16 distinct Mimi + FloV-SA2 + 3 &Delta;G76 + 10 Pandora</td><td><strong>33/33</strong> Marseille &Delta;GG (24 TAA/8 TAG/1 TGA, 0 vestigial GG), 24/33 AAATATTT@-33/-34 (OR=20.5); <strong>16/16</strong> Mimi (14 CDS, 16/16 AAAATTGA, <strong>15&ndash;19 bp</strong> hairpins)</td><td>Rules out pseudogenes across 3 giant-virus families</td></tr>
-            <tr class="row-tint"><td><strong>Parametric Codon LRTs</strong></td><td>IQ-TREE 3.0.1 MG+FQ (24 Marseille CDS, 45 br)</td><td><strong>UBD15_bio vs E1excl8: p=4.80&times;10<sup>&minus;4</sup></strong>; UBD14_bio (0N/89S): p=2.11&times;10<sup>&minus;9</sup>; Lys7 vs E1nonLys6: p=5.94&times;10<sup>&minus;7</sup>. Controls: <strong>UBD vs NonIf p=0.134 (n.s.) &middot; E1 vs NonIf p=0.034</strong></td><td>Gene-wide purifying selection + focal E1-face relaxation</td></tr>
-            <tr><td><strong>RNA-seq &amp; Virion LC-MS/MS</strong></td><td>6 primary omics datasets (PRIDE/ENA/PMC)</td><td>MAR_ORF247 #58/457 (5.5&times; cumul.); mchi_501 <strong>#11/1,134 (80&times; cumul.)</strong>; MEL_221c <strong>12.29 copies</strong> + MEL_206 DUB + L8H730 (1/3 XL-MS); mg507 (2) &amp; ma434 (3) <strong>Ac-Ser2</strong> PSMs</td><td>Active expression, virion delivery &amp; M1-chain block</td></tr>
-            <tr><td><strong>3D Atomic Geometry</strong></td><td>21 PISA-audited PDBs (4II3 2.90 &Aring;) + 15 proteins (16 models)</td><td>&Delta;GG pLDDT 96.3&ndash;97.4; Rpn13 5V1Y 0.42&ndash;0.45 &Aring; (0 clashes); R74* stops <strong>8.56 &Aring;</strong> short of ATP &alpha;-P (G76.O 3.12 &Aring; / G76.C 3.67 &Aring;); K63/11/33/29 100% clear</td><td>Structural basis of E1 failure + clash-free UBD engagement</td></tr>
+            <tr><td><strong>Orthology &amp; Host Controls</strong></td><td>151 core (15 clades) / 189 exp v-Ub; 73 euk; 7 host Ubs</td><td>All host-human diffs (0-3/76) fall strictly inside 8 excluded polymorphic sites; retired A0A5K0U951 removed; 7 majaniviruses labeled <code>Nimaviridae_endogenous</code></td><td>Rules out UBL and host-polymorphism artifacts</td></tr>
+            <tr><td><strong>Stress-Pleiotropy Tiers</strong></td><td>Roscoe &rsquo;13/&rsquo;14 + Mavor &rsquo;16 5-stress (n = 34)</td><td><code>hits4</code> Roscoe Growth |RSA r = +0.749 (p = 5.24&times;10<sup>&minus;7</sup>); Tier 2 (Q2, K6, D32, G35, A46, N60) 1.33 vs 0.06 (p = 0.0002, <strong>13/13 cutoffs</strong>); <strong>no-Yasmine 0.67 vs 0.00 (p = 0.0028, 3/6 sites)</strong></td><td>Relaxed purifying constraint at stress-only surface sites</td></tr>
+            <tr><td><strong>Stability (&Delta;&Delta;G) Dissociation</strong></td><td>Tsuboyama &rsquo;23 1UBQ (1,349/bg; 1,368 cons.; n = 30 surf)</td><td>Consistent <code>hits4</code> gives &Delta;&Delta;G|RSA <strong>r = &minus;0.065 (p = 0.736 n.s.)</strong>; controlling RSA+&Delta;&Delta;G gives RosGr <strong>r = +0.740 (p = 6.89&times;10<sup>&minus;6</sup>)</strong>, DMSO <strong>r = +0.710 (p = 2.32&times;10<sup>&minus;5</sup>)</strong>, and no-Yasmine r = +0.565 (p = 1.74&times;10<sup>&minus;3</sup>)</td><td>Functional pleiotropy rather than folding stability</td></tr>
+            <tr><td><strong>Asgard Pre-LECA Contrast</strong></td><td>28 Asgard Ub (29.3% id, 82.1% GG+)</td><td>Zero corr. with any Mavor condition on conserved surf (p &ge; 0.39); all-75 tracks E1 (|RSA r = +0.365, p = 1.40&times;10<sup>&minus;3</sup>)</td><td>Pre-LECA Ub predates eukaryotic surface constraint</td></tr>
+            <tr><td><strong>&Delta;GG Retention &amp; Regulation</strong></td><td>33 Marseille + 16 distinct Mimi + FloV-SA2 + 3 &Delta;G76 + 10 Pandora</td><td><strong>33/33</strong> Marseille &Delta;GG (24 TAA/8 TAG/1 TGA, 0 vestigial GG), 24/33 AAATATTT at -33/-34 (OR = 20.5); <strong>16/16</strong> Mimi (14 CDS, 16/16 AAAATTGA, <strong>15-19 bp</strong> hairpins)</td><td>Rules out pseudogenes across 3 giant-virus families</td></tr>
+            <tr class="row-tint"><td><strong>Parametric Codon LRTs</strong></td><td>IQ-TREE 3.0.1 MG+FQ (24 Marseille CDS, 45 br)</td><td><strong>UBD15_bio vs E1excl8 (p = 4.80&times;10<sup>&minus;4</sup>)</strong>; UBD14_bio (0N/89S, p = 2.11&times;10<sup>&minus;9</sup>); Lys7 vs E1nonLys6 (p = 5.94&times;10<sup>&minus;7</sup>). Controls give <strong>UBD vs NonIf p = 0.134 (n.s.) &middot; E1 vs NonIf p = 0.034</strong></td><td>Gene-wide purifying selection plus focal E1-face relaxation</td></tr>
+            <tr><td><strong>RNA-seq &amp; Virion LC-MS/MS</strong></td><td>6 primary omics datasets (PRIDE/ENA/PMC)</td><td>MAR_ORF247 #58/457 (5.5&times; cumul.); mchi_501 <strong>#11/1,134 (80&times; cumul.)</strong>; MEL_221c <strong>12.29 copies</strong> + MEL_206 DUB + L8H730 (1/3 XL-MS); mg507 (2) &amp; ma434 (3) <strong>Ac-Ser2</strong> PSMs</td><td>Active expression, virion delivery, and M1-chain block</td></tr>
+            <tr><td><strong>3D Atomic Geometry</strong></td><td>21 PISA-audited PDBs (4II3 2.90 &Aring;) + 15 proteins (16 models)</td><td>&Delta;GG pLDDT 96.3-97.4; Rpn13 5V1Y 0.42-0.45 &Aring; (0 clashes); R74* stops <strong>8.56 &Aring;</strong> short of ATP &alpha;-P (G76.O 3.12 &Aring; / G76.C 3.67 &Aring;); K63/11/33/29 100% clear</td><td>Structural basis of E1 failure and clash-free UBD binding</td></tr>
           </tbody>
         </table>
       </div>
@@ -1926,7 +1926,7 @@ table.booktabs.compact tbody td {{
   <section id="tab-explorer" class="tab-panel">
     <div class="sec-header">
       <h2 class="sec-title">76-Residue Ubiquitin, DMS &amp; SLAC Explorer</h2>
-      <p class="sec-sub">Select any residue along the 1&ndash;76 sequence strip or interactive scatter plot to inspect yeast DMS profiles, Tsuboyama &Delta;&Delta;G, 24-CDS SLAC counts, host controls, and PISA-audited 3D heavy-atom distances.</p>
+      <p class="sec-sub">Select any residue along the 1-76 sequence strip or scatter plot to inspect yeast DMS profiles, Tsuboyama &Delta;&Delta;G, 24-CDS SLAC counts, host controls, and PISA-audited 3D heavy-atom distances.</p>
     </div>
 
     <div class="toolbar no-print">
@@ -1941,10 +1941,10 @@ table.booktabs.compact tbody td {{
           <option value="mavor_dmso">Mavor 2016 Baseline DMSO</option>
           <option value="mavor_min_stress">Mavor 2016 Min(4 Stresses)</option>
           <option value="ddg">Tsuboyama 2023 1UBQ Folding &Delta;&Delta;G</option>
-          <option value="h4">Pure GG+ 4-Family Viral Hits (0&ndash;4)</option>
+          <option value="h4">Pure GG+ 4-Family Viral Hits (0-4)</option>
         </select>
       </div>
-      <span class="mono" style="font-size:11.2px;color:var(--ink-3)">Dot marker: canonical Lys (slate) &middot; Arg (vermilion)</span>
+      <span class="mono" style="font-size:11.2px;color:var(--ink-3)">Dot marker indicates canonical Lys (slate) and Arg (vermilion)</span>
     </div>
 
     <div class="seq-grid" id="seqGrid"></div>
@@ -1958,36 +1958,36 @@ table.booktabs.compact tbody td {{
         <div>
           <div class="sub-head" style="margin-bottom:10px">
             <h3 class="sub-title">Site-Level Scatter &amp; Live Partial Spearman</h3>
-            <span class="mono" style="font-size:11.6px;color:var(--ink);font-weight:600" id="scatterStats">r = &mdash;</span>
+            <span class="mono" style="font-size:11.6px;color:var(--ink);font-weight:600" id="scatterStats">r = -</span>
           </div>
           <div class="no-print" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px">
             <select id="scX" class="input-ctl" style="flex:1;min-width:135px;font-size:11.8px;padding:4px 6px" aria-label="Scatter X axis">
-              <option value="dms_growth">X: Roscoe Growth</option>
-              <option value="mavor_dmso">X: Mavor DMSO</option>
-              <option value="mavor_min_stress">X: Mavor Min-Stress</option>
-              <option value="mavor_caf">X: Mavor Caffeine</option>
-              <option value="mavor_dtt">X: Mavor DTT</option>
-              <option value="mavor_hu">X: Mavor HU</option>
-              <option value="mavor_mg132">X: Mavor MG132</option>
-              <option value="dms_e1">X: Roscoe Isol. E1</option>
-              <option value="ddg">X: Tsuboyama &Delta;&Delta;G</option>
-              <option value="rsa">X: 1UBQ RSA</option>
+              <option value="dms_growth">Roscoe Growth (X)</option>
+              <option value="mavor_dmso">Mavor DMSO (X)</option>
+              <option value="mavor_min_stress">Mavor Min-Stress (X)</option>
+              <option value="mavor_caf">Mavor Caffeine (X)</option>
+              <option value="mavor_dtt">Mavor DTT (X)</option>
+              <option value="mavor_hu">Mavor HU (X)</option>
+              <option value="mavor_mg132">Mavor MG132 (X)</option>
+              <option value="dms_e1">Roscoe Isol. E1 (X)</option>
+              <option value="ddg">Tsuboyama &Delta;&Delta;G (X)</option>
+              <option value="rsa">1UBQ RSA (X)</option>
             </select>
             <select id="scY" class="input-ctl" style="flex:1;min-width:140px;font-size:11.8px;padding:4px 6px" aria-label="Scatter Y axis">
-              <option value="h4">Y: GG+ 4-Fam Hits</option>
-              <option value="h4_ny">Y: GG+ (no-Yasmine)</option>
-              <option value="h5">Y: Collapsed 5-Fam</option>
-              <option value="h6">Y: Pilot 6-Fam Hits</option>
-              <option value="div_gg_cw">Y: GG+ Clade-Wtd Div</option>
-              <option value="div_mars">Y: Marseille &Delta;GG Div</option>
-              <option value="m33_n_frac">Y: Marseille N/(N+S)</option>
-              <option value="div_asg">Y: Asgard Archaea Div</option>
+              <option value="h4">GG+ 4-Fam Hits (Y)</option>
+              <option value="h4_ny">GG+ no-Yasmine (Y)</option>
+              <option value="h5">Collapsed 5-Fam (Y)</option>
+              <option value="h6">Pilot 6-Fam Hits (Y)</option>
+              <option value="div_gg_cw">GG+ Clade-Wtd Div (Y)</option>
+              <option value="div_mars">Marseille &Delta;GG Div (Y)</option>
+              <option value="m33_n_frac">Marseille N/(N+S) (Y)</option>
+              <option value="div_asg">Asgard Archaea Div (Y)</option>
             </select>
             <select id="scSub" class="input-ctl" style="min-width:130px;font-size:11.8px;padding:4px 6px" aria-label="Residue subset">
               <option value="surf34">34 Conserved Surf</option>
               <option value="surf30">30 Surf (w/ &Delta;&Delta;G)</option>
               <option value="core">35 Buried Core</option>
-              <option value="all75">All 75 (pos 2&ndash;76)</option>
+              <option value="all75">All 75 (pos 2-76)</option>
             </select>
           </div>
           <div class="svg-plate" id="scatterBox"></div>
@@ -2011,16 +2011,16 @@ table.booktabs.compact tbody td {{
       <div class="cols-2-tight" style="align-items:center">
         <div>
           <div class="slider-row no-print">
-            <label for="cutDmso">Baseline DMSO cutoff (&ge;):</label>
+            <label for="cutDmso">Baseline DMSO cutoff (&ge;)</label>
             <input type="range" id="cutDmso" min="-0.22" max="-0.08" step="0.01" value="-0.15" />
             <span class="mono" id="lblDmso">&minus;0.15</span>
           </div>
           <div class="slider-row no-print">
-            <label for="cutStress">Min-stress cutoff (&lt;):</label>
+            <label for="cutStress">Min-stress cutoff (&lt;)</label>
             <input type="range" id="cutStress" min="-0.30" max="-0.16" step="0.01" value="-0.22" />
             <span class="mono" id="lblStress">&minus;0.22</span>
           </div>
-          <p style="margin:6px 0 0;font-size:12.8px;color:var(--ink-3)">Verified significance across all <strong>13/13</strong> valid 2D threshold pairs (<code>min_stress &lt; DMSO</code>: <code>hits4 p = 5.8&times;10<sup>&minus;5</sup>&ndash;0.0323</code>; <code>no-Yasminevirus p = 0.00027&ndash;0.0073</code>). Adjust sliders to test cutoffs live against primary data.</p>
+          <p style="margin:6px 0 0;font-size:12.8px;color:var(--ink-3)">Verified significance across all <strong>13/13</strong> valid 2D threshold pairs with <code>min_stress &lt; DMSO</code> (<code>hits4 p = 5.8&times;10<sup>&minus;5</sup> to 0.0323</code>; <code>no-Yasminevirus p = 0.00027 to 0.0073</code>). Adjust sliders to test cutoffs live against primary data.</p>
         </div>
         <div id="tierLiveOut" class="tier-readout"></div>
       </div>
@@ -2042,15 +2042,15 @@ table.booktabs.compact tbody td {{
         <button type="button" class="ctl-btn no-print" id="cmpBtn">Compare Two Faces Side-by-Side</button>
       </div>
       <div id="compareBox" class="compare-box">
-        <div style="font-family:var(--serif);font-size:14.5px;font-weight:600;color:var(--ink);margin-bottom:12px">Two-Face Evolutionary Split &mdash; Tunisvirus &Delta;GG (V9SDB1, core pLDDT 97.4, 0.37 &Aring; vs 1UBQ)</div>
+        <div style="font-family:var(--serif);font-size:14.5px;font-weight:600;color:var(--ink);margin-bottom:12px">Two-Face Evolutionary Split in Tunisvirus &Delta;GG (V9SDB1, core pLDDT 97.4, 0.37 &Aring; vs 1UBQ)</div>
         <div class="cols-2-tight">
           <div>
-            <div class="fig-plate" data-zoom="view_a1" data-zcap="View A1 — Strictly conserved UBD/Rpn13 interface (0N/89S bio-clean across 33 genomes; Q49S rim highlighted in vermilion)"><img id="cmpA1" alt="View A1 — Conserved UBD/Rpn13 interface" /></div>
+            <div class="fig-plate" data-zoom="view_a1" data-zcap="View A1, strictly conserved UBD/Rpn13 interface (0N/89S bio-clean across 33 genomes; Q49S rim highlighted in vermilion)"><img id="cmpA1" alt="View A1, conserved UBD/Rpn13 interface" /></div>
             <div style="text-align:center;font-size:12.4px;margin-top:7px;color:var(--teal-dark);font-weight:600">Strictly Conserved UBD / Rpn13 Interface (0N / 89S; 14/14 invariant)</div>
           </div>
           <div>
-            <div class="fig-plate" data-zoom="view_a2" data-zcap="View A2 — Rotated 180°: Relaxed E1-exclusive face (ML ω = 0.085; D32 FCCH, D39/Q40 crossover loop, Q49S, ΔGG75–76)"><img id="cmpA2" alt="View A2 — Relaxed E1-exclusive face" /></div>
-            <div style="text-align:center;font-size:12.4px;margin-top:7px;color:var(--vermilion-dark);font-weight:600">Rotated 180&deg;: Relaxed E1-Exclusive Face (ML &omega; = 0.085)</div>
+            <div class="fig-plate" data-zoom="view_a2" data-zcap="View A2, rotated 180 degrees, relaxed E1-exclusive face (ML omega = 0.085; D32 FCCH, D39/Q40 crossover loop, Q49S, ΔGG75-76)"><img id="cmpA2" alt="View A2, relaxed E1-exclusive face" /></div>
+            <div style="text-align:center;font-size:12.4px;margin-top:7px;color:var(--vermilion-dark);font-weight:600">Rotated 180&deg;, Relaxed E1-Exclusive Face (ML &omega; = 0.085)</div>
           </div>
         </div>
       </div>
@@ -2087,23 +2087,23 @@ table.booktabs.compact tbody td {{
           <table class="booktabs compact">
             <thead><tr><th>Virus &amp; &Delta;GG Locus</th><th>Archive</th><th>Verified Abundance &amp; PTM Evidence</th></tr></thead>
             <tbody>
-              <tr><td><strong>Noumeavirus</strong><br><span class="mono">NMV_210</span></td><td>Fabre 2017<br><span class="mono">PXD003910</span></td><td>Packaged in mature virions (<strong>Rank #81</strong>); co-packaged with DUB <code>NMV_226</code> (#94); F-box &amp; host Ub absent.</td></tr>
-              <tr class="row-tint"><td><strong>Melbournevirus</strong><br><span class="mono">MEL_221c</span></td><td>Fabre &rsquo;17 + M&uuml;hlberg &rsquo;26<br><span class="mono">PXD064933</span></td><td><strong>12.29 &plusmn; 7.48 copies/virion</strong> (#82/175 viral &gt; 10.2 median; 0/94 host Ub); co-packaged with AF3-validated core DUB <strong><code>MEL_206</code></strong> (26.2 &plusmn; 6.3 copies). 3 virus-unique XL-MS peps (<code>K6,K11,K33</code>) in Reps 1&ndash;3 (<code>MEL_247</code> 2/3, <code>MEL_223b</code> 2/3, host GTPase <code>L8H730</code> 1/3 [26.0 &plusmn; 11.6 copies]); <code>K48</code> di-Gly in 4/4 reps (caveat below).</td></tr>
+              <tr><td><strong>Noumeavirus</strong><br><span class="mono">NMV_210</span></td><td>Fabre 2017<br><span class="mono">PXD003910</span></td><td>Packaged in mature virions (<strong>Rank #81</strong>); co-packaged with DUB <code>NMV_226</code> (#94); F-box and host Ub absent.</td></tr>
+              <tr class="row-tint"><td><strong>Melbournevirus</strong><br><span class="mono">MEL_221c</span></td><td>Fabre &rsquo;17 + M&uuml;hlberg &rsquo;26<br><span class="mono">PXD064933</span></td><td><strong>12.29 &plusmn; 7.48 copies/virion</strong> (#82/175 viral &gt; 10.2 median; 0/94 host Ub); co-packaged with AF3-validated core DUB <strong><code>MEL_206</code></strong> (26.2 &plusmn; 6.3 copies). 3 virus-unique XL-MS peps (<code>K6, K11, K33</code>) in Reps 1-3 (<code>MEL_247</code> 2/3, <code>MEL_223b</code> 2/3, host GTPase <code>L8H730</code> 1/3 [26.0 &plusmn; 11.6 copies]); <code>K48</code> di-Gly in 4/4 reps (caveat below).</td></tr>
               <tr><td><strong>Megavirus chilensis</strong><br><span class="mono">mg507 / mchi_501</span></td><td>Bessenay &rsquo;24 + Alempic &rsquo;24<br><span class="mono">PXD052049/041298</span></td><td><strong>89.5% cov</strong>, 9 specific peps, #136/237; replicated (4 virus-unique peps, 12 total PSMs / 9 virus-unique). <strong>MS/MS <code>Ac-Ser2</code> (+42.01 Da, 2 Ac-Ser2 PSMs)</strong> blocks M1 chains.</td></tr>
               <tr><td><strong>Moumouvirus</strong><br><span class="mono">ma434</span></td><td>Alempic 2024<br><span class="mono">PXD041298</span></td><td>2 virus-unique peps (16 total PSMs) + <strong>MS/MS <code>Ac-Ser2</code> (<code>Ac-SFQIFVK</code>, 3 Ac-Ser2 PSMs)</strong> blocking linear M1 ubiquitination.</td></tr>
-              <tr><td><strong>CroV BV-PW1</strong><br><span class="mono">crov350 (&Delta;G76)</span></td><td>Fischer 2014<br><span class="mono">PXD000993</span></td><td><strong>Honest negative:</strong> 0 hits across 204 virion protein groups.</td></tr>
+              <tr><td><strong>CroV BV-PW1</strong><br><span class="mono">crov350 (&Delta;G76)</span></td><td>Fischer 2014<br><span class="mono">PXD000993</span></td><td><strong>Honest negative</strong> (0 hits across 204 virion protein groups).</td></tr>
             </tbody>
           </table>
         </div>
         <div class="ed-note ed-note-ochre" style="margin-top:12px;margin-bottom:0">
-          <strong>QC-Bounded Caveats (M&uuml;hlberg 2026):</strong> (1) <code>LIFAGK[+114.0429]QLEDGR</code> is 100% identical to host <em>A. castellanii</em> Ub (<code>P49633</code>), marking host K48-ubiquitination of <code>MEL_221c</code> and/or host K48 chains on virion histones. (2) Virus-unique XL-MS links appear in individual replicate sheets (Reps 1&ndash;3: <code>MEL_247</code> 2/3, <code>MEL_223b</code> 2/3, host GTPase <code>L8H730</code> 1/3), below the stricter combined network filter. (3) <code>MEL_275</code> is dropped as a DUB (early TF large subunit).
+          <strong>QC-Bounded Caveats (M&uuml;hlberg 2026).</strong> (1) <code>LIFAGK[+114.0429]QLEDGR</code> is 100% identical to host <em>A. castellanii</em> Ub (<code>P49633</code>), marking host K48-ubiquitination of <code>MEL_221c</code> and/or host K48 chains on virion histones. (2) Virus-unique XL-MS links appear in individual replicate sheets (Reps 1-3, including <code>MEL_247</code> 2/3, <code>MEL_223b</code> 2/3, host GTPase <code>L8H730</code> 1/3), below the stricter combined network filter. (3) <code>MEL_275</code> is dropped as a DUB (early TF large subunit).
         </div>
       </div>
     </div>
 
     <div class="sub-block">
       <div class="sub-head">
-        <h3 class="sub-title">Parametric Codon-Model LRTs (<code>IQ-TREE 3.0.1</code> &mdash; Path-Free ML Verification)</h3>
+        <h3 class="sub-title">Parametric Codon-Model LRTs (<code>IQ-TREE 3.0.1</code>, Path-Free ML Verification)</h3>
         <span class="mono sub-note">24 Marseilleviridae CDS (45 br, ML &omega; = 0.047) &middot; 14 Mimiviridae CDS (ML &omega; = 0.019)</span>
       </div>
       <div class="tbl-scroll">
@@ -2163,7 +2163,7 @@ table.booktabs.compact tbody td {{
   <section id="tab-qc" class="tab-panel">
     <div class="sec-header">
       <h2 class="sec-title">Independent Adversarial QC Audit &amp; Prior-Art Boundary</h2>
-      <p class="sec-sub">Complete transparency log of all 17 independent adversarial checks, retired draft numbers, and full-text PMC prior-art verification.</p>
+      <p class="sec-sub">Full audit log of all 17 fresh-context checks, retired draft numbers, and full-text PMC prior-art verification.</p>
     </div>
 
     <div class="sub-head">
@@ -2206,7 +2206,7 @@ table.booktabs.compact tbody td {{
             <tr>
               <th style="width:24%">Prior Work</th>
               <th style="width:37%">Already Established (Cited Explicitly)</th>
-              <th>Boundary &mdash; What Conjecture #01 Newly Establishes</th>
+              <th>Boundary (What Conjecture 01 Adds)</th>
             </tr>
           </thead>
           <tbody></tbody>
@@ -2218,18 +2218,18 @@ table.booktabs.compact tbody td {{
   <!-- ==================== TAB 6: EXPERIMENTAL TESTS ==================== -->
   <section id="tab-tests" class="tab-panel">
     <div class="sec-header">
-      <h2 class="sec-title">Decisive Experimental Tests &amp; Remaining Open Caveats</h2>
+      <h2 class="sec-title">Decisive Experimental Tests &amp; Open Caveats</h2>
       <p class="sec-sub">Falsifiable wet-lab assays designed to confirm or refute each sub-claim, paired with every remaining methodological boundary.</p>
     </div>
 
     <div class="sub-head">
-      <h3 class="sub-title">Three Decisive Wet-Lab Tests</h3>
+      <h3 class="sub-title">Three Experimental Tests</h3>
     </div>
     <div id="wetlabCards" class="protocol-list"></div>
 
     <div class="sub-block">
       <div class="sub-head">
-        <h3 class="sub-title">Four Remaining Open Caveats</h3>
+        <h3 class="sub-title">Four Open Caveats</h3>
         <span class="sub-note">Basis for Moderate mechanistic confidence</span>
       </div>
       <div class="cols-2">
@@ -2246,12 +2246,12 @@ table.booktabs.compact tbody td {{
         <div class="caveat-item">
           <div class="caveat-kicker">3 &middot; Honest Phylogenetic &amp; Proteomic Nulls</div>
           <h4 class="caveat-title">Younger Mimiviridae Crown Null &amp; CroV Virion Absence</h4>
-          <p>While <em>Mimiviridae</em> &Delta;GG (16 distinct genomes, 14 CDS) shows ML &omega;=0.0187, 0N/9S on all 7 lysines, top-1% RNA-seq, and MS/MS <code>Ac-Ser2</code>, its younger crown (<code>tree_len=1.63</code>) is underpowered to split UBD vs E1 internally (LRT p=1.00), and CroV <code>crov350</code> (&Delta;G76) is absent from virions (<code>PXD000993</code>).</p>
+          <p>While <em>Mimiviridae</em> &Delta;GG (16 distinct genomes, 14 CDS) shows ML &omega; = 0.0187, 0N/9S on all 7 lysines, top-1% RNA-seq, and MS/MS <code>Ac-Ser2</code>, its younger crown (<code>tree_len = 1.63</code>) is underpowered to split UBD vs E1 internally (LRT p = 1.00), and CroV <code>crov350</code> (&Delta;G76) is absent from virions (<code>PXD000993</code>).</p>
         </div>
         <div class="caveat-item">
           <div class="caveat-kicker">4 &middot; Cross-Kingdom Proxy &amp; Data Access</div>
           <h4 class="caveat-title">Yeast DMS Proxy &amp; Publisher-Gated Matrices</h4>
-          <p>Pleiotropy tiers rely on <em>S. cerevisiae</em> DMS, and raw variant tables for <code>Padhy 2023</code> dominant-negative co-expression and <code>Mavor 2018</code> extended stresses reside behind publisher portals (not mirrored in open APIs; never bypassed).</p>
+          <p>Pleiotropy tiers rely on <em>S. cerevisiae</em> DMS, and raw variant tables for <code>Padhy 2023</code> dominant-negative co-expression and <code>Mavor 2018</code> extended stresses sit behind publisher portals (not mirrored in open APIs and left out of quantitative merges).</p>
         </div>
       </div>
     </div>
@@ -2261,7 +2261,7 @@ table.booktabs.compact tbody td {{
   <section id="tab-refs" class="tab-panel">
     <div class="sec-header">
       <h2 class="sec-title">Live-Verified Bibliography (51) &amp; Archival Record</h2>
-      <p class="sec-sub">Every citation verified programmatically via NCBI PubMed <code>esummary</code> and CrossRef REST API (HTTP 200) with mandatory title-keyword checks.</p>
+      <p class="sec-sub">Every citation verified live via NCBI PubMed <code>esummary</code> and CrossRef REST API (HTTP 200) with mandatory title-keyword checks.</p>
     </div>
 
     <div class="record-strip">
@@ -2291,9 +2291,9 @@ table.booktabs.compact tbody td {{
         <dl>
           <dt>Completed scouts</dt><dd>14 (20 runs)</dd>
           <dt>Aborted (no brief)</dt><dd>1 (Dec 04)</dd>
-          <dt>Cleanly falsified</dt><dd>1 (KILLED)</dd>
+          <dt>Falsified</dt><dd>1 (KILLED)</dd>
           <dt>Parked locally</dt><dd>12</dd>
-          <dt>Graduated (QC)</dt><dd>1 (Conjecture #01)</dd>
+          <dt>Published (QC)</dt><dd>1 (Conjecture 01)</dd>
         </dl>
       </div>
     </div>
@@ -2342,7 +2342,7 @@ table.booktabs.compact tbody td {{
   </div>
   <div class="drawer-bar">
     <div style="display:flex;gap:10px;align-items:center">
-      <span>Insert:</span>
+      <span>Insert</span>
       <button type="button" class="link-btn" id="notesStampSec">+ Section</button>
       <button type="button" class="link-btn" id="notesStampRes">+ Residue</button>
     </div>
@@ -2401,7 +2401,7 @@ const WB_IMAGES = {images_js};
     return String(n).split("").map(c => map[c] || c).join("");
   }}
   function fmtP(p) {{
-    if (p == null || isNaN(p)) return "\u2014";
+    if (p == null || isNaN(p)) return "-";
     if (p === 0) return "< 1\u00d710\u207b\u00b9\u2076";
     if (p < 0.001) {{
       const e = Math.floor(Math.log10(p));
@@ -2411,7 +2411,7 @@ const WB_IMAGES = {images_js};
     return p.toFixed(4);
   }}
   function fmtNum(v, d=2, sign=false) {{
-    if (v == null || isNaN(v)) return "\u2014";
+    if (v == null || isNaN(v)) return "-";
     const s = v.toFixed(d);
     return (sign && v > 0) ? ("+" + s) : s;
   }}
@@ -2518,21 +2518,21 @@ const WB_IMAGES = {images_js};
   }});
   document.getElementById("notesStampRes").addEventListener("click", () => {{
     const r = WB_DATA.residues[state.selectedPos - 1];
-    if (r) stampNote(`- **${{r.wt}}${{r.pos}}** (${{r.tier}}, ${{r.iface}}): `);
+    if (r) stampNote(`- **${{r.wt}}${{r.pos}}** (${{r.tier}}, ${{r.iface}}) `);
   }});
 
   function buildNotesMarkdown() {{
     const body = state.notesText.trim() || "(No notes entered.)";
     return [
-      "# Reader Notes \u2014 Conjecture #01 (`conjecture-01-viral-ubiquitin-decoy`)",
+      "# Reader Notes for Conjecture 01 (`conjecture-01-viral-ubiquitin-decoy`)",
       "",
-      `- **Commit:** \`{commit_hash}\` (\`origin/main\`)`,
-      `- **Confidence:** High (comparative & omics) \u00b7 Moderate (mechanism; requires wet-lab testing)`,
+      `- **Commit.** \`{commit_hash}\` (\`origin/main\`)`,
+      `- **Confidence.** High (comparative & omics) \u00b7 Moderate (mechanism, requires wet-lab testing)`,
       "",
       body,
       "",
       "---",
-      "*Exported from Conjecture #01 Interactive Data & Figure Supplement.*"
+      "*Exported from Conjecture 01 Interactive Supplement.*"
     ].join("\n");
   }}
   document.getElementById("exportBtn").addEventListener("click", () => {{
@@ -2696,7 +2696,7 @@ const WB_IMAGES = {images_js};
     [40,"Q40 (Q40S)"], [8,"L8 (0N/7S)"], [42,"R42 (0N/10S)"], [44,"I44 (UBD core)"],
     [48,"K48 (0N/5S)"], [63,"K63 (12 \u00c5)"], [11,"K11 (15 \u00c5)"], [74,"R74* (0N/16S)"], [76,"G76 (\u0394GG)"]
   ];
-  document.getElementById("landmarkBar").innerHTML = `<span style="font-size:11.5px;font-weight:600;color:var(--ink-3);margin-right:4px">Landmarks:</span>` +
+  document.getElementById("landmarkBar").innerHTML = `<span style="font-size:11.5px;font-weight:600;color:var(--ink-3);margin-right:4px">Landmarks</span>` +
     LANDMARKS.map(([p,lbl]) => `<button type="button" class="lm-btn" data-lm="${{p}}">${{lbl}}</button>`).join("");
   $$(".lm-btn").forEach(b => b.addEventListener("click", () => {{
     state.selectedPos = Number(b.dataset.lm);
@@ -2745,21 +2745,21 @@ const WB_IMAGES = {images_js};
       ["USP2\u2013AcMNPV (9WG9)", r.pdb.DUB_9WG9],
       ["RING E3/E2~Ub (4AP4)", r.pdb.E2E3_4AP4]
     ].map(([name, arr]) => {{
-      const d = arr[0], hb = arr[1], ptn = arr[2] || "\u2014";
+      const d = arr[0], hb = arr[1], ptn = (arr[2] || "-").replace(":", " ");
       const cls = (d != null && d <= 4.0) ? 'style="color:var(--vermilion-dark);font-weight:700"' : ((d != null && d <= 4.5) ? 'style="color:var(--indigo-dark);font-weight:600"' : '');
       return `<tr><td>${{name}}</td><td class="mono" ${{cls}}>${{d != null ? d.toFixed(2) + " \u00c5" : "disordered"}}</td><td class="mono">${{hb}}</td><td class="mono" style="font-size:11px;color:var(--ink-3)">${{esc(ptn)}}</td></tr>`;
     }}).join("");
 
     const lysBlock = r.lys ? `
       <div class="ed-note ed-note-indigo">
-        <strong>7-Lysine Acceptor Geometry (Heavy-Atom SASA):</strong>
+        <strong>7-Lysine Acceptor Geometry (Heavy-Atom SASA).</strong>
         Matched 5V1Y free &rarr; Rpn13-bound N&zeta; SASA = <strong>${{fmtNum(r.lys.rpn13_free_nz_sasa,1)}} &rarr; ${{fmtNum(r.lys.rpn13_nz_sasa,1)}} &Aring;&sup2;</strong>, partner clearance = <strong>${{fmtNum(r.lys.rpn13_dist,1)}} &Aring;</strong> (whole-res &Delta;SASA = ${{fmtNum(r.lys.rpn13_delta_sasa,1)}} &Aring;&sup2;) &middot;
         Free BFVD V9SDB1 N&zeta; SASA = <strong>${{fmtNum(r.lys.free_nz_sasa,1)}} &Aring;&sup2;</strong> (RSA ${{fmtNum(r.lys.free_rsa,3)}}) &middot;
-        Docked CUE (1P3Q): clearance = <strong>${{fmtNum(r.lys.cue_dist,1)}} &Aring;</strong> &middot; USP7: ${{fmtNum(r.lys.usp7_dist,1)}} &Aring;.
+        Docked CUE (1P3Q) clearance = <strong>${{fmtNum(r.lys.cue_dist,1)}} &Aring;</strong> &middot; USP7 clearance = ${{fmtNum(r.lys.usp7_dist,1)}} &Aring;.
       </div>` : "";
 
     const slacTxt = r.m33_N != null
-      ? `<strong>${{r.m33_N.toFixed(0)}}N / ${{r.m33_S.toFixed(0)}}S</strong> &middot; tree dS = ${{fmtNum(r.m33_dS,2)}} &middot; &omega; = ${{r.m33_w_inf ? "unbounded (S=0)" : fmtNum(r.m33_w,3)}} &middot; p<sub>purif</sub> = ${{fmtP(r.m33_p)}} &middot; tips: <code>${{esc(r.m33_aas)}}</code>`
+      ? `<strong>${{r.m33_N.toFixed(0)}}N / ${{r.m33_S.toFixed(0)}}S</strong> &middot; tree dS = ${{fmtNum(r.m33_dS,2)}} &middot; &omega; = ${{r.m33_w_inf ? "unbounded (S = 0)" : fmtNum(r.m33_w,3)}} &middot; p<sub>purif</sub> = ${{fmtP(r.m33_p)}} &middot; tips <code>${{esc(r.m33_aas)}}</code>`
       : (r.pos >= 75 ? "<strong>C-terminally truncated in 33/33 Marseilleviridae &amp; 16/16 distinct Mimiviridae &Delta;GG</strong>" : "Initiator Met1");
 
     const tagParts = [r.tier, r.iface];
@@ -2776,15 +2776,15 @@ const WB_IMAGES = {images_js};
         <div><div class="insp-mini-val">${{fmtNum(r.rsa,2)}}</div><div class="insp-mini-lbl">1UBQ RSA</div></div>
         <div><div class="insp-mini-val">${{fmtNum(r.ddg,2,true)}}</div><div class="insp-mini-lbl">&Delta;&Delta;G (kcal)</div></div>
         <div><div class="insp-mini-val">${{r.h4}} / 4 <span style="font-size:10.5px;color:var(--ink-3);font-weight:400">(${{r.h5}}/5)</span></div><div class="insp-mini-lbl">GG+ Fam Hits</div></div>
-        <div><div class="insp-mini-val">${{r.div_euk != null ? (100*r.div_euk).toFixed(1) + "%" : "\u2014"}}</div><div class="insp-mini-lbl">Euk Div</div></div>
+        <div><div class="insp-mini-val">${{r.div_euk != null ? (100*r.div_euk).toFixed(1) + "%" : "-"}}</div><div class="insp-mini-lbl">Euk Div</div></div>
       </div>
 
       ${{r.note ? `<div class="ed-note ed-note-teal">${{esc(r.note)}}</div>` : ""}}
       ${{lysBlock}}
 
       <div class="insp-slac-box">
-        <div><strong>Marseilleviridae 24-CDS SLAC:</strong> ${{slacTxt}}</div>
-        <div style="margin-top:3px"><strong>Host Ub Controls (7 species):</strong> ${{r.host_diffs.length ? esc(r.host_diffs.join(" \u00b7 ")) : '<span style="color:var(--teal-dark)">100% identical to Human Ub across all 7 host comparators</span>'}}</div>
+        <div><strong>Marseilleviridae 24-CDS SLAC.</strong> ${{slacTxt}}</div>
+        <div style="margin-top:3px"><strong>Host Ub Controls (7 species).</strong> ${{r.host_diffs.length ? esc(r.host_diffs.join(" \u00b7 ")) : '<span style="color:var(--teal-dark)">100% identical to Human Ub across all 7 host comparators</span>'}}</div>
       </div>
 
       <div class="mini-sub">7-Condition Yeast DMS Profile</div>
@@ -2957,8 +2957,8 @@ const WB_IMAGES = {images_js};
     }});
     const circles = circleMarks.join("") + labelMarks.join("");
 
-    const xLabel = scXEl.selectedOptions[0].textContent.replace("X: ","");
-    const yLabel = scYEl.selectedOptions[0].textContent.replace("Y: ","");
+    const xLabel = scXEl.selectedOptions[0].textContent.replace(" (X)","");
+    const yLabel = scYEl.selectedOptions[0].textContent.replace(" (Y)","");
     const scatterBox = document.getElementById("scatterBox");
     scatterBox.innerHTML = `<svg viewBox="0 0 ${{W}} ${{H}}" style="width:100%;display:block">
       ${{ticks}}
@@ -2976,9 +2976,9 @@ const WB_IMAGES = {images_js};
       c.addEventListener("mouseenter", () => {{
         tip.style.display = "block";
         tip.innerHTML = `<strong>${{r.wt}}${{r.pos}}</strong> (${{r.tier}} &middot; ${{r.iface}})<br>
-          ${{esc(xLabel)}}: <span class="mono">${{fmtNum(r[xk],3)}}</span><br>
-          ${{esc(yLabel)}}: <span class="mono">${{fmtNum(r[yk],3)}}</span><br>
-          RSA=${{fmtNum(r.rsa,2)}} &middot; &Delta;&Delta;G=${{fmtNum(r.ddg,2,true)}}`;
+          ${{esc(xLabel)}} = <span class="mono">${{fmtNum(r[xk],3)}}</span><br>
+          ${{esc(yLabel)}} = <span class="mono">${{fmtNum(r[yk],3)}}</span><br>
+          RSA = ${{fmtNum(r.rsa,2)}} &middot; &Delta;&Delta;G = ${{fmtNum(r.ddg,2,true)}}`;
       }});
       c.addEventListener("mousemove", (ev) => {{
         tip.style.left = (ev.clientX + 14) + "px";
@@ -3032,10 +3032,10 @@ const WB_IMAGES = {images_js};
     const p5 = mwuP(t2.map(x=>x.h5), t3.map(x=>x.h5));
     const t2Names = t2.map(x => `${{x.wt}}${{x.pos}}`).join(", ") || "none";
     document.getElementById("tierLiveOut").innerHTML = `
-      <div><strong>Partition sizes:</strong> Tier 1 = <code>${{t1.length}}</code> &middot; <strong style="color:var(--vermilion-dark)">Tier 2 = <code>${{t2.length}}</code></strong> (${{t2Names}}) &middot; Tier 3 = <code>${{t3.length}}</code></div>
-      <div style="margin-top:6px"><strong>Pure GG+ 4-Fam (hits4):</strong> T1 <code>${{mean(t1,"h4").toFixed(2)}}</code> &middot; <strong style="color:var(--vermilion-dark)">T2 <code>${{mean(t2,"h4").toFixed(2)}}</code></strong> vs T3 <code>${{mean(t3,"h4").toFixed(2)}}</code> &middot; MW <strong>p = ${{fmtP(p4)}}</strong></div>
-      <div style="margin-top:4px"><strong>no-Yasminevirus (A0A5K0UAC6 excl.):</strong> T1 <code>${{mean(t1,"h4_ny").toFixed(2)}}</code> &middot; <strong>T2 <code>${{mean(t2,"h4_ny").toFixed(2)}}</code></strong> vs T3 <code>${{mean(t3,"h4_ny").toFixed(2)}}</code> &middot; MW <strong>p = ${{fmtP(p4ny)}}</strong></div>
-      <div style="margin-top:4px"><strong>Collapsed 5-Fam:</strong> T1 <code>${{mean(t1,"h5").toFixed(2)}}</code> &middot; <strong>T2 <code>${{mean(t2,"h5").toFixed(2)}}</code></strong> vs T3 <code>${{mean(t3,"h5").toFixed(2)}}</code> &middot; MW <strong>p = ${{fmtP(p5)}}</strong></div>
+      <div><strong>Partition sizes.</strong> Tier 1 = <code>${{t1.length}}</code> &middot; <strong style="color:var(--vermilion-dark)">Tier 2 = <code>${{t2.length}}</code></strong> (${{t2Names}}) &middot; Tier 3 = <code>${{t3.length}}</code></div>
+      <div style="margin-top:6px"><strong>Pure GG+ 4-Fam (hits4).</strong> T1 <code>${{mean(t1,"h4").toFixed(2)}}</code> &middot; <strong style="color:var(--vermilion-dark)">T2 <code>${{mean(t2,"h4").toFixed(2)}}</code></strong> vs T3 <code>${{mean(t3,"h4").toFixed(2)}}</code> &middot; MW <strong>p = ${{fmtP(p4)}}</strong></div>
+      <div style="margin-top:4px"><strong>no-Yasminevirus (A0A5K0UAC6 excl.).</strong> T1 <code>${{mean(t1,"h4_ny").toFixed(2)}}</code> &middot; <strong>T2 <code>${{mean(t2,"h4_ny").toFixed(2)}}</code></strong> vs T3 <code>${{mean(t3,"h4_ny").toFixed(2)}}</code> &middot; MW <strong>p = ${{fmtP(p4ny)}}</strong></div>
+      <div style="margin-top:4px"><strong>Collapsed 5-Fam.</strong> T1 <code>${{mean(t1,"h5").toFixed(2)}}</code> &middot; <strong>T2 <code>${{mean(t2,"h5").toFixed(2)}}</code></strong> vs T3 <code>${{mean(t3,"h5").toFixed(2)}}</code> &middot; MW <strong>p = ${{fmtP(p5)}}</strong></div>
     `;
   }}
   ["cutDmso","cutStress"].forEach(id => document.getElementById(id).addEventListener("input", renderTierSweep));
@@ -3047,18 +3047,18 @@ const WB_IMAGES = {images_js};
 
   // ==================== TAB 3: PUBLICATION FIGURES & 3D PYMOL ====================
   const PUB_FIGS = [
-    {{ id:"fig1", num:"Figure 1.", title:"Pan-Virome Bifurcation, Parallel R54K Convergence & Experimental USP2\u2013AcMNPV 3D Structure (9WG9).",
+    {{ id:"fig1", num:"Figure 1.", title:"Pan-Virome Split, Parallel R54K Convergence & Experimental USP2-AcMNPV 3D Structure (9WG9).",
        file:"figures/fig1_panvirome_landscape_and_r54k.{{png,svg}}",
-       cap:"Pan-virome bifurcation of GG+ conjugators vs convergent conjugation-incompetent \u0394GG effectors (33/33 Marseilleviridae ML \u03c9=0.047; 16 distinct Mimiviridae ML \u03c9=0.019, 3/10 core share; 3rd family Mesomimiviridae FloV-SA2; Pestivirus Q65815 G76S cleavage variant; 5 singletons omitted out of N=151 core) and Pandoraviridae G76D fusions (a); R54K convergence across \u2265 6 origins in 5 families (19/143 = 13.3% non-Pandora) with AT-bias refutation (\u03b1-Bac GC3 43.4% vs 42.1%, 10/10 AAA, MW p=0.759; \u0394\u0394G=+0.25 kcal/mol) (b); 2.10 \u00c5 crystal structure PDB 9WG9 showing K54 projecting 9.13 \u00c5 clear of USP2 (c); and 76-site divergence across four regimes (dark P19/A28/S57 in Marseilleviridae reflect 100% identity to A. castellanii host Ub) (d)." }},
-    {{ id:"fig2", num:"Figure 2.", title:"Selective Relaxation of Mavor 2016 Stress-Dependent Surface Constraint (Independent of Folding \u0394\u0394G).",
+       cap:"Pan-virome split of GG+ conjugators vs convergent conjugation-incompetent \u0394GG effectors (33/33 Marseilleviridae ML \u03c9 = 0.047; 16 distinct Mimiviridae ML \u03c9 = 0.019, 3/10 core share; 3rd family Mesomimiviridae FloV-SA2; Pestivirus Q65815 G76S cleavage variant; 5 singletons omitted out of N = 151 core) and Pandoraviridae G76D fusions (a); R54K convergence across \u2265 6 origins in 5 families (19/143 = 13.3% non-Pandora) with AT-bias control (\u03b1-Bac GC3 43.4% vs 42.1%, 10/10 AAA, MW p = 0.759; \u0394\u0394G = +0.25 kcal/mol) (b); 2.10 \u00c5 crystal structure PDB 9WG9 showing K54 projecting 9.13 \u00c5 clear of USP2 (c); and 76-site divergence across four regimes (dark P19/A28/S57 in Marseilleviridae match A. castellanii host Ub) (d)." }},
+    {{ id:"fig2", num:"Figure 2.", title:"Relaxed Purifying Constraint at Mavor 2016 Stress-Only Surface Sites (Independent of Folding \u0394\u0394G).",
        file:"figures/fig2_relaxed_stress_surface_constraint.{{png,svg}}",
-       cap:"Mavor 2016 stress-pleiotropy tier test on 34 strictly conserved eukaryotic surface sites showing Tier 2 relaxation under both full GG+ 4-fam (hits4 p=0.0002, 13/13 cutoffs) and no-Yasminevirus (A0A5K0UAC6 removed: 0.67 vs 0.00, p=0.0028; 3/6 sites D32/G35/A46) (a); Tsuboyama 2023 1UBQ \u0394\u0394G dissociation on consistent hits4 using exact df = n \u2212 2 \u2212 k (\u0394\u0394G|RSA r=\u22120.065, p=0.736 n.s.; |RSA+\u0394\u0394G Roscoe Growth r=+0.740, p=6.89\u00d710\u207b\u2076; Mavor DMSO r=+0.710, p=2.32\u00d710\u207b\u2075; no-Yasmine r=+0.565, p=1.74\u00d710\u207b\u00b3) (b); 3-regime partial Spearman |RSA heatmap across 7 DMS landscapes (c); and mutant-level core stability compliance across all 8 viral clades incl. Pandoraviridae G76D and Mimiviridae GG+ (d)." }},
-    {{ id:"fig3", num:"Figure 3.", title:"Centerpiece 3D Atomic Architecture & Exact Parametric Codon-Model LRTs of Marseilleviridae \u0394GG Effectors.",
+       cap:"Mavor 2016 stress-pleiotropy tier test on 34 strictly conserved eukaryotic surface sites showing Tier 2 relaxation under both full GG+ 4-fam (hits4 p = 0.0002, 13/13 cutoffs) and no-Yasminevirus (A0A5K0UAC6 removed, 0.67 vs 0.00, p = 0.0028; 3/6 sites D32/G35/A46) (a); Tsuboyama 2023 1UBQ \u0394\u0394G dissociation on consistent hits4 using exact df = n \u2212 2 \u2212 k (\u0394\u0394G|RSA r = \u22120.065, p = 0.736 n.s.; |RSA+\u0394\u0394G Roscoe Growth r = +0.740, p = 6.89\u00d710\u207b\u2076; Mavor DMSO r = +0.710, p = 2.32\u00d710\u207b\u2075; no-Yasmine r = +0.565, p = 1.74\u00d710\u207b\u00b3) (b); 3-regime partial Spearman |RSA heatmap across 7 DMS datasets (c); and mutant-level core stability compliance across all 8 viral clades incl. Pandoraviridae G76D and Mimiviridae GG+ (d)." }},
+    {{ id:"fig3", num:"Figure 3.", title:"3D Atomic Geometry & Parametric Codon-Model LRTs of Marseilleviridae \u0394GG Effectors.",
        file:"figures/fig3_dgg_decoy_3d_structure_and_selection.{{png,svg}}",
-       cap:"Ray-traced PyMOL 3D views of Tunisvirus V9SDB1 UBD14_bio interface (0N/89S, excl. Q49S) (a), rotated 180\u00b0 relaxed E1-exclusive face (ML \u03c9=0.085) (b), all 7 conserved lysines docked clash-free onto human Rpn13 5V1Y with 0 crossing leaders (0.43 \u00c5 RMSD, 0 clashes) (c), and E1 adenylation channel 4II3 (2.90 \u00c5) showing R74* stopping 8.56 \u00c5 short of ATP \u03b1-P (G76.O 3.12 \u00c5 / G76.C 3.67 \u00c5) and Q49S truncating Q49 (altering Ile901 pocket & DUB H-bonds) (d); exact IQ-TREE MG+FQ codon-model LRTs across 24 CDS incl. both non-interface controls (UBD15_bio vs NonIfSurf p=0.134 n.s.; E1excl8 vs NonIfSurf p=0.034) and Lys7 vs E1nonLys6 (excl. K11/K33) p=5.9\u00d710\u207b\u2077 (e); and matched-coordinate 7-lysine N\u03b6 SASA on 5V1Y Ub alone vs. docked to Rpn13 (f)." }},
-    {{ id:"fig4", num:"Figure 4.", title:"Experimental RNA-seq, Convergent Virion Proteomics, Regulatory Synteny & Live UniProt InterPro Repertoire.",
+       cap:"Ray-traced PyMOL 3D views of Tunisvirus V9SDB1 UBD14_bio interface (0N/89S, excl. Q49S) (a), rotated 180\u00b0 relaxed E1-exclusive face (ML \u03c9 = 0.085) (b), all 7 conserved lysines docked clash-free onto human Rpn13 5V1Y with 0 crossing leaders (0.43 \u00c5 RMSD, 0 clashes) (c), and E1 adenylation channel 4II3 (2.90 \u00c5) showing R74* stopping 8.56 \u00c5 short of ATP \u03b1-P (G76.O 3.12 \u00c5 / G76.C 3.67 \u00c5) and Q49S truncating Q49 (altering the Ile901 pocket and DUB H-bonds) (d); exact IQ-TREE MG+FQ codon-model LRTs across 24 CDS incl. both non-interface controls (UBD15_bio vs NonIfSurf p = 0.134 n.s.; E1excl8 vs NonIfSurf p = 0.034) and Lys7 vs E1nonLys6 (excl. K11/K33) p = 5.9\u00d710\u207b\u2077 (e); and matched-coordinate 7-lysine N\u03b6 SASA on 5V1Y Ub alone vs. docked to Rpn13 (f)." }},
+    {{ id:"fig4", num:"Figure 4.", title:"Experimental RNA-seq, Virion Proteomics, Regulatory Synteny & Live UniProt InterPro Repertoire.",
        file:"figures/fig4_dgg_expression_synteny_and_genomics.{{png,svg}}",
-       cap:"Time-course RNA-seq for Marseillevirus T19 MAR_ORF247 (Late, #58/457, 5.5\u00d7 cumul. med.; Rodrigues 2020) and Megavirus chilensis mchi_501 (top 1% #11/1,134, 80\u00d7 cumul. med.; Bessenay 2024) (a); Melbournevirus virion copy numbers (MEL_221c 12.29\u00b17.48 copies + AF3-validated core DUB MEL_206 26.2\u00b16.3 copies + replicate-level XL-MS host GTPase L8H730 26.0\u00b111.6 copies [1/3 reps]; 0/94 host Ub; M\u00fchlberg 2026) plus 4-study LC-MS/MS replication including Ac-Ser2 and CroV negative control (b); conserved 33/33 Marseilleviridae (13/14 genomes with MEL_206) & deduplicated 16/16 Mimiviridae (14 CDS, 15\u201319 bp hairpins, PZ157489.1 re-anchored to canonical ATG) regulatory syntax with N-terminal protein Ac-Ser2 PTM callout off the DNA track (c); and live UniProt InterPro Ub-pathway repertoire read programmatically from giant_virus_ub_machinery_verified.csv (d)." }}
+       cap:"Time-course RNA-seq for Marseillevirus T19 MAR_ORF247 (Late, #58/457, 5.5\u00d7 cumul. med.; Rodrigues 2020) and Megavirus chilensis mchi_501 (top 1% #11/1,134, 80\u00d7 cumul. med.; Bessenay 2024) (a); Melbournevirus virion copy numbers (MEL_221c 12.29\u00b17.48 copies + AF3-validated core DUB MEL_206 26.2\u00b16.3 copies + replicate-level XL-MS host GTPase L8H730 26.0\u00b111.6 copies [1/3 reps]; 0/94 host Ub; M\u00fchlberg 2026) plus 4-study LC-MS/MS replication including Ac-Ser2 and CroV negative control (b); conserved 33/33 Marseilleviridae (13/14 genomes with MEL_206) and deduplicated 16/16 Mimiviridae (14 CDS, 15-19 bp hairpins, PZ157489.1 re-anchored to canonical ATG) regulatory syntax with N-terminal protein Ac-Ser2 PTM callout off the DNA track (c); and live UniProt InterPro Ub-pathway repertoire read directly from giant_virus_ub_machinery_verified.csv (d)." }}
   ];
 
   document.getElementById("pubFigList").innerHTML = PUB_FIGS.map(f => `
@@ -3075,11 +3075,11 @@ const WB_IMAGES = {images_js};
   `).join("");
 
   const PYMOL_VIEWS = [
-    ["view_a1", "View A1 \u2014 Conserved UBD/Rpn13 Interface", "view_a_two_face_decoy.pse (330 KB) \u00b7 0N/89S bio-clean"],
-    ["view_a2", "View A2 \u2014 Relaxed E1-Exclusive Face", "view_a_two_face_decoy.pse \u00b7 Rotated 180\u00b0 (ML \u03c9=0.085)"],
-    ["view_b",  "View B \u2014 7 Lysines on Human Rpn13 (5V1Y)", "view_b_seven_lysines_rpn13.pse (440 KB) \u00b7 0.43 \u00c5 RMSD"],
-    ["view_c",  "View C \u2014 E1 Channel (4II3, 2.90 \u00c5)", "view_c_e1_channel_q49s_dgg.pse (577 KB) \u00b7 8.56 \u00c5 reach loss"],
-    ["view_d",  "View D \u2014 AcMNPV R54K + USP2 (9WG9)", "view_d_acMNPV_r54k_usp2.pse (863 KB) \u00b7 K54 9.13 \u00c5 clear"]
+    ["view_a1", "View A1, Conserved UBD/Rpn13 Interface", "view_a_two_face_decoy.pse (330 KB) \u00b7 0N/89S bio-clean"],
+    ["view_a2", "View A2, Relaxed E1-Exclusive Face", "view_a_two_face_decoy.pse \u00b7 Rotated 180\u00b0 (ML \u03c9 = 0.085)"],
+    ["view_b",  "View B, 7 Lysines on Human Rpn13 (5V1Y)", "view_b_seven_lysines_rpn13.pse (440 KB) \u00b7 0.43 \u00c5 RMSD"],
+    ["view_c",  "View C, E1 Channel (4II3, 2.90 \u00c5)", "view_c_e1_channel_q49s_dgg.pse (577 KB) \u00b7 8.56 \u00c5 reach loss"],
+    ["view_d",  "View D, AcMNPV R54K + USP2 (9WG9)", "view_d_acMNPV_r54k_usp2.pse (863 KB) \u00b7 K54 9.13 \u00c5 clear"]
   ];
   document.getElementById("cmpA1").src = WB_IMAGES.view_a1;
   document.getElementById("cmpA2").src = WB_IMAGES.view_a2;
@@ -3091,7 +3091,7 @@ const WB_IMAGES = {images_js};
   }});
   document.getElementById("pymolGrid").innerHTML = PYMOL_VIEWS.map(([id, t, sub]) => `
     <div class="pymol-item">
-      <div class="fig-plate" data-zoom="${{id}}" data-zcap="${{esc(t + ' \u2014 ' + sub)}}">
+      <div class="fig-plate" data-zoom="${{id}}" data-zcap="${{esc(t + ' \u00b7 ' + sub)}}">
         <img src="${{WB_IMAGES[id]}}" alt="${{esc(t)}}" />
       </div>
       <div class="pymol-title">${{esc(t)}}</div>
@@ -3128,13 +3128,13 @@ const WB_IMAGES = {images_js};
       tps = d.tps; s1 = d.mar_247; s2 = d.mar_230; med = d.median;
       n1 = "MAR_ORF247 (\u0394GG, #58/457)"; n2 = "MAR_ORF230 (DUB, #145)"; n3 = "Viral median (457 ORFs)";
       ymax = 10500;
-      meta = "<strong>Rodrigues et al. (2020) ERP117375:</strong> <code>MAR_ORF247</code> (&Delta;GG) is a <strong>Late</strong> gene ranked <strong>#58/457 (87.5th pct)</strong>, cumulative <strong>38,761.5 TPM (5.51&times; median)</strong>, peaking at 10 h (9,088.4 TPM) alongside core DUB <code>MAR_ORF230</code> (while 7/9 F-box genes are Early).";
+      meta = "<strong>Rodrigues et al. (2020) ERP117375.</strong> <code>MAR_ORF247</code> (&Delta;GG) is a <strong>Late</strong> gene ranked <strong>#58/457 (87.5th pct)</strong>, cumulative <strong>38,761.5 TPM (5.51&times; median)</strong>, peaking at 10 h (9,088.4 TPM) alongside core DUB <code>MAR_ORF230</code> (while 7/9 F-box genes are Early).";
     }} else {{
       const d = WB_DATA.omics.megavirus_rnaseq;
       tps = d.tps; s1 = d.mchi_501; s2 = d.mchi_420; med = tps.map(() => d.median_per_tp);
       n1 = "mchi_501 (\u0394GG, #11/1,134)"; n2 = "mchi_420 (viral E2, #223)"; n3 = "Viral median (~106/tp)";
       ymax = 20500;
-      meta = "<strong>Bessenay et al. (2024) PMC11464507:</strong> <code>mchi_501</code> (== <code>mg507</code> &Delta;GG) ranks <strong>#11/1,134 (99.12th pct &mdash; top 1% of genome)</strong>, cumulative <strong>51,021.7 TPM (80.0&times; median)</strong>, rising rapidly at 30 min pi (4,934.5 TPM) and peaking at T2 (18,103.0 TPM) alongside host UPS upregulation (p = 9.3&times;10<sup>&minus;4</sup>).";
+      meta = "<strong>Bessenay et al. (2024) PMC11464507.</strong> <code>mchi_501</code> (== <code>mg507</code> &Delta;GG) ranks <strong>#11/1,134 (99.12th pct, top 1% of genome)</strong>, cumulative <strong>51,021.7 TPM (80.0&times; median)</strong>, rising rapidly at 30 min pi (4,934.5 TPM) and peaking at T2 (18,103.0 TPM) alongside host UPS upregulation (p = 9.3&times;10<sup>&minus;4</sup>).";
     }}
     document.getElementById("rnaLegend").innerHTML = `
       <span class="chart-leg-item"><span class="chart-leg-line" style="background:#c85228;height:2.5px"></span><strong style="color:#923614">${{esc(n1)}}</strong></span>
@@ -3150,8 +3150,8 @@ const WB_IMAGES = {images_js};
       grid += `<line x1="${{ml}}" y1="${{y}}" x2="${{W-mr}}" y2="${{y}}" stroke="#eff1f3"/><text x="${{ml-7}}" y="${{y+3.5}}" text-anchor="end" font-size="10.2" font-family="var(--mono)" fill="#555c65">${{(v/1000).toFixed(1)}}k</text>`;
     }}
     const xticks = tps.map((t, i) => `<text x="${{sx(i)}}" y="${{H-mb+16}}" text-anchor="middle" font-size="10" font-family="var(--mono)" fill="#555c65">${{t}}</text>`).join("");
-    const dots1 = s1.map((v, i) => `<circle class="rna-pt" data-lbl="${{esc(n1)}} @ ${{tps[i]}}: ${{v.toLocaleString()}} TPM" cx="${{sx(i).toFixed(1)}}" cy="${{sy(v).toFixed(1)}}" r="4" fill="#c85228" stroke="#ffffff" stroke-width="1.1" style="cursor:pointer"/>`).join("");
-    const dots2 = s2.map((v, i) => `<circle class="rna-pt" data-lbl="${{esc(n2)}} @ ${{tps[i]}}: ${{v.toLocaleString()}} TPM" cx="${{sx(i).toFixed(1)}}" cy="${{sy(v).toFixed(1)}}" r="3.4" fill="#0a8a76" stroke="#ffffff" stroke-width="0.9" style="cursor:pointer"/>`).join("");
+    const dots1 = s1.map((v, i) => `<circle class="rna-pt" data-lbl="${{esc(n1)}} at ${{tps[i]}} (${{v.toLocaleString()}} TPM)" cx="${{sx(i).toFixed(1)}}" cy="${{sy(v).toFixed(1)}}" r="4" fill="#c85228" stroke="#ffffff" stroke-width="1.1" style="cursor:pointer"/>`).join("");
+    const dots2 = s2.map((v, i) => `<circle class="rna-pt" data-lbl="${{esc(n2)}} at ${{tps[i]}} (${{v.toLocaleString()}} TPM)" cx="${{sx(i).toFixed(1)}}" cy="${{sy(v).toFixed(1)}}" r="3.4" fill="#0a8a76" stroke="#ffffff" stroke-width="0.9" style="cursor:pointer"/>`).join("");
     const rnaBox = document.getElementById("rnaSvgBox");
     rnaBox.innerHTML = `<svg viewBox="0 0 ${{W}} ${{H}}" style="width:100%;display:block">
       ${{grid}}
@@ -3255,8 +3255,8 @@ const WB_IMAGES = {images_js};
           <span class="tag-sc ${{st === 'Resolved' ? 'tag-resolved' : 'tag-caveat'}}">${{esc(st)}}</span>
         </div>
         <div class="qc-row-body">
-          <div><strong>Initial Flag:</strong> ${{esc(flag)}}</div>
-          <div><strong>Resolution:</strong> ${{esc(res)}}</div>
+          <div><strong>Initial flag.</strong> ${{esc(flag)}}</div>
+          <div><strong>Resolution.</strong> ${{esc(res)}}</div>
         </div>
       </div>`).join("") || `<div style="color:var(--ink-3);padding:16px 0">No matching QC checks.</div>`;
   }}
@@ -3275,13 +3275,13 @@ const WB_IMAGES = {images_js};
   // ==================== TAB 6: EXPERIMENTAL TESTS ====================
   const WETLAB = [
     {{ title:"Test 1. In Vitro Competitive UBD/Rpn13 Binding-Inhibition (Decoy) & Internal-Lysine Polyubiquitin-Acceptor Assay",
-       constructs:"Purified Marseilleviridae \u0394GG (Tunisvirus V9SDB1 Q49S or Noumeavirus NMV_210) vs. 4 targeted mutants: I44A (ablates UBD/Rpn13 binding), S49Q (restores E1/DUB contact), K0 (all 7 Lys \u2192 Arg; ablates chain acceptance while preserving the folded UBD-binding interface), and +GG75\u201376 (restores conjugation).",
-       confirm:"WT \u0394GG binds host/human Rpn13 Pru & CUE/UIM at low-\u03bcM Kd (I44A abolishes), shows 0% Uba1 E1 charging (+GG75\u201376 rescues), Q49S lowers USP7/E1 affinity vs S49Q without harming Rpn13 binding, AND WT (but not K0) receives host poly-Ub chains on K63/K11/K33/K48 to competitively inhibit 26S proteasome clearance.",
-       falsify:"WT \u0394GG fails to bind Rpn13/UBDs or fails to act as a cell-free poly-Ub acceptor (K0 indistinguishable from WT) \u2014 refuting Sub-Claim C." }},
+       constructs:"Purified Marseilleviridae \u0394GG (Tunisvirus V9SDB1 Q49S or Noumeavirus NMV_210) vs. 4 targeted mutants, I44A (ablates UBD/Rpn13 binding), S49Q (restores E1/DUB contact), K0 (all 7 Lys \u2192 Arg; ablates chain acceptance while preserving the folded UBD-binding interface), and +GG75-76 (restores conjugation).",
+       confirm:"WT \u0394GG binds host/human Rpn13 Pru and CUE/UIM at low-\u03bcM Kd (I44A abolishes), shows 0% Uba1 E1 charging (+GG75-76 rescues), Q49S lowers USP7/E1 affinity vs S49Q without harming Rpn13 binding, and WT (but not K0) receives host poly-Ub chains on K63/K11/K33/K48 to competitively inhibit 26S proteasome clearance.",
+       falsify:"WT \u0394GG fails to bind Rpn13/UBDs or fails to act as a cell-free poly-Ub acceptor (K0 indistinguishable from WT), refuting Sub-claim C." }},
     {{ title:"Test 2. In-Amoeba Genetic Knockout & Affinity-MS in Acanthamoeba castellanii",
-       constructs:"Clean deletion (\u0394MAR_ORF247 or \u0394mg507 via giant-virus homologous recombination as in Alempic 2024) + N-terminal epitope-tagged knock-in (preserving terminal Arg74*).",
-       confirm:"\u0394\u0394GG reduces viral burst size / fitness under host UPS stress; affinity-MS pulls down host Rpn13/UBDs/autophagy receptors (distinguishing host vs viral MEL_247/MEL_206 partners), and heavy-isotope or virus-unique di-Gly MS/MS confirms direct host ubiquitination on viral \u0394GG lysines in vivo.",
-       falsify:"Zero fitness defect across UPS perturbations AND affinity-MS recovers strictly non-UBD/structural virion partners with zero viral-unique K-GG peptides." }},
+       constructs:"Clean deletion (\u0394MAR_ORF247 or \u0394mg507 via giant-virus homologous recombination as in Alempic 2024) plus N-terminal epitope-tagged knock-in (preserving terminal Arg74*).",
+       confirm:"Deleting \u0394GG reduces viral burst size or fitness under host UPS stress; affinity-MS pulls down host Rpn13/UBDs/autophagy receptors (separating host vs viral MEL_247/MEL_206 partners), and heavy-isotope or virus-unique di-Gly MS/MS confirms direct host ubiquitination on viral \u0394GG lysines in vivo.",
+       falsify:"Zero fitness defect across UPS perturbations and affinity-MS recovers strictly non-UBD/structural virion partners with zero viral-unique K-GG peptides." }},
     {{ title:"Test 3. Yeast Multi-Stress Competitive Fitness of Viral Tier-2 Surface Variants",
        constructs:"Canonical GG+ viral surface variants (D32E, R54K, Q40S, and composite Tier-2 viral chimera) expressed as sole ubiquitin in S. cerevisiae (EMPIRIC background) under baseline DMSO vs. Caffeine/DTT/HU/MG132.",
        confirm:"Baseline DMSO growth stays >95% WT and thermal stability (Tm) is unchanged or stabilized (D32E/R54K), while fitness collapses specifically under chemical stress.",
@@ -3290,9 +3290,9 @@ const WB_IMAGES = {images_js};
   document.getElementById("wetlabCards").innerHTML = WETLAB.map(t => `
     <div class="protocol-item">
       <h4 class="protocol-title">${{esc(t.title)}}</h4>
-      <div class="protocol-field"><span class="protocol-k">Constructs &amp; Controls:</span> ${{esc(t.constructs)}}</div>
-      <div class="protocol-field"><span class="protocol-k k-confirm">Confirms Conjecture If:</span> ${{esc(t.confirm)}}</div>
-      <div class="protocol-field"><span class="protocol-k k-falsify">Falsifies Conjecture If:</span> ${{esc(t.falsify)}}</div>
+      <div class="protocol-field"><span class="protocol-k">Constructs and controls.</span> ${{esc(t.constructs)}}</div>
+      <div class="protocol-field"><span class="protocol-k k-confirm">Supporting outcome.</span> ${{esc(t.confirm)}}</div>
+      <div class="protocol-field"><span class="protocol-k k-falsify">Falsifying outcome.</span> ${{esc(t.falsify)}}</div>
     </div>`).join("");
 
   // ==================== TAB 7: VERIFIED BIBLIOGRAPHY (51) ====================
@@ -3314,7 +3314,7 @@ const WB_IMAGES = {images_js};
     }});
     document.getElementById("refTable").querySelector("tbody").innerHTML = rows.map(r => {{
       const pmidL = r.pmid
-        ? `<a href="https://pubmed.ncbi.nlm.nih.gov/${{r.pmid}}/" target="_blank" rel="noopener">PMID:${{r.pmid}}</a>`
+        ? `<a href="https://pubmed.ncbi.nlm.nih.gov/${{r.pmid}}/" target="_blank" rel="noopener">PMID ${{r.pmid}}</a>`
         : `<span class="tag-sc" style="color:var(--indigo-dark)">RCSB PDB</span>`;
       const pmcL = r.pmcid ? ` &middot; <a href="https://pmc.ncbi.nlm.nih.gov/articles/${{r.pmcid}}/" target="_blank" rel="noopener">${{r.pmcid}}</a>` : "";
       const doiL = `<a href="https://doi.org/${{r.doi}}" target="_blank" rel="noopener">DOI</a>`;

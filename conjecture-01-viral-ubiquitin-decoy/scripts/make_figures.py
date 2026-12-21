@@ -142,7 +142,7 @@ def make_fig1():
     # ---- Panel a: Pan-virome GG+ vs ΔGG / G76D bifurcation ----
     axA = fig.add_subplot(gs[0, 0])
     panel_label(axA, "a", x=-0.30, y=1.14)
-    axA.set_title("Pan-virome bifurcation: GG+ conjugators vs. ΔGG effectors",
+    axA.set_title("Pan-virome split of GG+ conjugators and ΔGG effectors",
                   fontsize=10.6, fontweight="bold", loc="left", pad=30)
 
     clade_order = [
@@ -202,7 +202,7 @@ def make_fig1():
     axA.legend(loc="lower left", bbox_to_anchor=(-0.02, 1.01), ncol=2, frameon=False,
                fontsize=9.0, handlelength=1.1, columnspacing=1.0, borderaxespad=0.0)
     axA.text(-0.22, -0.175,
-             "*3rd convergent ΔGG family: Mesomimiviridae (FloV-SA2, PP542043.1). Five singleton clades (n = 1) omitted (N = 151 total).",
+             "*3rd convergent ΔGG family is Mesomimiviridae (FloV-SA2, PP542043.1). Five singleton clades (n = 1) omitted (N = 151 total).",
              transform=axA.transAxes, fontsize=9.0, color=P["ink2"])
 
     # ---- Panel b: Site-specific R54K convergence across 4 canonical Arg sites ----
@@ -242,10 +242,10 @@ def make_fig1():
     # Clean AT-bias & folding stability box in open right region (x=1.5..3.5)
     axB.text(
         0.99, 0.96,
-        "AT-bias null refuted:\n"
-        "• α-Bac GC3: 43.4 vs 42.1%\n"
+        "AT-bias null refuted\n"
+        "• α-Bac GC3 43.4 vs 42.1%\n"
         "  (10/10 AAA; MW p = 0.759)\n"
-        "• Entomopox GC3 16%: 0% K\n"
+        "• Entomopox GC3 16% (0% K)\n"
         "• 1UBQ ΔΔG = +0.25 kcal/mol",
         transform=axB.transAxes, ha="right", va="top", fontsize=9.0, color=P["ink2"],
         bbox=dict(boxstyle="round,pad=0.32", facecolor=P["gray_wash"], edgecolor=P["rule"], lw=0.8),
@@ -400,13 +400,13 @@ def make_fig2():
                 fontsize=9.0, fontweight="bold" if bold else "normal", color=col)
 
     bracket(axA, 0, 1, 3.82, "n.s. (p = 1.00)", col=P["ink2"])
-    bracket(axA, 1, 2, 2.88, "GG+ 4-fam: p = 0.0002 (13/13 cutoffs)\nno-Yasmine: 0.67 vs 0.00 (p = 0.0028)",
+    bracket(axA, 1, 2, 2.88, "GG+ 4-fam p = 0.0002 (13/13 cutoffs)\nno-Yasmine 0.67 vs 0.00 (p = 0.0028)",
             col=P["vermilion_dark"], bold=True)
-    bracket(axA, 0, 2, 4.54, "p = 5.6 × 10⁻⁵ (no-Yasmine: p = 9.0 × 10⁻⁴)", col=P["ink"])
+    bracket(axA, 0, 2, 4.54, "p = 5.6 × 10⁻⁵ (no-Yasmine p = 9.0 × 10⁻⁴)", col=P["ink"])
 
     axA.text(
         0.99, 0.31,
-        "Tier 2 sites (n=6):\nQ2, K6, D32,\nG35, A46, N60\n(no-Yasmine: 3/6)",
+        "Tier 2 sites (n = 6)\nQ2, K6, D32,\nG35, A46, N60\n(no-Yasmine 3/6)",
         transform=axA.transAxes, ha="right", va="bottom", fontsize=9.0, color=P["vermilion_dark"],
         bbox=dict(boxstyle="round,pad=0.30", facecolor=P["vermilion_wash"], edgecolor=P["vermilion_light"], lw=0.8),
     )
@@ -417,7 +417,7 @@ def make_fig2():
     axA.set_yticks([0, 1, 2, 3, 4])
     axA.set_ylabel("Independent GG+ viral families mutating site (0–4)", fontsize=9.8)
     axA.text(0.0, -0.25,
-             "Stress-sensitized viral variants: R54K (Caf −0.10, DTT −0.10), D32E (HU −0.14), Q40S (DTT −0.10), Q49S (Caf −0.15).",
+             "Stress-sensitized viral variants include R54K (Caf −0.10, DTT −0.10), D32E (HU −0.14), Q40S (DTT −0.10), and Q49S (Caf −0.15).",
              transform=axA.transAxes, fontsize=9.0, color=P["ink2"])
 
     # ---- Panel b: Folding stability (Tsuboyama ΔΔG) vs functional surface pleiotropy (consistent hits4!) ----
@@ -461,11 +461,11 @@ def make_fig2():
     core_ddg = np.mean([float(r["ddg_mean_consensus"]) for r in core35])
     axB.text(
         0.99, 0.04,
-        f"Mean 1UBQ ΔΔG (kcal/mol):\n"
-        f"• T1/T2/T3 surf: {t1_ddg:.2f}/{t2_ddg:.2f}/{t3_ddg:.2f}\n"
+        f"Mean 1UBQ ΔΔG (kcal/mol)\n"
+        f"• T1/T2/T3 surf {t1_ddg:.2f}/{t2_ddg:.2f}/{t3_ddg:.2f}\n"
         f"  (MW p = 0.53–0.83, n.s.)\n"
-        f"• Buried core (n=35): {core_ddg:.2f}\n"
-        f"• no-Yasmine Growth|RSA+ΔΔG:\n"
+        f"• Buried core (n = 35) {core_ddg:.2f}\n"
+        f"• no-Yasmine Growth|RSA+ΔΔG\n"
         f"  r = +0.565 (p = 1.7 × 10⁻³)",
         transform=axB.transAxes, ha="right", va="bottom", fontsize=9.0, color=P["ink2"],
         bbox=dict(boxstyle="round,pad=0.32", facecolor=P["gray_wash"], edgecolor=P["rule"], lw=0.8),
@@ -474,7 +474,7 @@ def make_fig2():
     # ---- Panel c: 3-Regime DMS Landscape Partial Spearman r | RSA ----
     axC = fig.add_subplot(gs[1, 0])
     panel_label(axC, "c", x=-0.28, y=1.06)
-    axC.set_title("Three evolutionary regimes across 7 DMS landscapes (Partial r | RSA)",
+    axC.set_title("Three evolutionary regimes across 7 DMS datasets (Partial r | RSA)",
                   fontsize=10.5, fontweight="bold", loc="left", pad=10)
 
     dms_cols = [
@@ -588,10 +588,10 @@ def make_fig2():
 
     axD.text(
         0.02, 0.96,
-        "Signature viral mutations:\n"
-        "• D32E: +0.32 kcal/mol (4/4 stab.)\n"
-        "• R54K: +0.25 kcal/mol (4/4 stab.)\n"
-        "• Q49S: −0.32 kcal/mol (neutral)",
+        "Signature viral mutations\n"
+        "• D32E +0.32 kcal/mol (4/4 stab.)\n"
+        "• R54K +0.25 kcal/mol (4/4 stab.)\n"
+        "• Q49S −0.32 kcal/mol (neutral)",
         transform=axD.transAxes, ha="left", va="top", fontsize=9.0, color=P["ink2"],
         bbox=dict(boxstyle="round,pad=0.32", facecolor=P["gray_wash"], edgecolor=P["rule"], lw=0.8),
     )
@@ -641,7 +641,7 @@ def make_fig3():
     axA = fig.add_subplot(gs[0, 0])
     add_pymol_panel(
         axA, "view_a1_ubd_rpn13_face.png", "view_a1_ubd_rpn13_face_anchors.json",
-        "Marseilleviridae ΔGG (V9SDB1): UBD14_bio (0N/89S; excl. Q49S)", "a",
+        "Marseilleviridae ΔGG (V9SDB1) UBD14_bio (0N/89S; excl. Q49S)", "a",
         [
             ("H68", "H68 (0N/4S)", (0.12, 0.80), P["teal_dark"], "left"),
             ("L8",  "L8 (0N/7S)", (0.82, 0.72), P["teal_dark"], "left"),
@@ -657,7 +657,7 @@ def make_fig3():
     axB = fig.add_subplot(gs[0, 1])
     add_pymol_panel(
         axB, "view_a2_e1_relaxed_face.png", "view_a2_e1_relaxed_face_anchors.json",
-        "Rotated 180°: Relaxed E1-exclusive face (ML ω = 0.085)", "b",
+        "Rotated 180°, relaxed E1-exclusive face (ML ω = 0.085)", "b",
         [
             ("K11", "K11 (0N/3S)", (0.20, 0.82), P["indigo"], "right"),
             ("D32", "D32 (FCCH; 4N/4S)", (0.81, 0.70), P["vermilion"], "left"),
@@ -736,17 +736,17 @@ def make_fig3():
                  fontsize=9.0, fontweight="bold", color=col)
 
     lrt_bracket(2, 4, 0.114, "Pre-registered 1-df LRT p = 4.8 × 10⁻⁴", P["teal_dark"])
-    lrt_bracket(1, 4, 0.134, "Lys7 vs E1nonLys6 (excl. K11/K33): p = 5.9 × 10⁻⁷", P["indigo"])
-    lrt_bracket(0, 4, 0.154, "UBD14_bio vs E1excl8: p = 2.1 × 10⁻⁹", P["vermilion_dark"])
+    lrt_bracket(1, 4, 0.134, "Lys7 vs E1nonLys6 (excl. K11/K33), p = 5.9 × 10⁻⁷", P["indigo"])
+    lrt_bracket(0, 4, 0.154, "UBD14_bio vs E1excl8, p = 2.1 × 10⁻⁹", P["vermilion_dark"])
 
     # Explicitly annotate BOTH non-interface surface control LRTs in open upper-left space
     p_ubd_ctrl = float(lrts["Mars33_UBD15bio_vs_NonIf13_q"]["p_chi2"])
     p_e1_ctrl = float(lrts["Mars33_E1_8_vs_NonIf13_q"]["p_chi2"])
     axE.text(
         0.015, 0.58,
-        f"Non-interface controls (1-df LRT):\n"
-        f"• UBD15_bio vs NonIfSurf: p = {p_ubd_ctrl:.3f} (n.s.)\n"
-        f"• E1excl8 vs NonIfSurf:   p = {p_e1_ctrl:.3f} (*)",
+        f"Non-interface controls (1-df LRT)\n"
+        f"• UBD15_bio vs NonIfSurf (p = {p_ubd_ctrl:.3f}, n.s.)\n"
+        f"• E1excl8 vs NonIfSurf (p = {p_e1_ctrl:.3f}, *)",
         transform=axE.transAxes, ha="left", va="top", fontsize=9.0, color=P["ink2"],
         bbox=dict(boxstyle="round,pad=0.28", facecolor=P["gray_wash"], edgecolor=P["rule"], lw=0.8),
     )
@@ -759,7 +759,7 @@ def make_fig3():
     # ---- Panel f (bottom-right): 7-Lysine NZ SASA & steric clearance on Rpn13 (5V1Y) ----
     axF = fig.add_subplot(gs[2, 1])
     panel_label(axF, "f", x=-0.12, y=1.08)
-    axF.set_title("7-Lysine Nζ exposure: matched free Ub vs. Rpn13-bound (5V1Y)",
+    axF.set_title("7-Lysine Nζ exposure (matched free Ub vs. Rpn13-bound, 5V1Y)",
                   fontsize=10.5, fontweight="bold", loc="left", pad=10)
 
     bnd_rpn = {int(r["pos"]): r for r in kmat if r["state"] == "Bound_Rpn13_5V1Y_Xray"}
@@ -911,11 +911,11 @@ def make_fig4():
 
     axB.text(
         0.99, 0.05,
-        "Independent virion LC-MS/MS replications:\n"
+        "Independent virion LC-MS/MS replications\n"
         "• Noumeavirus NMV_210 (#81) & MEL_221c (#112) [Fabre '17]\n"
         "• Megavirus mg507 (89.5% cov; #136/237) + Ac-Ser2 [Bess. '24/Alem. '24]\n"
         "• Moumouvirus ma434 (16 PSMs) + Ac-Ser2 (+42.01 Da) [Alempic '24]\n"
-        "• Honest negative: CroV crov350 (ΔG76) = 0 hits [Fischer '14]",
+        "• Honest negative, CroV crov350 (ΔG76) = 0 hits [Fischer '14]",
         transform=axB.transAxes, ha="right", va="bottom", fontsize=9.0, color=P["ink2"],
         bbox=dict(boxstyle="round,pad=0.35", facecolor=P["gray_wash"], edgecolor=P["rule"], lw=0.8),
     )
@@ -987,7 +987,7 @@ def make_fig4():
 
     # N-terminal Protein PTM callout cleanly OFF the DNA backbone, anchored to the translated CDS start!
     axC.annotate(
-        "Translated N-term PTM: Ac-Ser2 (+42 Da)\nNatA co-translational · blocks M1 chains",
+        "Translated N-term PTM (Ac-Ser2, +42 Da)\nNatA co-translational · blocks M1 chains",
         xy=(5.28, y2 - 0.34), xytext=(0.25, 0.86),
         ha="left", va="center", fontsize=9.0, fontweight="bold", color=P["teal_dark"],
         bbox=dict(boxstyle="round,pad=0.28", facecolor=P["teal_wash"], edgecolor=P["teal"], lw=0.9),
@@ -997,7 +997,7 @@ def make_fig4():
 
     axC.text(0.0, -0.34,
              "*PZ157489.1 re-anchored from GenBank 98-aa TTG to canonical 76-aa ATG (AAAATTGA@-70).\n"
-             "3rd convergent family: Mesomimiviridae (FloV-SA2, PP542043.1; 74 aa ΔGG, TAA, 9-bp hairpin).",
+             "3rd convergent family is Mesomimiviridae (FloV-SA2, PP542043.1; 74 aa ΔGG, TAA, 9-bp hairpin).",
              fontsize=9.0, color=P["ink2"], va="bottom", zorder=6)
 
     # ---- Panel d (bottom-right): Giant-Virus Ub-Pathway Repertoire (100% CSV-driven, ZERO hardcoded counts!) ----
