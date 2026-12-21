@@ -63,16 +63,16 @@ virology-conjectures/
 
 ---
 
-## Graduation and QC protocol
+## How entries are checked
 
-Before adding an entry to `conjecture-<NN>-<short-slug>/`, six checks are completed.
+Before posting a new entry in `conjecture-<NN>-<short-slug>/`, each analysis goes through six checks.
 
-1. **Prior-art audit.** Check PubMed, EuropePMC, and bioRxiv full text to establish what is already published and separate known background facts from new findings.
-2. **Fresh-context stress-test.** Run an independent fresh-context audit that re-derives every headline statistic from primary data, checks for coordinate, alignment, saturation, or annotation bugs, and logs every issue caught in `METHODS.md`.
-3. **End-to-end reproducibility.** Verify that every script in `scripts/` runs cleanly from curated inputs and reproduces the numbers reported in `README.md`.
-4. **Shared figure style.** Generate all figures via `scripts/make_figures.py` using `style/figure_style.py` (`uv run --with matplotlib --with numpy`) with `#ffffff` backgrounds, `0.85 pt` axes, a programmatic `>= 9 pt` minimum font check, bold lowercase panel letters (`a`, `b`, `c`), frameless legends, and the `#0a8a76` / `#c85228` / `#4c5b8c` palette, saved as 300-DPI PNG and vector SVG.
-5. **Live-verified bibliography.** Verify every entry in `REFERENCES.md` against NCBI PubMed `esummary` and CrossRef HTTP 200 with title-keyword checks.
-6. **Final review.** Stephen reviews `README.md`, `METHODS.md`, the figures, and the confidence ratings, then updates the index table and discovery funnel above.
+1. **Prior-art check.** Search PubMed, EuropePMC, and bioRxiv full text to separate known background facts from new observations.
+2. **Fresh-context audit.** Re-run scripts from scratch in a separate context, check for coordinate, alignment, saturation, or annotation errors, and record every catch in `METHODS.md`.
+3. **Reproducibility.** Confirm all scripts in `scripts/` run cleanly from `data/` and reproduce the reported numbers.
+4. **Figures.** Generate PNG (300 DPI) and vector SVG figures via `scripts/make_figures.py` and `style/figure_style.py` (`>= 9 pt` font check).
+5. **Verified references.** Check every entry in `REFERENCES.md` live against NCBI PubMed `esummary` and CrossRef HTTP 200 with title-keyword matching.
+6. **Final review.** Review the short research note (`README.md`), `METHODS.md`, figures, and confidence ratings, then update the index and funnel tables above.
 
 ---
 
