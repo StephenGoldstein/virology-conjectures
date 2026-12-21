@@ -3,7 +3,7 @@
 **Date:** 2026-12-20  
 **Domain:** Pan-Virome Protein Evolution, Host–Virus Ubiquitin-Proteasome Arms Races & Giant Virus (*Nucleocytoviricota*) Biology  
 **Confidence:** **High** (comparative & multi-omic findings) · **Moderate (requires wet-lab testing)** (specific biochemical binding partner & acceptor mechanism)  
-**Scope:** Computational discovery, multi-omic re-analysis, 3D structural modeling, and adversarial primary-data stress-test. Exhaustive algorithmic, statistical, QC audit, and telemetry details are in [METHODS.md](METHODS.md); live API-verified bibliography (`50` PubMed + `1` RCSB PDB DOI, `100%` CrossRef HTTP 200 + title-keyword verified) is in [REFERENCES.md](REFERENCES.md).
+**Scope:** Computational discovery, multi-omic re-analysis, 3D structural modeling, and adversarial primary-data stress-test. View the [**Live Interactive Supplement**](https://stephengoldstein.github.io/virology-conjectures/conjecture-01-viral-ubiquitin-decoy/interactive_supplement.html) ([`interactive_supplement.html`](interactive_supplement.html)); exhaustive algorithmic, statistical, QC audit, and telemetry details are in [METHODS.md](METHODS.md); live API-verified bibliography (`50` PubMed + `1` RCSB PDB DOI, `100%` CrossRef HTTP 200 + title-keyword verified) is in [REFERENCES.md](REFERENCES.md).
 
 ---
 
@@ -95,7 +95,7 @@
 
 ## Repository Contents
 
-- [`interactive_supplement.html`](interactive_supplement.html) — Self-contained, zero-CDN offline interactive HTML supplement (76-residue ubiquitin DMS/SLAC explorer, live partial Spearman & Mavor Tier-2 cutoff sweeper, full-resolution Figures 1–4 + 3D PyMOL gallery, RNA-seq/proteomics/64-locus genome & codon-LRT explorers, 17-row QC audit log, prior-art boundary, and 51 searchable live-verified references; download and open in any browser).
+- [**Live Interactive Supplement**](https://stephengoldstein.github.io/virology-conjectures/conjecture-01-viral-ubiquitin-decoy/interactive_supplement.html) ([`interactive_supplement.html`](interactive_supplement.html)) — Self-contained, zero-CDN interactive HTML supplement (76-residue ubiquitin DMS/SLAC explorer, live partial Spearman & Mavor Tier-2 cutoff sweeper, full-resolution Figures 1–4 + 3D PyMOL gallery, RNA-seq/proteomics/64-locus genome & codon-LRT explorers, 17-row QC audit log, prior-art boundary, and 51 searchable live-verified references).
 - [`METHODS.md`](METHODS.md) — Exhaustive Online Methods, full dataset/accession tables, statistical/codon-LRT/structural/InterPro algorithms, **17-row Independent Fresh-Context QC Audit Log**, code/data manifest, and pilot/swarm telemetry.
 - [`REFERENCES.md`](REFERENCES.md) — **51/51** live PubMed `esummary` + CrossRef HTTP 200 + title-keyword verified bibliography (`data/verified_references.json`).
 - [`figures/`](figures/) — Publication-grade 300-DPI PNG and editable SVG versions of Figures 1–4 (`>= 9.0 pt` verified via `verify_min_font`), plus unannotated PyMOL ray-traced renders, normalized `(u, v)` anchors, and `.pse` sessions in `figures/pymol/`.
